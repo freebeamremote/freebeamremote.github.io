@@ -122,6 +122,7 @@
       <button role="tab" id="t-touch" aria-selected="false" aria-controls="p-touch" tabindex="-1">Touch buttons</button>
       <button role="tab" id="t-device" aria-selected="false" aria-controls="p-device" tabindex="-1">Devices</button>
       <button role="tab" id="t-backups" aria-selected="false" aria-controls="p-backups" tabindex="-1">Backups</button>
+      <button role="tab" id="t-setup" aria-selected="false" aria-controls="p-setup" tabindex="-1">Set-up</button>
     </div>
     <figure role="tabpanel" id="p-keys" aria-labelledby="t-keys">
       <div class="frame"><img src="assets/screens/activity.webp" width="2000" height="1250" alt="The Keys tab of an activity: the remote's keys on the left, the receiver's commands on the right." loading="lazy"></div>
@@ -142,6 +143,10 @@
     <figure role="tabpanel" id="p-backups" aria-labelledby="t-backups" hidden>
       <div class="frame"><img src="assets/screens/backups.webp" width="2000" height="1250" alt="The Backup and Restore page with the list of backups of one remote." loading="lazy"></div>
       <figcaption>A backup reads the whole configuration from the remote and keeps it as one checked ZIP file.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-setup" aria-labelledby="t-setup" hidden>
+      <div class="frame"><img src="assets/screens/setup.webp" width="2000" height="1250" alt="An erased remote is connected: Freebeam offers to set it up and restore one of its backups, or to set it up empty." loading="lazy"></div>
+      <figcaption>An erased or new remote is set up offline, empty or from one of its backups.</figcaption>
     </figure>
     <p class="quiet small">The screenshots show a demo setup. The app has a dark theme only.</p>
   </div>
@@ -169,6 +174,7 @@
           <li><b>A check before every sync</b> refuses a configuration with broken links</li>
           <li><b>Backups</b> as one ZIP file with a checksum for every part</li>
           <li><b>Changes made on the remote</b> itself carry over on connect</li>
+          <li><b>Set up an erased or new remote</b> offline, empty or from a backup</li>
         </ul>
       </div>
       <div>

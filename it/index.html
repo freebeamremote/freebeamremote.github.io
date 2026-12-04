@@ -121,6 +121,7 @@
       <button role="tab" id="t-touch" aria-selected="false" aria-controls="p-touch" tabindex="-1">Pulsanti touch</button>
       <button role="tab" id="t-device" aria-selected="false" aria-controls="p-device" tabindex="-1">Dispositivi</button>
       <button role="tab" id="t-backups" aria-selected="false" aria-controls="p-backups" tabindex="-1">Backup</button>
+      <button role="tab" id="t-setup" aria-selected="false" aria-controls="p-setup" tabindex="-1">Configura</button>
     </div>
     <figure role="tabpanel" id="p-keys" aria-labelledby="t-keys">
       <div class="frame"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="La scheda Tasti di un'attività: a sinistra i tasti del telecomando, a destra i comandi del ricevitore." loading="lazy"></div>
@@ -141,6 +142,10 @@
     <figure role="tabpanel" id="p-backups" aria-labelledby="t-backups" hidden>
       <div class="frame"><img src="../assets/screens/backups.webp" width="2000" height="1250" alt="La pagina Backup e ripristino con l'elenco dei backup di un telecomando." loading="lazy"></div>
       <figcaption>Un backup legge l'intera configurazione dal telecomando e la salva in un unico file ZIP verificato.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-setup" aria-labelledby="t-setup" hidden>
+      <div class="frame"><img src="../assets/screens/setup.webp" width="2000" height="1250" alt="È collegato un telecomando cancellato: Freebeam propone di configurarlo e ripristinare uno dei suoi backup, oppure di configurarlo vuoto." loading="lazy"></div>
+      <figcaption>Un telecomando cancellato o nuovo si configura offline, vuoto o da uno dei suoi backup.</figcaption>
     </figure>
     <p class="quiet small">Gli screenshot mostrano una configurazione di esempio. L'app ha solo il tema scuro.</p>
   </div>
@@ -168,6 +173,7 @@
           <li><b>Un controllo prima di ogni sincronizzazione</b> blocca le configurazioni con collegamenti interrotti</li>
           <li><b>Backup</b> in un unico file ZIP con un checksum per ogni parte</li>
           <li><b>Le modifiche fatte sul telecomando</b> stesso vengono importate alla connessione</li>
+          <li><b>Configurare un telecomando cancellato o nuovo</b> offline, vuoto o da un backup</li>
         </ul>
       </div>
       <div>

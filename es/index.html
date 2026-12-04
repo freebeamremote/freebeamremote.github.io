@@ -121,6 +121,7 @@
       <button role="tab" id="t-touch" aria-selected="false" aria-controls="p-touch" tabindex="-1">Botones táctiles</button>
       <button role="tab" id="t-device" aria-selected="false" aria-controls="p-device" tabindex="-1">Dispositivos</button>
       <button role="tab" id="t-backups" aria-selected="false" aria-controls="p-backups" tabindex="-1">Copias de seguridad</button>
+      <button role="tab" id="t-setup" aria-selected="false" aria-controls="p-setup" tabindex="-1">Configurar</button>
     </div>
     <figure role="tabpanel" id="p-keys" aria-labelledby="t-keys">
       <div class="frame"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="La pestaña Teclas de una actividad: a la izquierda, las teclas del mando; a la derecha, los comandos del receptor." loading="lazy"></div>
@@ -141,6 +142,10 @@
     <figure role="tabpanel" id="p-backups" aria-labelledby="t-backups" hidden>
       <div class="frame"><img src="../assets/screens/backups.webp" width="2000" height="1250" alt="La página Copia y restauración con la lista de copias de seguridad de un mando." loading="lazy"></div>
       <figcaption>La copia de seguridad lee toda la configuración del mando y la guarda en un solo archivo ZIP verificado.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-setup" aria-labelledby="t-setup" hidden>
+      <div class="frame"><img src="../assets/screens/setup.webp" width="2000" height="1250" alt="Hay un mando borrado conectado: Freebeam ofrece configurarlo y restaurar una de sus copias de seguridad, o configurarlo vacío." loading="lazy"></div>
+      <figcaption>Un mando borrado o nuevo se configura sin conexión, vacío o a partir de una de sus copias de seguridad.</figcaption>
     </figure>
     <p class="quiet small">Las capturas muestran una configuración de ejemplo. La aplicación solo tiene tema oscuro.</p>
   </div>
@@ -168,6 +173,7 @@
           <li><b>Antes de cada sincronización</b> se comprueba la configuración, y se rechaza si tiene vínculos rotos</li>
           <li><b>Copias de seguridad</b> en un solo archivo ZIP, con una suma de comprobación para cada parte</li>
           <li><b>Los cambios hechos en el propio mando</b> se incorporan al conectarlo</li>
+          <li><b>Configurar un mando borrado o nuevo</b> sin conexión, vacío o desde una copia de seguridad</li>
         </ul>
       </div>
       <div>

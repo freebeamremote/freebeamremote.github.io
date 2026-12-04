@@ -121,6 +121,7 @@
       <button role="tab" id="t-touch" aria-selected="false" aria-controls="p-touch" tabindex="-1">Boutons tactiles</button>
       <button role="tab" id="t-device" aria-selected="false" aria-controls="p-device" tabindex="-1">Dispositifs</button>
       <button role="tab" id="t-backups" aria-selected="false" aria-controls="p-backups" tabindex="-1">Sauvegardes</button>
+      <button role="tab" id="t-setup" aria-selected="false" aria-controls="p-setup" tabindex="-1">Configurer</button>
     </div>
     <figure role="tabpanel" id="p-keys" aria-labelledby="t-keys">
       <div class="frame"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="L'onglet Touches d'une activité : à gauche, les touches de la télécommande ; à droite, les commandes du récepteur." loading="lazy"></div>
@@ -141,6 +142,10 @@
     <figure role="tabpanel" id="p-backups" aria-labelledby="t-backups" hidden>
       <div class="frame"><img src="../assets/screens/backups.webp" width="2000" height="1250" alt="La page Sauvegarde et restauration avec la liste des sauvegardes d'une télécommande." loading="lazy"></div>
       <figcaption>Une sauvegarde lit toute la configuration de la télécommande et l'enregistre dans un seul fichier ZIP vérifié.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-setup" aria-labelledby="t-setup" hidden>
+      <div class="frame"><img src="../assets/screens/setup.webp" width="2000" height="1250" alt="Une télécommande effacée est branchée : Freebeam propose de la configurer et de restaurer l'une de ses sauvegardes, ou de la configurer à vide." loading="lazy"></div>
+      <figcaption>Une télécommande effacée ou neuve se configure hors ligne, à vide ou à partir de l'une de ses sauvegardes.</figcaption>
     </figure>
     <p class="quiet small">Les captures montrent une configuration de démonstration. L'application n'existe qu'en thème sombre.</p>
   </div>
@@ -168,6 +173,7 @@
           <li><b>Une vérification avant chaque synchronisation</b> bloque toute configuration contenant des liens cassés</li>
           <li><b>Sauvegardes</b> dans un seul fichier ZIP, avec une somme de contrôle pour chaque partie</li>
           <li><b>Les modifications faites sur la télécommande</b> elle-même sont récupérées à la connexion</li>
+          <li><b>Configurer une télécommande effacée ou neuve</b> hors ligne, à vide ou depuis une sauvegarde</li>
         </ul>
       </div>
       <div>

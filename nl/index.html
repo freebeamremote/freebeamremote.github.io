@@ -121,6 +121,7 @@
       <button role="tab" id="t-touch" aria-selected="false" aria-controls="p-touch" tabindex="-1">Aanraakknoppen</button>
       <button role="tab" id="t-device" aria-selected="false" aria-controls="p-device" tabindex="-1">Apparaten</button>
       <button role="tab" id="t-backups" aria-selected="false" aria-controls="p-backups" tabindex="-1">Back-ups</button>
+      <button role="tab" id="t-setup" aria-selected="false" aria-controls="p-setup" tabindex="-1">Inrichten</button>
     </div>
     <figure role="tabpanel" id="p-keys" aria-labelledby="t-keys">
       <div class="frame"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="Het tabblad Toetsen van een activiteit: links de toetsen van de afstandsbediening, rechts de opdrachten van de receiver." loading="lazy"></div>
@@ -141,6 +142,10 @@
     <figure role="tabpanel" id="p-backups" aria-labelledby="t-backups" hidden>
       <div class="frame"><img src="../assets/screens/backups.webp" width="2000" height="1250" alt="De pagina Back-up & herstel met de lijst met back-ups van een afstandsbediening." loading="lazy"></div>
       <figcaption>Een back-up leest de volledige configuratie uit de afstandsbediening en bewaart die in één gecontroleerd ZIP-bestand.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-setup" aria-labelledby="t-setup" hidden>
+      <div class="frame"><img src="../assets/screens/setup.webp" width="2000" height="1250" alt="Er is een gewiste afstandsbediening aangesloten: Freebeam biedt aan om deze in te richten en een van de back-ups terug te zetten, of om deze leeg in te richten." loading="lazy"></div>
+      <figcaption>Een gewiste of nieuwe afstandsbediening wordt offline ingericht, leeg of vanuit een van de back-ups.</figcaption>
     </figure>
     <p class="quiet small">De screenshots tonen een democonfiguratie. De app heeft alleen een donker thema.</p>
   </div>
@@ -168,6 +173,7 @@
           <li><b>Een controle vóór elke synchronisatie</b> houdt een configuratie met verbroken koppelingen tegen</li>
           <li><b>Back-ups</b> als één ZIP-bestand met een checksum voor elk onderdeel</li>
           <li><b>Wijzigingen op de afstandsbediening zelf</b> worden bij het verbinden overgenomen</li>
+          <li><b>Een gewiste of nieuwe afstandsbediening inrichten</b>, offline, leeg of vanuit een back-up</li>
         </ul>
       </div>
       <div>
