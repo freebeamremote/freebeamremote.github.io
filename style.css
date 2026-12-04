@@ -50,12 +50,6 @@
   --measure: 66ch;
   --gutter: clamp(20px, 5vw, 64px);
 }
-/* The bundled fonts cover Western European letters only. Polish and Russian use the system's
-   own fonts, which have every letter, instead of mixing two typefaces in one word. */
-:lang(pl), :lang(ru) {
-  --display: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-}
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 72px; }
