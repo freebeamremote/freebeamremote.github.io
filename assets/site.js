@@ -39,9 +39,10 @@
     });
   }
 
-  // ── Downloads. Every link starts the file download straight from GitHub. The page ships with direct
-  // links to the version it was built for; the script asks GitHub's API for the newest published release
-  // (pre-releases too, drafts are invisible) and switches the links to its files. ──
+  // ── Downloads. The page names no version: its links open the releases page. The script asks GitHub's
+  // API for the newest published release (pre-releases too, drafts are invisible) and switches every
+  // link to that release's file, so a click starts the download straight from GitHub. If the API does
+  // not answer (rate limit, offline), the links keep opening the releases page. ──
   var REPO = 'https://github.com/freebeamremote/freebeam';
   var API = 'https://api.github.com/repos/freebeamremote/freebeam/releases?per_page=10';
   var rows = Array.prototype.slice.call(document.querySelectorAll('.download a.dl'));
@@ -123,7 +124,7 @@
     var notes = document.getElementById('relNotes');
     if (notes) notes.href = rel.html_url;
     var cmd = document.getElementById('curlCmd');
-    if (cmd) cmd.textContent = cmd.textContent.replace(/^V=\S+/, 'V=' + v);
+    if (cmd) cmd.textContent = cmd.textContent.replace(/^V=.*/, 'V=' + v);
     rows.forEach(function (a) {
       var re = new RegExp('^Freebeam-.+-' + a.getAttribute('data-platform').replace(/[.]/g, '\\.') + '\\.(dmg|zip)$');
       for (var i = 0; i < rel.assets.length; i++) {
@@ -137,8 +138,7 @@
     });
   }
 
-  // GitHub answered, but nothing is published yet: point the links at the releases page instead of
-  // file addresses that do not exist yet, and say so.
+  // GitHub answered, but nothing is published yet: the links stay on the releases page; say so.
   function noRelease() {
     rows.forEach(function (a) { a.href = REPO + '/releases'; });
     var meta = document.getElementById('relMeta');

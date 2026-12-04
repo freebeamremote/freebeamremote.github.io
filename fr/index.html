@@ -30,7 +30,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
 <link rel="preload" href="../fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=028f6906">
+<link rel="stylesheet" href="../style.css?v=9be215cd">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f-en" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></symbol><symbol id="f-de" viewBox="0 0 5 3"><rect width="5" height="1"/><rect y="1" width="5" height="1" fill="#D00"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="f-da" viewBox="0 0 37 28"><rect width="37" height="28" fill="#C8102E"/><rect x="12" width="4" height="28" fill="#fff"/><rect y="12" width="37" height="4" fill="#fff"/></symbol><symbol id="f-es" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="f-fi" viewBox="0 0 18 11"><rect width="18" height="11" fill="#fff"/><rect x="5" width="3" height="11" fill="#002F6C"/><rect y="4" width="18" height="3" fill="#002F6C"/></symbol><symbol id="f-fr" viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="f-it" viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol><symbol id="f-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol><symbol id="f-no" viewBox="0 0 22 16"><rect width="22" height="16" fill="#BA0C2F"/><rect x="6" width="4" height="16" fill="#fff"/><rect y="6" width="22" height="4" fill="#fff"/><rect x="7" width="2" height="16" fill="#00205B"/><rect y="7" width="22" height="2" fill="#00205B"/></symbol><symbol id="f-pl" viewBox="0 0 8 5"><rect width="8" height="2.5" fill="#fff"/><rect y="2.5" width="8" height="2.5" fill="#DC143C"/></symbol><symbol id="f-pt" viewBox="0 0 600 400"><rect width="240" height="400" fill="#060"/><rect x="240" width="360" height="400" fill="#F00"/><circle cx="240" cy="200" r="64" fill="none" stroke="#FFE000" stroke-width="22"/></symbol><symbol id="f-ru" viewBox="0 0 9 6"><rect width="9" height="2" fill="#fff"/><rect y="2" width="9" height="2" fill="#0039A6"/><rect y="4" width="9" height="2" fill="#D52B1E"/></symbol><symbol id="f-sv" viewBox="0 0 16 10"><rect width="16" height="10" fill="#006AA7"/><rect x="5" width="2" height="10" fill="#FECC02"/><rect y="4" width="16" height="2" fill="#FECC02"/></symbol></svg>
@@ -191,6 +191,37 @@
   </div>
 </section>
 
+<section class="offline" id="offline">
+  <div class="wrap">
+    <h2>Ce qui fonctionne hors ligne</h2>
+    <p class="lead">Une télécommande déjà configurée n'a pas besoin d'internet. La base de données des dispositifs de Logitech ne compte que pour un dispositif que l'ordinateur ne connaît pas encore.</p>
+    <div class="cases">
+      <div class="case here">
+        <h3>Une télécommande déjà configurée</h3>
+        <p>La lecture de la télécommande apporte toute sa configuration, y compris les codes IR et la temporisation du protocole de chaque dispositif. Sans téléchargement ni connexion, tout ceci fonctionne :</p>
+        <ul>
+          <li>Touches et boutons tactiles</li>
+          <li>Activités, avec leur ordre de démarrage et d'extinction</li>
+          <li>Entrées et délais</li>
+          <li>Les réglages de la télécommande</li>
+          <li>Apprendre des commandes depuis la télécommande d'origine (expérimental)</li>
+          <li>Sauvegarde et restauration</li>
+        </ul>
+      </div>
+      <div class="side">
+        <div class="case once">
+          <h3>Un nouveau dispositif</h3>
+          <p>Seul un dispositif qui n'est pas encore sur l'ordinateur demande un téléchargement unique depuis la base de données des dispositifs de Logitech. Freebeam demande avant de se connecter, et n'importe quel compte MyHarmony convient pour la connexion. Le dispositif reste ensuite sur l'ordinateur et fonctionne hors ligne.</p>
+        </div>
+        <div class="case later">
+          <h3>Plus tard</h3>
+          <p>Une base de données complète des dispositifs à télécharger pourrait suivre. Aucune date n'est prévue.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="why" id="why">
   <div class="wrap">
     <div>
@@ -224,18 +255,18 @@
       <div class="sys">
         <h3>macOS 12 ou version ultérieure</h3>
         <div class="pair">
-          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-macOS-arm64.dmg">
-            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 et plus récents</span><code>Freebeam-0.0.1-macOS-arm64.dmg</code><small class="size"></small></a>
-          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-macOS-x86_64.dmg">
-            <small class="you" hidden></small><b>Intel</b><span>Mac jusqu'à 2020</span><code>Freebeam-0.0.1-macOS-x86_64.dmg</code><small class="size"></small></a>
+          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases">
+            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 et plus récents</span><code>Freebeam-…-macOS-arm64.dmg</code><small class="size"></small></a>
+          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases">
+            <small class="you" hidden></small><b>Intel</b><span>Mac jusqu'à 2020</span><code>Freebeam-…-macOS-x86_64.dmg</code><small class="size"></small></a>
         </div>
         <p class="small quiet">Quel Mac ? Menu Apple > À propos de ce Mac : une ligne &quot;Puce&quot; signifie Apple Silicon, une ligne &quot;Processeur&quot; signifie Intel.</p>
       </div>
       <div class="sys">
         <h3>Windows 10 et 11</h3>
         <div class="pair">
-          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-Windows-x64.zip">
-            <small class="you" hidden></small><b>Windows</b><span>64 bits, ZIP</span><code>Freebeam-0.0.1-Windows-x64.zip</code><small class="size"></small></a>
+          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases">
+            <small class="you" hidden></small><b>Windows</b><span>64 bits, ZIP</span><code>Freebeam-…-Windows-x64.zip</code><small class="size"></small></a>
         </div>
       </div>
     </div>
@@ -261,7 +292,7 @@
         <p class="sub">Ou retirer l'attribut de quarantaine dans Terminal :</p>
         <pre><code>xattr -dr com.apple.quarantine "/Applications/Freebeam.app"</code></pre>
         <p class="sub">Ou télécharger et installer dans Terminal. Un fichier téléchargé par <code>curl</code> ne porte pas d'attribut de quarantaine. <code>V</code> est la version :</p>
-        <pre class="cmd"><code id="curlCmd">V=0.0.1
+        <pre class="cmd"><code id="curlCmd">V=$(curl -fsSL https://api.github.com/repos/freebeamremote/freebeam/releases | tr , &#39;\n&#39; | sed -n &#39;s/.*&quot;tag_name&quot;: *&quot;v\([^&quot;]*\)&quot;.*/\1/p&#39; | head -n 1)
 curl -fL -o /tmp/Freebeam.dmg \
   &quot;https://github.com/freebeamremote/freebeam/releases/download/v$V/Freebeam-$V-macOS-$(uname -m).dmg&quot; &amp;&amp;
 hdiutil attach -nobrowse -quiet -mountpoint /tmp/freebeam-dmg /tmp/Freebeam.dmg &amp;&amp;
@@ -317,7 +348,7 @@ open /Applications/Freebeam.app</code></pre>
 <script>
 var FB = {"version": "Version {v}", "pre": "préversion", "released": "publiée le {date}", "none": "La première version n'est pas encore sortie. Les liens fonctionneront dès sa publication.", "forName": "Télécharger pour {name}", "yours": "Votre système", "locale": "fr"};
 </script>
-<script src="../assets/site.js?v=cb07c2ed"></script>
+<script src="../assets/site.js?v=5ad1539e"></script>
 <script src="../assets/stats.js?v=2" defer></script>
 </body>
 </html>
