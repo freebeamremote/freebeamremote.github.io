@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freebeam: Logitech Harmony -kaukosäätimien offline-synkronointi</title>
+<meta name="description" content="Freebeam muokkaa ja synkronoi Logitech Harmony -kaukosäätimiä USB:n kautta ilman Logitech-tiliä ja ilman pilveä. Ilmainen macOS:lle ja Windowsille.">
+<meta name="theme-color" content="#0b1424">
+<meta property="og:title" content="Freebeam">
+<meta property="og:description" content="Natiivi offline-ohjelmisto Logitech Harmony -kaukosäätimille. Täysi synkronointi noin 20 sekunnissa.">
+<meta property="og:image" content="https://freebeamremote.github.io/assets/screens/activity.png">
+<link rel="canonical" href="https://freebeamremote.github.io/fi/">
+<link rel="alternate" hreflang="en" href="https://freebeamremote.github.io/">
+<link rel="alternate" hreflang="de" href="https://freebeamremote.github.io/de/">
+<link rel="alternate" hreflang="da" href="https://freebeamremote.github.io/da/">
+<link rel="alternate" hreflang="es" href="https://freebeamremote.github.io/es/">
+<link rel="alternate" hreflang="fi" href="https://freebeamremote.github.io/fi/">
+<link rel="alternate" hreflang="fr" href="https://freebeamremote.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://freebeamremote.github.io/it/">
+<link rel="alternate" hreflang="nl" href="https://freebeamremote.github.io/nl/">
+<link rel="alternate" hreflang="nb" href="https://freebeamremote.github.io/no/">
+<link rel="alternate" hreflang="pl" href="https://freebeamremote.github.io/pl/">
+<link rel="alternate" hreflang="pt" href="https://freebeamremote.github.io/pt/">
+<link rel="alternate" hreflang="ru" href="https://freebeamremote.github.io/ru/">
+<link rel="alternate" hreflang="sv" href="https://freebeamremote.github.io/sv/">
+<link rel="alternate" hreflang="x-default" href="https://freebeamremote.github.io/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48" media="(prefers-color-scheme: light)">
+<link rel="icon" href="../favicon-dark.ico" sizes="48x48" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preload" href="../fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=028f6906">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f-en" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></symbol><symbol id="f-de" viewBox="0 0 5 3"><rect width="5" height="1"/><rect y="1" width="5" height="1" fill="#D00"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="f-da" viewBox="0 0 37 28"><rect width="37" height="28" fill="#C8102E"/><rect x="12" width="4" height="28" fill="#fff"/><rect y="12" width="37" height="4" fill="#fff"/></symbol><symbol id="f-es" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="f-fi" viewBox="0 0 18 11"><rect width="18" height="11" fill="#fff"/><rect x="5" width="3" height="11" fill="#002F6C"/><rect y="4" width="18" height="3" fill="#002F6C"/></symbol><symbol id="f-fr" viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="f-it" viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol><symbol id="f-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol><symbol id="f-no" viewBox="0 0 22 16"><rect width="22" height="16" fill="#BA0C2F"/><rect x="6" width="4" height="16" fill="#fff"/><rect y="6" width="22" height="4" fill="#fff"/><rect x="7" width="2" height="16" fill="#00205B"/><rect y="7" width="22" height="2" fill="#00205B"/></symbol><symbol id="f-pl" viewBox="0 0 8 5"><rect width="8" height="2.5" fill="#fff"/><rect y="2.5" width="8" height="2.5" fill="#DC143C"/></symbol><symbol id="f-pt" viewBox="0 0 600 400"><rect width="240" height="400" fill="#060"/><rect x="240" width="360" height="400" fill="#F00"/><circle cx="240" cy="200" r="64" fill="none" stroke="#FFE000" stroke-width="22"/></symbol><symbol id="f-ru" viewBox="0 0 9 6"><rect width="9" height="2" fill="#fff"/><rect y="2" width="9" height="2" fill="#0039A6"/><rect y="4" width="9" height="2" fill="#D52B1E"/></symbol><symbol id="f-sv" viewBox="0 0 16 10"><rect width="16" height="10" fill="#006AA7"/><rect x="5" width="2" height="10" fill="#FECC02"/><rect y="4" width="16" height="2" fill="#FECC02"/></symbol></svg>
+<a class="skip" href="#main">Siirry sisältöön</a>
+
+<header class="bar">
+  <a class="home" href="#top"><img src="../assets/lockup-dark-tile.svg" width="109" height="40" alt="Freebeam"></a>
+  <nav aria-label="Freebeam">
+    <a href="#remotes">Kaukosäätimet</a>
+    <a href="#screens">Kuvakaappaukset</a>
+    <a href="#why">Miksi</a>
+    <a href="#faq">UKK</a>
+    <a class="get" href="#download">Lataa</a>
+  </nav>
+  <details class="lang"><summary aria-label="Kieli: Suomi"><svg class="flag" aria-hidden="true"><use href="#f-fi"/></svg><span>FI</span></summary><ul><li><a href="../da/" hreflang="da" lang="da" data-lang="da"><svg class="flag" aria-hidden="true"><use href="#f-da"/></svg>Dansk</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de"><svg class="flag" aria-hidden="true"><use href="#f-de"/></svg>Deutsch</a></li><li><a href="../" hreflang="en" lang="en" data-lang="en"><svg class="flag" aria-hidden="true"><use href="#f-en"/></svg>English</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es"><svg class="flag" aria-hidden="true"><use href="#f-es"/></svg>Español</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr"><svg class="flag" aria-hidden="true"><use href="#f-fr"/></svg>Français</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it"><svg class="flag" aria-hidden="true"><use href="#f-it"/></svg>Italiano</a></li><li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl"><svg class="flag" aria-hidden="true"><use href="#f-nl"/></svg>Nederlands</a></li><li><a href="../no/" hreflang="nb" lang="nb" data-lang="no"><svg class="flag" aria-hidden="true"><use href="#f-no"/></svg>Norsk</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl"><svg class="flag" aria-hidden="true"><use href="#f-pl"/></svg>Polski</a></li><li><a href="../pt/" hreflang="pt" lang="pt" data-lang="pt"><svg class="flag" aria-hidden="true"><use href="#f-pt"/></svg>Português</a></li><li><a href="../fi/" hreflang="fi" lang="fi" data-lang="fi" aria-current="page"><svg class="flag" aria-hidden="true"><use href="#f-fi"/></svg>Suomi</a></li><li><a href="../sv/" hreflang="sv" lang="sv" data-lang="sv"><svg class="flag" aria-hidden="true"><use href="#f-sv"/></svg>Svenska</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru"><svg class="flag" aria-hidden="true"><use href="#f-ru"/></svg>Русский</a></li></ul></details>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="copy">
+      <h1><img class="lockup" src="../assets/lockup-dark-tile.svg" width="565" height="208" alt="Freebeam"> <span>Logitech Harmony® -kaukosäätimien offline-synkronointi</span></h1>
+      <p class="lead">Freebeam muokkaa Logitech Harmony -kaukosäätimen määritystä tietokoneella ja kirjoittaa sen kaukosäätimeen USB:n kautta. Ei pilveä, ei Logitech-tiliä, täysi synkronointi noin 20 sekunnissa.</p>
+      <div class="actions" id="heroActions">
+        <a class="btn write" id="heroGet" href="#download">Lataa ilmaiseksi</a>
+        <a class="btn ghost" href="#install">Asennus</a>
+      </div>
+      <p class="meta">macOS 12 tai uudempi Apple Silicon- ja Intel-Maceissa. Windows 10 ja 11.</p>
+    </div>
+    <figure class="stage">
+      <div class="window"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="Freebeam ja toiminnon painikkeet: kaukosäätimen piirros vasemmalla, vastaanottimen komennot oikealla." fetchpriority="high"></div>
+      <div class="remote">
+        <svg class="beam" viewBox="0 0 400 1000" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="beamFill" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" stop-color="#3cf2c0" stop-opacity="1"/>
+              <stop offset=".4" stop-color="#4cc3ff" stop-opacity=".5"/>
+              <stop offset="1" stop-color="#4cc3ff" stop-opacity="0"/>
+            </linearGradient>
+            <filter id="beamBlur" x="-30%" y="-10%" width="160%" height="120%"><feGaussianBlur stdDeviation="14"/></filter>
+          </defs>
+          <polygon points="190,1000 210,1000 400,0 0,0" fill="url(#beamFill)" filter="url(#beamBlur)"/>
+          <polygon points="198,1000 202,1000 236,0 164,0" fill="url(#beamFill)" opacity=".7" filter="url(#beamBlur)"/>
+        </svg>
+        <img class="touch" src="../assets/hero-touch.webp" width="410" height="1352" alt="Piirros Logitech Harmony Touch -kaukosäätimestä">
+      </div>
+    </figure>
+  </div>
+  <div class="wrap"><p class="beta">Julkinen beta. Yhdistäminen, varmuuskopiointi ja synkronointi ovat päivittäisessä käytössä oikealla Logitech Harmony Touch -kaukosäätimellä. Tee varmuuskopio ennen ensimmäistä synkronointia.</p></div>
+</section>
+
+<section class="lineup" id="remotes">
+  <div class="wrap">
+    <h2>Tehty Logitech Harmony -kaukosäätimille</h2>
+    <p class="lead">Freebeam toimii niiden kaukosäätimien kanssa, jotka liitetään tietokoneeseen USB:llä. Jokaisella mallilla on sovelluksessa oma piirroksensa, joten painikkeet määritetään kuvaan juuri siitä kaukosäätimestä, joka on kädessä.</p>
+    <ul class="legend">
+      <li><span class="led full" aria-hidden="true"></span>Synkronoi, vahvistettu laitteistolla</li>
+      <li><span class="led edit" aria-hidden="true"></span>Avaus ja muokkaus; synkronointi avautuu laitteistotestin jälkeen</li>
+      <li><span class="led view" aria-hidden="true"></span>Vain katselu; nämä synkronoidaan oman hubinsa kautta</li>
+    </ul>
+  </div>
+  <div class="shelf">
+    <ul>
+      <li class="full"><img src="../assets/remotes/HTouch.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Touch</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Synkronoi, vahvistettu laitteistolla</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H600.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>600</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Avaus ja muokkaus; synkronointi avautuu laitteistotestin jälkeen</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H650.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>650</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Avaus ja muokkaus; synkronointi avautuu laitteistotestin jälkeen</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H665.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>665</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Avaus ja muokkaus; synkronointi avautuu laitteistotestin jälkeen</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H700.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>700</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Avaus ja muokkaus; synkronointi avautuu laitteistotestin jälkeen</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H800.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>800</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Avaus ja muokkaus; synkronointi avautuu laitteistotestin jälkeen</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HOne.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Avaus ja muokkaus; synkronointi avautuu laitteistotestin jälkeen</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HElite.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Elite</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Avaus ja muokkaus; synkronointi avautuu laitteistotestin jälkeen</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HElitePlus.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Elite Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Avaus ja muokkaus; synkronointi avautuu laitteistotestin jälkeen</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HTouchPlus.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Touch Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Avaus ja muokkaus; synkronointi avautuu laitteistotestin jälkeen</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimate.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Avaus ja muokkaus; synkronointi avautuu laitteistotestin jälkeen</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimateOne.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Avaus ja muokkaus; synkronointi avautuu laitteistotestin jälkeen</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimateHome.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate Home</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Avaus ja muokkaus; synkronointi avautuu laitteistotestin jälkeen</span></span></li>
+      <li class="view"><img src="../assets/remotes/HHomeControl.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Vain katselu; nämä synkronoidaan oman hubinsa kautta</span></span></li>
+      <li class="view"><img src="../assets/remotes/HSmartControl.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Vain katselu; nämä synkronoidaan oman hubinsa kautta</span></span></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <p class="small">Logitech Harmony Touch with Hub ja Ultimate One with Hub: avaus ja muokkaus kuten malleissa ilman hubia.</p>
+    <p class="small">Onko käytössä jokin meripihkanvärisellä merkityistä malleista? Laitteistotesti avaa synkronoinnin kaikille. <a href="https://github.com/freebeamremote/freebeam/issues">Avaa issue GitHubissa</a> ja mainitse mallin nimi.</p>
+    <p class="small quiet">Piirrokset: Freebeamin omaa grafiikkaa, ei Logitechin kuvia.</p>
+  </div>
+</section>
+
+<section class="shots" id="screens">
+  <div class="wrap">
+    <h2>Yksi ikkuna koko kaukosäätimelle</h2>
+    <div role="tablist" aria-label="Kuvakaappaukset">
+      <button role="tab" id="t-keys" aria-selected="true" aria-controls="p-keys">Painikkeet</button>
+      <button role="tab" id="t-overview" aria-selected="false" aria-controls="p-overview" tabindex="-1">Yleiskatsaus</button>
+      <button role="tab" id="t-touch" aria-selected="false" aria-controls="p-touch" tabindex="-1">Kosketuspainikkeet</button>
+      <button role="tab" id="t-device" aria-selected="false" aria-controls="p-device" tabindex="-1">Laitteisto</button>
+      <button role="tab" id="t-backups" aria-selected="false" aria-controls="p-backups" tabindex="-1">Varmuuskopiot</button>
+    </div>
+    <figure role="tabpanel" id="p-keys" aria-labelledby="t-keys">
+      <div class="frame"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="Toiminnon Painikkeet-välilehti: kaukosäätimen painikkeet vasemmalla, vastaanottimen komennot oikealla." loading="lazy"></div>
+      <figcaption>Valitse piirroksesta painike ja sitten komento, tai vedä komento painikkeen päälle.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-overview" aria-labelledby="t-overview" hidden>
+      <div class="frame"><img src="../assets/screens/overview.webp" width="2000" height="1250" alt="Yleiskatsaus-sivu: yhteys, toiminnot, laitteet ja odottavat muutokset." loading="lazy"></div>
+      <figcaption>Yleiskatsaus näyttää, mitä kaukosäätimellä on ja mikä odottaa seuraavaa synkronointia.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-touch" aria-labelledby="t-touch" hidden>
+      <div class="frame"><img src="../assets/screens/touch.webp" width="2000" height="1250" alt="Kosketuspainikkeet-välilehti: kaukosäätimen näytön painikkeet ja lisättävät komennot." loading="lazy"></div>
+      <figcaption>Kaukosäätimen kosketusnäytön painikkeet. Useita komentoja voi lisätä kerralla.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-device" aria-labelledby="t-device" hidden>
+      <div class="frame"><img src="../assets/screens/device.webp" width="2000" height="1250" alt="Laiteasetukset: laitteen virta, tulot ja viiveet yhdellä sivulla." loading="lazy"></div>
+      <figcaption>Laitteen virta, tulot, viiveet ja toistot yhdellä sivulla.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-backups" aria-labelledby="t-backups" hidden>
+      <div class="frame"><img src="../assets/screens/backups.webp" width="2000" height="1250" alt="Varmuuskopio ja palautus -sivu, jossa on yhden kaukosäätimen varmuuskopioiden luettelo." loading="lazy"></div>
+      <figcaption>Varmuuskopio lukee koko määrityksen kaukosäätimestä ja tallentaa sen yhdeksi tarkistetuksi ZIP-tiedostoksi.</figcaption>
+    </figure>
+    <p class="quiet small">Kuvakaappauksissa on esittelyasetelma. Sovelluksessa on vain tumma teema.</p>
+  </div>
+</section>
+
+<section class="features" id="features">
+  <div class="wrap">
+    <h2>Mitä Freebeam muokkaa</h2>
+    <div class="cols">
+      <div>
+        <h3>Toiminnot ja laitteet</h3>
+        <ul>
+          <li><b>Toiminnot:</b> käynnistys- ja sammutusjärjestys, tulot, roolit, näyttöjärjestys, monistus</li>
+          <li><b>Painikkeet</b> kaukosäätimen piirroksessa sekä sen kosketusnäytön painikkeet</li>
+          <li><b>Sarjat:</b> enintään 25 komentoa ja viivettä yhdessä painikkeessa</li>
+          <li><b>Laitteet:</b> virta, tulot, viiveet, komentojen toistot, kanavanumerot</li>
+          <li><b>Komentojen opettaminen</b> alkuperäisestä kaukosäätimestä (kokeellinen)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Synkronointi turvaverkolla</h3>
+        <ul>
+          <li><b>Noin 20 sekuntia</b> täyteen synkronointiin, mitattu Logitech Harmony Touch -kaukosäätimellä</li>
+          <li><b>Kumoa ja tee uudelleen</b> jokaiselle vaiheelle sekä luettelo siitä, mitä seuraava synkronointi kirjoittaa</li>
+          <li><b>Tarkistus ennen jokaista synkronointia</b> hylkää määrityksen, jossa on rikkinäisiä linkkejä</li>
+          <li><b>Varmuuskopiot</b> yhtenä ZIP-tiedostona, jossa on tarkistussumma jokaiselle osalle</li>
+          <li><b>Itse kaukosäätimellä tehdyt muutokset</b> siirtyvät mukaan yhdistettäessä</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Tehty päivittäiseen käyttöön</h3>
+        <ul>
+          <li><b>13 kieltä,</b> tanskasta venäjään</li>
+          <li><b>Kytke ja käytä:</b> sovellus muodostaa yhteyden, kun kaapeli kytketään</li>
+          <li><b>Vedä ja pudota</b> kaikissa luetteloissa</li>
+          <li><b>Ei vahvistusikkunoita</b> asioille, jotka Kumoa voi palauttaa</li>
+          <li><b>Suosikkikanavat</b> omilla logoilla (synkronointi odottaa laitteistotestiä)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div>
+      <h2>Logitech ylläpitää palvelimia yhä. Niiden ympärillä oleva ohjelmisto on vanhentunut.</h2>
+    </div>
+    <div>
+      <dl>
+        <div>
+          <dt>Macilla</dt>
+          <dd>Virallinen sovellus on Intel-versio tammikuulta 2022. Apple Silicon -Macit ajavat sitä Rosetta 2:n kautta, ja Apple on ilmoittanut, että macOS 27 on viimeinen versio, jossa on täysi Rosetta-tuki.</dd>
+        </div>
+        <div>
+          <dt>Windowsissa</dt>
+          <dd>Virallinen sovellus on rakennettu Microsoft Silverlightin varaan. Microsoft lopetti Silverlightin tuen kokonaan 12. lokakuuta 2021.</dd>
+        </div>
+        <div>
+          <dt>Kaikkialla</dt>
+          <dd>Molemmat sovellukset lataavat näkymänsä Logitechin palvelimilta ja vaativat verkkotilin. Jokainen muutos kulkee pilven kautta, eikä palvelinkatkosten aikana mikään kaukosäädin voinut synkronoida.</dd>
+        </div>
+      </dl>
+      <p class="after">Freebeam ohittaa tämän kierroksen. Se rakentaa kaukosäätimen määrityksen tietokoneella ja kirjoittaa sen suoraan USB-kaapelin kautta. USB-protokolla ja määritysmuoto on toteutettu Freebeamissa itse.</p>
+    </div>
+  </div>
+</section>
+
+<section class="download" id="download">
+  <div class="wrap">
+    <h2>Lataa</h2>
+    <p>Ilmainen, ei rekisteröitymistä. Lataus alkaa suoraan GitHubista. Jokaisessa julkaisussa on SHA-256-tarkistussumma jokaiselle tiedostolle.</p>
+    <div class="get">
+      <div class="sys">
+        <h3>macOS 12 tai uudempi</h3>
+        <div class="pair">
+          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-macOS-arm64.dmg">
+            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 ja uudemmat</span><code>Freebeam-0.0.1-macOS-arm64.dmg</code><small class="size"></small></a>
+          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-macOS-x86_64.dmg">
+            <small class="you" hidden></small><b>Intel</b><span>Macit vuoteen 2020 asti</span><code>Freebeam-0.0.1-macOS-x86_64.dmg</code><small class="size"></small></a>
+        </div>
+        <p class="small quiet">Mikä Mac? Omenavalikko > Tietoja tästä Macista: rivi &quot;Siru&quot; tarkoittaa Apple Silicon -Macia, rivi &quot;Prosessori&quot; Intel-Macia.</p>
+      </div>
+      <div class="sys">
+        <h3>Windows 10 ja 11</h3>
+        <div class="pair">
+          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-Windows-x64.zip">
+            <small class="you" hidden></small><b>Windows</b><span>64-bittinen, ZIP</span><code>Freebeam-0.0.1-Windows-x64.zip</code><small class="size"></small></a>
+        </div>
+      </div>
+    </div>
+    <p class="relmeta" id="relMeta" hidden></p>
+    <p class="small quiet">Tarvitaan myös kaukosäätimen USB-kaapeli. Julkaisutiedot ja vanhemmat versiot: <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">kaikki julkaisut GitHubissa</a>.</p>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="wrap">
+    <h2>Ensimmäinen avaus</h2>
+    <p>Apple tai Microsoft ei ole allekirjoittanut Freebeamia. Ensimmäinen avaus tehdään näin:</p>
+    <div class="two">
+      <div>
+        <h3>macOS</h3>
+        <p>Avaa <code>.dmg</code>-tiedosto ja kaksoisosoita <b>Install Freebeam.command</b>. Se kopioi Freebeamin Apit-kansioon, poistaa kopiosta karanteenimerkinnän ja käynnistää sovelluksen.</p>
+        <p class="sub">Käsin:</p>
+        <ol>
+          <li>Avaa <code>.dmg</code>-tiedosto ja vedä Freebeam Apit-kansioon.</li>
+          <li>Avaa Freebeam. macOS ilmoittaa, ettei se voi tarkistaa sovellusta.</li>
+          <li>Avaa Järjestelmäasetukset > Tietosuoja ja suojaus, vieritä alas ja osoita <b>Avaa kuitenkin</b>. macOS-versioissa 12–14 toimii myös, kun sovellusta osoittaa hiiren oikealla painikkeella ja valitsee Avaa.</li>
+        </ol>
+        <p class="sub">Tai poista karanteenimerkintä Pääte-apissa:</p>
+        <pre><code>xattr -dr com.apple.quarantine "/Applications/Freebeam.app"</code></pre>
+        <p class="sub">Tai lataa ja asenna Pääte-apissa. Tiedostossa, jonka <code>curl</code> lataa, ei ole karanteenimerkintää. <code>V</code> on versio:</p>
+        <pre class="cmd"><code id="curlCmd">V=0.0.1
+curl -fL -o /tmp/Freebeam.dmg \
+  &quot;https://github.com/freebeamremote/freebeam/releases/download/v$V/Freebeam-$V-macOS-$(uname -m).dmg&quot; &amp;&amp;
+hdiutil attach -nobrowse -quiet -mountpoint /tmp/freebeam-dmg /tmp/Freebeam.dmg &amp;&amp;
+ditto /tmp/freebeam-dmg/Freebeam.app /Applications/Freebeam.app &amp;&amp;
+hdiutil detach -quiet /tmp/freebeam-dmg &amp;&amp;
+open /Applications/Freebeam.app</code></pre>
+      </div>
+      <div>
+        <h3>Windows</h3>
+        <ol>
+          <li>Pura ladattu tiedosto kansioon.</li>
+          <li>Käynnistä <code>Freebeam.exe</code>.</li>
+          <li>SmartScreen näyttää ilmoituksen "Windows protected your PC". Valitse <b>More info</b> ja sitten <b>Run anyway</b>.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="first">
+      <p><b>Ennen ensimmäistä synkronointia:</b> liitä kaukosäädin, avaa Varmuuskopio ja palautus ja valitse Luo varmuuskopio. Se kestää noin minuutin, ja sen avulla voi palata aiempaan tilaan.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2>Kysymykset</h2>
+    <div class="list">
+      <details><summary>Tarvitaanko Logitech-tili?</summary><p>Ei muokkaamiseen eikä synkronointiin. Logitech-kirjautumista tarvitaan yhteen asiaan: sellaisen laitemallin hakemiseen, jota sovellus ei ole vielä nähnyt, koska laitetietokanta on Logitechin palvelimilla. Sovellus tallentaa hakemansa tiedot paikalliseen tietokantaan tietokoneelle. Ilman kirjautumista komentoja voi edelleen opettaa alkuperäisestä kaukosäätimestä.</p></details>
+      <details><summary>Sulkiko Logitech palvelimet?</summary><p>Ei. Logitech ylläpitää niitä yhä. Freebeam ei tarvitse niitä muokkaamiseen eikä synkronointiin.</p></details>
+      <details><summary>Voiko tämä rikkoa kaukosäätimen?</summary><p>Varmuuskopiointi ja synkronointi ovat päivittäisessä käytössä Logitech Harmony Touch -kaukosäätimellä. Sovellus tarkistaa jokaisen määrityksen ennen kirjoittamista ja kieltäytyy kirjoittamasta malleihin, joita kukaan ei ole testannut. Ohjelmistossa voi silti olla virheitä, joten tee varmuuskopio ennen ensimmäistä synkronointia. Käyttö omalla vastuulla.</p></details>
+      <details><summary>Voiko kaukosäätimen palauttaa Logitechin ohjelmistoon?</summary><p>Kyllä. Logitechin ohjelmisto säilyttää omaa kopiotaan määrityksestä Logitech-tilillä eikä näe Freebeamissa tehtyjä muutoksia. Myöhempi synkronointi Logitechin ohjelmistosta voi korvata ne.</p></details>
+      <details><summary>Sisältääkö lataus Logitechin laiteohjelmistoa, kuvia tai laitetietoja?</summary><p>Ei. Se sisältää Freebeamin omaa koodia ja omia piirroksia. Laitetietokanta pysyy tietokoneella ja sisältää vain sen, minkä sovellus on hakenut käyttäjän omalla kirjautumisella.</p></details>
+      <details><summary>Lähettääkö sovellus tietoja jonnekin?</summary><p>Ei telemetriaa, ei päivitystarkistusta. Sovellus ottaa yhteyttä Logitechiin vain kirjautumisen jälkeen, ja Lahjoita-painike avaa Ko-fi-sivun selaimessa.</p></details>
+      <details><summary>Miksi lähdekoodi on suljettu?</summary><p>Lisenssiä ei ole vielä päätetty. Siihen asti julkaistaan vain valmis sovellus.</p></details>
+      <details><summary>Linux?</summary><p>Ei vielä.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="support" id="support">
+  <div class="wrap">
+    <div>
+      <h2>Tue projektia</h2>
+      <p>Freebeam on ilmainen, eikä lahjoitus avaa mitään: kaikki saavat saman sovelluksen. Lahjoituksilla hankitaan lisää Logitech Harmony -malleja testattaviksi, jotta useampi niistä saadaan synkronoitumaan.</p>
+    </div>
+    <a class="btn write" href="https://ko-fi.com/knutwurst">Lahjoita Ko-fi-palvelussa</a>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><p>Freebeam on itsenäinen projekti, joka ei ole sidoksissa Logitechiin eikä Logitechin hyväksymä tai sponsoroima. Tämä sivusto mainitsee Logitech Harmony -tuotteet vain kertoakseen, minkä kaukosäätimien kanssa sovellus toimii. Logitech, Logi, Harmony ja niiden logot ovat Logitech Europe S.A:n ja/tai sen tytäryhtiöiden tavaramerkkejä tai rekisteröityjä tavaramerkkejä Yhdysvalloissa ja/tai muissa maissa.</p><nav aria-label="Legal"><a href="../privacy.html">Tietosuoja</a><a href="https://github.com/freebeamremote/freebeam">GitHub</a></nav><p class="note">Tietosuojaseloste on saatavilla englanniksi ja saksaksi.</p></div></footer>
+
+<script>
+var FB = {"version": "Versio {v}", "pre": "esijulkaisu", "released": "julkaistu {date}", "none": "Ensimmäistä julkaisua ei ole vielä tehty. Linkit toimivat heti, kun se on julkaistu.", "forName": "Lataa: {name}", "yours": "Järjestelmäsi", "locale": "fi"};
+</script>
+<script src="../assets/site.js?v=cb07c2ed"></script>
+<script src="../assets/stats.js?v=2" defer></script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freebeam: offlinesynkronisering för Logitech Harmony-fjärrkontroller</title>
+<meta name="description" content="Freebeam redigerar och synkroniserar Logitech Harmony-fjärrkontroller via USB, utan Logitech-konto och utan molnet. Gratis för macOS och Windows.">
+<meta name="theme-color" content="#0b1424">
+<meta property="og:title" content="Freebeam">
+<meta property="og:description" content="Nativ offlineprogramvara för Logitech Harmony-fjärrkontroller. En fullständig synkronisering på cirka 20 sekunder.">
+<meta property="og:image" content="https://freebeamremote.github.io/assets/screens/activity.png">
+<link rel="canonical" href="https://freebeamremote.github.io/sv/">
+<link rel="alternate" hreflang="en" href="https://freebeamremote.github.io/">
+<link rel="alternate" hreflang="de" href="https://freebeamremote.github.io/de/">
+<link rel="alternate" hreflang="da" href="https://freebeamremote.github.io/da/">
+<link rel="alternate" hreflang="es" href="https://freebeamremote.github.io/es/">
+<link rel="alternate" hreflang="fi" href="https://freebeamremote.github.io/fi/">
+<link rel="alternate" hreflang="fr" href="https://freebeamremote.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://freebeamremote.github.io/it/">
+<link rel="alternate" hreflang="nl" href="https://freebeamremote.github.io/nl/">
+<link rel="alternate" hreflang="nb" href="https://freebeamremote.github.io/no/">
+<link rel="alternate" hreflang="pl" href="https://freebeamremote.github.io/pl/">
+<link rel="alternate" hreflang="pt" href="https://freebeamremote.github.io/pt/">
+<link rel="alternate" hreflang="ru" href="https://freebeamremote.github.io/ru/">
+<link rel="alternate" hreflang="sv" href="https://freebeamremote.github.io/sv/">
+<link rel="alternate" hreflang="x-default" href="https://freebeamremote.github.io/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48" media="(prefers-color-scheme: light)">
+<link rel="icon" href="../favicon-dark.ico" sizes="48x48" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preload" href="../fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=028f6906">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f-en" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></symbol><symbol id="f-de" viewBox="0 0 5 3"><rect width="5" height="1"/><rect y="1" width="5" height="1" fill="#D00"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="f-da" viewBox="0 0 37 28"><rect width="37" height="28" fill="#C8102E"/><rect x="12" width="4" height="28" fill="#fff"/><rect y="12" width="37" height="4" fill="#fff"/></symbol><symbol id="f-es" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="f-fi" viewBox="0 0 18 11"><rect width="18" height="11" fill="#fff"/><rect x="5" width="3" height="11" fill="#002F6C"/><rect y="4" width="18" height="3" fill="#002F6C"/></symbol><symbol id="f-fr" viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="f-it" viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol><symbol id="f-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol><symbol id="f-no" viewBox="0 0 22 16"><rect width="22" height="16" fill="#BA0C2F"/><rect x="6" width="4" height="16" fill="#fff"/><rect y="6" width="22" height="4" fill="#fff"/><rect x="7" width="2" height="16" fill="#00205B"/><rect y="7" width="22" height="2" fill="#00205B"/></symbol><symbol id="f-pl" viewBox="0 0 8 5"><rect width="8" height="2.5" fill="#fff"/><rect y="2.5" width="8" height="2.5" fill="#DC143C"/></symbol><symbol id="f-pt" viewBox="0 0 600 400"><rect width="240" height="400" fill="#060"/><rect x="240" width="360" height="400" fill="#F00"/><circle cx="240" cy="200" r="64" fill="none" stroke="#FFE000" stroke-width="22"/></symbol><symbol id="f-ru" viewBox="0 0 9 6"><rect width="9" height="2" fill="#fff"/><rect y="2" width="9" height="2" fill="#0039A6"/><rect y="4" width="9" height="2" fill="#D52B1E"/></symbol><symbol id="f-sv" viewBox="0 0 16 10"><rect width="16" height="10" fill="#006AA7"/><rect x="5" width="2" height="10" fill="#FECC02"/><rect y="4" width="16" height="2" fill="#FECC02"/></symbol></svg>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+
+<header class="bar">
+  <a class="home" href="#top"><img src="../assets/lockup-dark-tile.svg" width="109" height="40" alt="Freebeam"></a>
+  <nav aria-label="Freebeam">
+    <a href="#remotes">Fjärrkontroller</a>
+    <a href="#screens">Skärmbilder</a>
+    <a href="#why">Varför</a>
+    <a href="#faq">Vanliga frågor</a>
+    <a class="get" href="#download">Ladda ned</a>
+  </nav>
+  <details class="lang"><summary aria-label="Språk: Svenska"><svg class="flag" aria-hidden="true"><use href="#f-sv"/></svg><span>SV</span></summary><ul><li><a href="../da/" hreflang="da" lang="da" data-lang="da"><svg class="flag" aria-hidden="true"><use href="#f-da"/></svg>Dansk</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de"><svg class="flag" aria-hidden="true"><use href="#f-de"/></svg>Deutsch</a></li><li><a href="../" hreflang="en" lang="en" data-lang="en"><svg class="flag" aria-hidden="true"><use href="#f-en"/></svg>English</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es"><svg class="flag" aria-hidden="true"><use href="#f-es"/></svg>Español</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr"><svg class="flag" aria-hidden="true"><use href="#f-fr"/></svg>Français</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it"><svg class="flag" aria-hidden="true"><use href="#f-it"/></svg>Italiano</a></li><li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl"><svg class="flag" aria-hidden="true"><use href="#f-nl"/></svg>Nederlands</a></li><li><a href="../no/" hreflang="nb" lang="nb" data-lang="no"><svg class="flag" aria-hidden="true"><use href="#f-no"/></svg>Norsk</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl"><svg class="flag" aria-hidden="true"><use href="#f-pl"/></svg>Polski</a></li><li><a href="../pt/" hreflang="pt" lang="pt" data-lang="pt"><svg class="flag" aria-hidden="true"><use href="#f-pt"/></svg>Português</a></li><li><a href="../fi/" hreflang="fi" lang="fi" data-lang="fi"><svg class="flag" aria-hidden="true"><use href="#f-fi"/></svg>Suomi</a></li><li><a href="../sv/" hreflang="sv" lang="sv" data-lang="sv" aria-current="page"><svg class="flag" aria-hidden="true"><use href="#f-sv"/></svg>Svenska</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru"><svg class="flag" aria-hidden="true"><use href="#f-ru"/></svg>Русский</a></li></ul></details>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="copy">
+      <h1><img class="lockup" src="../assets/lockup-dark-tile.svg" width="565" height="208" alt="Freebeam"> <span>Offlinesynkronisering för Logitech Harmony®-fjärrkontroller</span></h1>
+      <p class="lead">Freebeam redigerar konfigurationen för en Logitech Harmony-fjärrkontroll på datorn och skriver den via USB. Inget moln, inget Logitech-konto, en fullständig synkronisering på cirka 20 sekunder.</p>
+      <div class="actions" id="heroActions">
+        <a class="btn write" id="heroGet" href="#download">Ladda ned gratis</a>
+        <a class="btn ghost" href="#install">Installation</a>
+      </div>
+      <p class="meta">macOS 12 eller senare på Apple Silicon och Intel. Windows 10 och 11.</p>
+    </div>
+    <figure class="stage">
+      <div class="window"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="Freebeam med knapparna för en aktivitet: en ritning av fjärrkontrollen till vänster, mottagarens kommandon till höger." fetchpriority="high"></div>
+      <div class="remote">
+        <svg class="beam" viewBox="0 0 400 1000" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="beamFill" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" stop-color="#3cf2c0" stop-opacity="1"/>
+              <stop offset=".4" stop-color="#4cc3ff" stop-opacity=".5"/>
+              <stop offset="1" stop-color="#4cc3ff" stop-opacity="0"/>
+            </linearGradient>
+            <filter id="beamBlur" x="-30%" y="-10%" width="160%" height="120%"><feGaussianBlur stdDeviation="14"/></filter>
+          </defs>
+          <polygon points="190,1000 210,1000 400,0 0,0" fill="url(#beamFill)" filter="url(#beamBlur)"/>
+          <polygon points="198,1000 202,1000 236,0 164,0" fill="url(#beamFill)" opacity=".7" filter="url(#beamBlur)"/>
+        </svg>
+        <img class="touch" src="../assets/hero-touch.webp" width="410" height="1352" alt="Ritning av en Logitech Harmony Touch">
+      </div>
+    </figure>
+  </div>
+  <div class="wrap"><p class="beta">Offentlig beta. Anslutning, säkerhetskopiering och synkronisering körs varje dag på en riktig Logitech Harmony Touch. Gör en säkerhetskopia före den första synkroniseringen.</p></div>
+</section>
+
+<section class="lineup" id="remotes">
+  <div class="wrap">
+    <h2>Gjord för Logitech Harmony-fjärrkontroller</h2>
+    <p class="lead">Freebeam kommunicerar med de fjärrkontroller som ansluts till en dator via USB. Varje modell har en egen ritning i appen, så knapparna tilldelas på en bild av samma fjärrkontroll som man håller i handen.</p>
+    <ul class="legend">
+      <li><span class="led full" aria-hidden="true"></span>Synkroniserar, bekräftat på hårdvara</li>
+      <li><span class="led edit" aria-hidden="true"></span>Öppna och redigera; synkronisering låses upp efter ett hårdvarutest</li>
+      <li><span class="led view" aria-hidden="true"></span>Endast visning; de här synkroniseras via sin hubb</li>
+    </ul>
+  </div>
+  <div class="shelf">
+    <ul>
+      <li class="full"><img src="../assets/remotes/HTouch.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Touch</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Synkroniserar, bekräftat på hårdvara</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H600.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>600</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Öppna och redigera; synkronisering låses upp efter ett hårdvarutest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H650.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>650</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Öppna och redigera; synkronisering låses upp efter ett hårdvarutest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H665.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>665</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Öppna och redigera; synkronisering låses upp efter ett hårdvarutest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H700.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>700</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Öppna och redigera; synkronisering låses upp efter ett hårdvarutest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H800.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>800</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Öppna och redigera; synkronisering låses upp efter ett hårdvarutest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HOne.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Öppna och redigera; synkronisering låses upp efter ett hårdvarutest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HElite.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Elite</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Öppna och redigera; synkronisering låses upp efter ett hårdvarutest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HElitePlus.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Elite Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Öppna och redigera; synkronisering låses upp efter ett hårdvarutest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HTouchPlus.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Touch Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Öppna och redigera; synkronisering låses upp efter ett hårdvarutest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimate.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Öppna och redigera; synkronisering låses upp efter ett hårdvarutest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimateOne.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Öppna och redigera; synkronisering låses upp efter ett hårdvarutest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimateHome.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate Home</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Öppna och redigera; synkronisering låses upp efter ett hårdvarutest</span></span></li>
+      <li class="view"><img src="../assets/remotes/HHomeControl.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Endast visning; de här synkroniseras via sin hubb</span></span></li>
+      <li class="view"><img src="../assets/remotes/HSmartControl.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Endast visning; de här synkroniseras via sin hubb</span></span></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <p class="small">Logitech Harmony Touch with Hub och Ultimate One with Hub: öppna och redigera, som modellerna utan hubb.</p>
+    <p class="small">Har du en av de bärnstensfärgade modellerna? Ett hårdvarutest låser upp synkronisering för alla. <a href="https://github.com/freebeamremote/freebeam/issues">Öppna ett ärende på GitHub</a> och ange modellnamnet.</p>
+    <p class="small quiet">Ritningar: Freebeams egna illustrationer, inga bilder från Logitech.</p>
+  </div>
+</section>
+
+<section class="shots" id="screens">
+  <div class="wrap">
+    <h2>Ett fönster för hela fjärrkontrollen</h2>
+    <div role="tablist" aria-label="Skärmbilder">
+      <button role="tab" id="t-keys" aria-selected="true" aria-controls="p-keys">Knappar</button>
+      <button role="tab" id="t-overview" aria-selected="false" aria-controls="p-overview" tabindex="-1">Översikt</button>
+      <button role="tab" id="t-touch" aria-selected="false" aria-controls="p-touch" tabindex="-1">Pekknappar</button>
+      <button role="tab" id="t-device" aria-selected="false" aria-controls="p-device" tabindex="-1">Enheter</button>
+      <button role="tab" id="t-backups" aria-selected="false" aria-controls="p-backups" tabindex="-1">Säkerhetskopior</button>
+    </div>
+    <figure role="tabpanel" id="p-keys" aria-labelledby="t-keys">
+      <div class="frame"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="Fliken Knappar för en aktivitet: fjärrkontrollens knappar till vänster, mottagarens kommandon till höger." loading="lazy"></div>
+      <figcaption>Välj en knapp på ritningen och sedan ett kommando, eller dra ett kommando till en knapp.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-overview" aria-labelledby="t-overview" hidden>
+      <div class="frame"><img src="../assets/screens/overview.webp" width="2000" height="1250" alt="Översiktssidan: anslutning, aktiviteter, enheter och väntande ändringar." loading="lazy"></div>
+      <figcaption>Översikten visar vad som finns på fjärrkontrollen och vad som väntar på nästa synkronisering.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-touch" aria-labelledby="t-touch" hidden>
+      <div class="frame"><img src="../assets/screens/touch.webp" width="2000" height="1250" alt="Fliken Pekknappar: knapparna på fjärrkontrollens skärm och de kommandon som kan läggas till." loading="lazy"></div>
+      <figcaption>Knapparna på fjärrkontrollens pekskärm. Flera kommandon kan läggas till på en gång.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-device" aria-labelledby="t-device" hidden>
+      <div class="frame"><img src="../assets/screens/device.webp" width="2000" height="1250" alt="Enhetsinställningar: av/på, ingångar och fördröjningar för en enhet på en sida." loading="lazy"></div>
+      <figcaption>Av/på, ingångar, fördröjningar och upprepningar för en enhet på en sida.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-backups" aria-labelledby="t-backups" hidden>
+      <div class="frame"><img src="../assets/screens/backups.webp" width="2000" height="1250" alt="Sidan Säkerhetskopiera och återställ med listan över säkerhetskopior för en fjärrkontroll." loading="lazy"></div>
+      <figcaption>En säkerhetskopia läser hela konfigurationen från fjärrkontrollen och sparar den som en kontrollerad ZIP-fil.</figcaption>
+    </figure>
+    <p class="quiet small">Skärmbilderna visar en demokonfiguration. Appen har bara ett mörkt tema.</p>
+  </div>
+</section>
+
+<section class="features" id="features">
+  <div class="wrap">
+    <h2>Det här redigerar Freebeam</h2>
+    <div class="cols">
+      <div>
+        <h3>Aktiviteter och enheter</h3>
+        <ul>
+          <li><b>Aktiviteter:</b> start- och avstängningsordning, ingångar, roller, skärmordning, duplicering</li>
+          <li><b>Knappar</b> på en ritning av fjärrkontrollen, och pekknapparna på dess skärm</li>
+          <li><b>Sekvenser:</b> upp till 25 kommandon och fördröjningar på en knapp</li>
+          <li><b>Enheter:</b> av/på, ingångar, fördröjningar, upprepningar av kommandon, kanalnummer</li>
+          <li><b>Lär in kommandon</b> från originalfjärrkontrollen (experimentellt)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Synkronisering med skyddsnät</h3>
+        <ul>
+          <li><b>Cirka 20 sekunder</b> för en fullständig synkronisering, uppmätt på en Logitech Harmony Touch</li>
+          <li><b>Ångra och gör om</b> för varje steg, och en lista över vad nästa synkronisering skriver</li>
+          <li><b>En kontroll före varje synkronisering</b> stoppar en konfiguration med trasiga länkar</li>
+          <li><b>Säkerhetskopior</b> som en enda ZIP-fil med en kontrollsumma för varje del</li>
+          <li><b>Ändringar som gjorts på själva fjärrkontrollen</b> följer med vid anslutning</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Gjord för daglig användning</h3>
+        <ul>
+          <li><b>13 språk,</b> från danska till ryska</li>
+          <li><b>Anslut och kör:</b> appen ansluter när kabeln sätts i</li>
+          <li><b>Dra och släpp</b> i alla listor</li>
+          <li><b>Inga bekräftelsedialoger</b> för sådant som Ångra kan återställa</li>
+          <li><b>Favoritkanaler</b> med egna logotyper (synkronisering väntar på ett hårdvarutest)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div>
+      <h2>Logitech driver fortfarande servrarna. Programvaran runt dem har blivit gammal.</h2>
+    </div>
+    <div>
+      <dl>
+        <div>
+          <dt>På en Mac</dt>
+          <dd>Den officiella appen är en Intel-version från januari 2022. Mac-datorer med Apple Silicon kör den via Rosetta 2, och Apple har angett macOS 27 som den sista versionen med fullt stöd för Rosetta.</dd>
+        </div>
+        <div>
+          <dt>På Windows</dt>
+          <dd>Den officiella appen bygger på Microsoft Silverlight. Microsoft avslutade allt stöd för Silverlight den 12 oktober 2021.</dd>
+        </div>
+        <div>
+          <dt>Överallt</dt>
+          <dd>Båda apparna laddar sina skärmar från Logitechs servrar och kräver ett onlinekonto. Varje ändring går en vända via molnet, och under serveravbrott kunde ingen fjärrkontroll synkroniseras.</dd>
+        </div>
+      </dl>
+      <p class="after">Freebeam hoppar över den omvägen. Appen bygger fjärrkontrollens konfiguration på datorn och skriver den direkt via USB-kabeln, med en egen implementering av USB-protokollet och konfigurationsformatet.</p>
+    </div>
+  </div>
+</section>
+
+<section class="download" id="download">
+  <div class="wrap">
+    <h2>Ladda ned</h2>
+    <p>Gratis, ingen registrering. Nedladdningen startar direkt från GitHub. Varje version anger en SHA-256-kontrollsumma för varje fil.</p>
+    <div class="get">
+      <div class="sys">
+        <h3>macOS 12 eller senare</h3>
+        <div class="pair">
+          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-macOS-arm64.dmg">
+            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 och senare</span><code>Freebeam-0.0.1-macOS-arm64.dmg</code><small class="size"></small></a>
+          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-macOS-x86_64.dmg">
+            <small class="you" hidden></small><b>Intel</b><span>Mac-datorer till och med 2020</span><code>Freebeam-0.0.1-macOS-x86_64.dmg</code><small class="size"></small></a>
+        </div>
+        <p class="small quiet">Vilken Mac? Apple-menyn > Om den här datorn: en rad &quot;Chip&quot; betyder Apple Silicon, en rad &quot;Processor&quot; betyder Intel.</p>
+      </div>
+      <div class="sys">
+        <h3>Windows 10 och 11</h3>
+        <div class="pair">
+          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-Windows-x64.zip">
+            <small class="you" hidden></small><b>Windows</b><span>64-bitars, ZIP</span><code>Freebeam-0.0.1-Windows-x64.zip</code><small class="size"></small></a>
+        </div>
+      </div>
+    </div>
+    <p class="relmeta" id="relMeta" hidden></p>
+    <p class="small quiet">Dessutom behövs fjärrkontrollens USB-kabel. Versionsinformation och äldre versioner: <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">alla versioner på GitHub</a>.</p>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="wrap">
+    <h2>Öppna appen första gången</h2>
+    <p>Freebeam är inte signerad av Apple eller Microsoft. Så här öppnas appen första gången:</p>
+    <div class="two">
+      <div>
+        <h3>macOS</h3>
+        <p>Öppna <code>.dmg</code>-filen och dubbelklicka på <b>Install Freebeam.command</b>. Skriptet kopierar Freebeam till Appar, tar bort karantänflaggan från kopian och startar appen.</p>
+        <p class="sub">Manuellt:</p>
+        <ol>
+          <li>Öppna <code>.dmg</code>-filen och dra Freebeam till Appar.</li>
+          <li>Öppna Freebeam. macOS meddelar att appen inte kan kontrolleras.</li>
+          <li>Öppna Systeminställningar > Integritet och säkerhet, rulla nedåt och klicka på <b>Öppna ändå</b>. På macOS 12 till 14 fungerar det också att högerklicka på appen och välja Öppna.</li>
+        </ol>
+        <p class="sub">Eller ta bort karantänflaggan i Terminal:</p>
+        <pre><code>xattr -dr com.apple.quarantine "/Applications/Freebeam.app"</code></pre>
+        <p class="sub">Eller ladda ned och installera i Terminal. En fil som <code>curl</code> laddar ned får ingen karantänflagga. <code>V</code> är versionen:</p>
+        <pre class="cmd"><code id="curlCmd">V=0.0.1
+curl -fL -o /tmp/Freebeam.dmg \
+  &quot;https://github.com/freebeamremote/freebeam/releases/download/v$V/Freebeam-$V-macOS-$(uname -m).dmg&quot; &amp;&amp;
+hdiutil attach -nobrowse -quiet -mountpoint /tmp/freebeam-dmg /tmp/Freebeam.dmg &amp;&amp;
+ditto /tmp/freebeam-dmg/Freebeam.app /Applications/Freebeam.app &amp;&amp;
+hdiutil detach -quiet /tmp/freebeam-dmg &amp;&amp;
+open /Applications/Freebeam.app</code></pre>
+      </div>
+      <div>
+        <h3>Windows</h3>
+        <ol>
+          <li>Packa upp nedladdningen i en mapp.</li>
+          <li>Starta <code>Freebeam.exe</code>.</li>
+          <li>SmartScreen visar "Windows protected your PC". Klicka på <b>More info</b> och sedan på <b>Run anyway</b>.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="first">
+      <p><b>Före den första synkroniseringen:</b> anslut fjärrkontrollen, öppna Säkerhetskopiera och återställ och klicka på Skapa säkerhetskopia. Det tar cirka en minut och ger en väg tillbaka.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2>Frågor</h2>
+    <div class="list">
+      <details><summary>Behövs ett Logitech-konto?</summary><p>Inte för redigering och synkronisering. En Logitech-inloggning behövs för en sak: att slå upp en enhetsmodell som appen inte har sett tidigare, eftersom enhetsdatabasen finns på Logitechs servrar. Appen sparar det som har hämtats i en lokal databas på datorn. Utan inloggning kan kommandon fortfarande läras in från originalfjärrkontrollen.</p></details>
+      <details><summary>Har Logitech stängt ned servrarna?</summary><p>Nej. Logitech driver dem fortfarande. Freebeam behöver dem inte för redigering och synkronisering.</p></details>
+      <details><summary>Kan det här förstöra en fjärrkontroll?</summary><p>Säkerhetskopiering och synkronisering körs varje dag på en Logitech Harmony Touch. Appen kontrollerar varje konfiguration innan den skriver och vägrar att skriva till modeller som ingen har testat. Programvara kan ändå ha buggar, så gör en säkerhetskopia före den första synkroniseringen. Användning sker på egen risk.</p></details>
+      <details><summary>Kan fjärrkontrollen gå tillbaka till Logitechs programvara?</summary><p>Ja. Logitechs programvara har en egen kopia av konfigurationen i Logitech-kontot och ser inte ändringar som har gjorts i Freebeam. En senare synkronisering från Logitechs programvara kan skriva över dem.</p></details>
+      <details><summary>Innehåller nedladdningen firmware, bilder eller enhetsdata från Logitech?</summary><p>Nej. Den innehåller Freebeams egen kod och egna ritningar. Enhetsdatabasen stannar på datorn och innehåller bara det som appen har hämtat med användarens egen inloggning.</p></details>
+      <details><summary>Skickar appen data någonstans?</summary><p>Ingen telemetri, ingen uppdateringskontroll. Appen kontaktar Logitech endast efter en inloggning, och knappen Donera öppnar Ko-fi i webbläsaren.</p></details>
+      <details><summary>Varför är källkoden stängd?</summary><p>Licensen är inte bestämd än. Till dess publiceras bara den färdiga appen.</p></details>
+      <details><summary>Linux?</summary><p>Inte än.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="support" id="support">
+  <div class="wrap">
+    <div>
+      <h2>Stöd projektet</h2>
+      <p>Freebeam är gratis, och en donation låser inte upp något: alla får samma app. Donationer bekostar fler Logitech Harmony-modeller för tester, så att fler av dem kan synkroniseras.</p>
+    </div>
+    <a class="btn write" href="https://ko-fi.com/knutwurst">Donera på Ko-fi</a>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><p>Freebeam är ett oberoende projekt som inte är anslutet till, godkänt av eller sponsrat av Logitech. Den här webbplatsen nämner Logitech Harmony-produkter enbart för att ange vilka fjärrkontroller appen fungerar med. Logitech, Logi, Harmony och deras logotyper är varumärken eller registrerade varumärken som tillhör Logitech Europe S.A. och/eller dess dotterbolag i USA och/eller andra länder.</p><nav aria-label="Legal"><a href="../privacy.html">Integritet</a><a href="https://github.com/freebeamremote/freebeam">GitHub</a></nav><p class="note">Integritetsmeddelandet finns på engelska och tyska.</p></div></footer>
+
+<script>
+var FB = {"version": "Version {v}", "pre": "förhandsversion", "released": "publicerad {date}", "none": "Den första versionen är inte ute än. Länkarna fungerar så snart den har publicerats.", "forName": "Ladda ned för {name}", "yours": "Ditt system", "locale": "sv"};
+</script>
+<script src="../assets/site.js?v=cb07c2ed"></script>
+<script src="../assets/stats.js?v=2" defer></script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freebeam: офлайн-синхронизация пультов Logitech Harmony</title>
+<meta name="description" content="Freebeam редактирует и синхронизирует пульты Logitech Harmony по USB без учетной записи Logitech и без облака. Бесплатно для macOS и Windows.">
+<meta name="theme-color" content="#0b1424">
+<meta property="og:title" content="Freebeam">
+<meta property="og:description" content="Нативная офлайн-программа для пультов Logitech Harmony. Полная синхронизация примерно за 20 секунд.">
+<meta property="og:image" content="https://freebeamremote.github.io/assets/screens/activity.png">
+<link rel="canonical" href="https://freebeamremote.github.io/ru/">
+<link rel="alternate" hreflang="en" href="https://freebeamremote.github.io/">
+<link rel="alternate" hreflang="de" href="https://freebeamremote.github.io/de/">
+<link rel="alternate" hreflang="da" href="https://freebeamremote.github.io/da/">
+<link rel="alternate" hreflang="es" href="https://freebeamremote.github.io/es/">
+<link rel="alternate" hreflang="fi" href="https://freebeamremote.github.io/fi/">
+<link rel="alternate" hreflang="fr" href="https://freebeamremote.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://freebeamremote.github.io/it/">
+<link rel="alternate" hreflang="nl" href="https://freebeamremote.github.io/nl/">
+<link rel="alternate" hreflang="nb" href="https://freebeamremote.github.io/no/">
+<link rel="alternate" hreflang="pl" href="https://freebeamremote.github.io/pl/">
+<link rel="alternate" hreflang="pt" href="https://freebeamremote.github.io/pt/">
+<link rel="alternate" hreflang="ru" href="https://freebeamremote.github.io/ru/">
+<link rel="alternate" hreflang="sv" href="https://freebeamremote.github.io/sv/">
+<link rel="alternate" hreflang="x-default" href="https://freebeamremote.github.io/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48" media="(prefers-color-scheme: light)">
+<link rel="icon" href="../favicon-dark.ico" sizes="48x48" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preload" href="../fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=028f6906">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f-en" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></symbol><symbol id="f-de" viewBox="0 0 5 3"><rect width="5" height="1"/><rect y="1" width="5" height="1" fill="#D00"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="f-da" viewBox="0 0 37 28"><rect width="37" height="28" fill="#C8102E"/><rect x="12" width="4" height="28" fill="#fff"/><rect y="12" width="37" height="4" fill="#fff"/></symbol><symbol id="f-es" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="f-fi" viewBox="0 0 18 11"><rect width="18" height="11" fill="#fff"/><rect x="5" width="3" height="11" fill="#002F6C"/><rect y="4" width="18" height="3" fill="#002F6C"/></symbol><symbol id="f-fr" viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="f-it" viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol><symbol id="f-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol><symbol id="f-no" viewBox="0 0 22 16"><rect width="22" height="16" fill="#BA0C2F"/><rect x="6" width="4" height="16" fill="#fff"/><rect y="6" width="22" height="4" fill="#fff"/><rect x="7" width="2" height="16" fill="#00205B"/><rect y="7" width="22" height="2" fill="#00205B"/></symbol><symbol id="f-pl" viewBox="0 0 8 5"><rect width="8" height="2.5" fill="#fff"/><rect y="2.5" width="8" height="2.5" fill="#DC143C"/></symbol><symbol id="f-pt" viewBox="0 0 600 400"><rect width="240" height="400" fill="#060"/><rect x="240" width="360" height="400" fill="#F00"/><circle cx="240" cy="200" r="64" fill="none" stroke="#FFE000" stroke-width="22"/></symbol><symbol id="f-ru" viewBox="0 0 9 6"><rect width="9" height="2" fill="#fff"/><rect y="2" width="9" height="2" fill="#0039A6"/><rect y="4" width="9" height="2" fill="#D52B1E"/></symbol><symbol id="f-sv" viewBox="0 0 16 10"><rect width="16" height="10" fill="#006AA7"/><rect x="5" width="2" height="10" fill="#FECC02"/><rect y="4" width="16" height="2" fill="#FECC02"/></symbol></svg>
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<header class="bar">
+  <a class="home" href="#top"><img src="../assets/lockup-dark-tile.svg" width="109" height="40" alt="Freebeam"></a>
+  <nav aria-label="Freebeam">
+    <a href="#remotes">Пульты</a>
+    <a href="#screens">Снимки экрана</a>
+    <a href="#why">Зачем</a>
+    <a href="#faq">Вопросы</a>
+    <a class="get" href="#download">Скачать</a>
+  </nav>
+  <details class="lang"><summary aria-label="Язык: Русский"><svg class="flag" aria-hidden="true"><use href="#f-ru"/></svg><span>RU</span></summary><ul><li><a href="../da/" hreflang="da" lang="da" data-lang="da"><svg class="flag" aria-hidden="true"><use href="#f-da"/></svg>Dansk</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de"><svg class="flag" aria-hidden="true"><use href="#f-de"/></svg>Deutsch</a></li><li><a href="../" hreflang="en" lang="en" data-lang="en"><svg class="flag" aria-hidden="true"><use href="#f-en"/></svg>English</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es"><svg class="flag" aria-hidden="true"><use href="#f-es"/></svg>Español</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr"><svg class="flag" aria-hidden="true"><use href="#f-fr"/></svg>Français</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it"><svg class="flag" aria-hidden="true"><use href="#f-it"/></svg>Italiano</a></li><li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl"><svg class="flag" aria-hidden="true"><use href="#f-nl"/></svg>Nederlands</a></li><li><a href="../no/" hreflang="nb" lang="nb" data-lang="no"><svg class="flag" aria-hidden="true"><use href="#f-no"/></svg>Norsk</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl"><svg class="flag" aria-hidden="true"><use href="#f-pl"/></svg>Polski</a></li><li><a href="../pt/" hreflang="pt" lang="pt" data-lang="pt"><svg class="flag" aria-hidden="true"><use href="#f-pt"/></svg>Português</a></li><li><a href="../fi/" hreflang="fi" lang="fi" data-lang="fi"><svg class="flag" aria-hidden="true"><use href="#f-fi"/></svg>Suomi</a></li><li><a href="../sv/" hreflang="sv" lang="sv" data-lang="sv"><svg class="flag" aria-hidden="true"><use href="#f-sv"/></svg>Svenska</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru" aria-current="page"><svg class="flag" aria-hidden="true"><use href="#f-ru"/></svg>Русский</a></li></ul></details>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="copy">
+      <h1><img class="lockup" src="../assets/lockup-dark-tile.svg" width="565" height="208" alt="Freebeam"> <span>Офлайн-синхронизация пультов Logitech Harmony®</span></h1>
+      <p class="lead">Freebeam редактирует конфигурацию пульта Logitech Harmony на компьютере и записывает ее по USB. Без облака, без учетной записи Logitech, полная синхронизация примерно за 20 секунд.</p>
+      <div class="actions" id="heroActions">
+        <a class="btn write" id="heroGet" href="#download">Скачать бесплатно</a>
+        <a class="btn ghost" href="#install">Установка</a>
+      </div>
+      <p class="meta">macOS 12 или новее на Apple Silicon и Intel. Windows 10 и 11.</p>
+    </div>
+    <figure class="stage">
+      <div class="window"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="Freebeam с кнопками процесса: слева рисунок пульта, справа команды ресивера." fetchpriority="high"></div>
+      <div class="remote">
+        <svg class="beam" viewBox="0 0 400 1000" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="beamFill" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" stop-color="#3cf2c0" stop-opacity="1"/>
+              <stop offset=".4" stop-color="#4cc3ff" stop-opacity=".5"/>
+              <stop offset="1" stop-color="#4cc3ff" stop-opacity="0"/>
+            </linearGradient>
+            <filter id="beamBlur" x="-30%" y="-10%" width="160%" height="120%"><feGaussianBlur stdDeviation="14"/></filter>
+          </defs>
+          <polygon points="190,1000 210,1000 400,0 0,0" fill="url(#beamFill)" filter="url(#beamBlur)"/>
+          <polygon points="198,1000 202,1000 236,0 164,0" fill="url(#beamFill)" opacity=".7" filter="url(#beamBlur)"/>
+        </svg>
+        <img class="touch" src="../assets/hero-touch.webp" width="410" height="1352" alt="Рисунок Logitech Harmony Touch">
+      </div>
+    </figure>
+  </div>
+  <div class="wrap"><p class="beta">Публичная бета-версия. Подключение, резервное копирование и синхронизация каждый день работают на реальном Logitech Harmony Touch. Перед первой синхронизацией рекомендуется создать резервную копию.</p></div>
+</section>
+
+<section class="lineup" id="remotes">
+  <div class="wrap">
+    <h2>Для пультов Logitech Harmony</h2>
+    <p class="lead">Freebeam работает с пультами, которые подключаются к компьютеру по USB. У каждой модели в приложении есть собственный рисунок, поэтому кнопки назначаются на изображении того самого пульта, который в руках.</p>
+    <ul class="legend">
+      <li><span class="led full" aria-hidden="true"></span>Синхронизация подтверждена на устройстве</li>
+      <li><span class="led edit" aria-hidden="true"></span>Открытие и редактирование; синхронизация станет доступна после проверки на устройстве</li>
+      <li><span class="led view" aria-hidden="true"></span>Только просмотр; эти модели синхронизируются через свой хаб</li>
+    </ul>
+  </div>
+  <div class="shelf">
+    <ul>
+      <li class="full"><img src="../assets/remotes/HTouch.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Touch</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Синхронизация подтверждена на устройстве</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H600.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>600</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Открытие и редактирование; синхронизация станет доступна после проверки на устройстве</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H650.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>650</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Открытие и редактирование; синхронизация станет доступна после проверки на устройстве</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H665.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>665</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Открытие и редактирование; синхронизация станет доступна после проверки на устройстве</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H700.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>700</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Открытие и редактирование; синхронизация станет доступна после проверки на устройстве</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H800.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>800</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Открытие и редактирование; синхронизация станет доступна после проверки на устройстве</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HOne.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Открытие и редактирование; синхронизация станет доступна после проверки на устройстве</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HElite.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Elite</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Открытие и редактирование; синхронизация станет доступна после проверки на устройстве</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HElitePlus.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Elite Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Открытие и редактирование; синхронизация станет доступна после проверки на устройстве</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HTouchPlus.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Touch Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Открытие и редактирование; синхронизация станет доступна после проверки на устройстве</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimate.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Открытие и редактирование; синхронизация станет доступна после проверки на устройстве</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimateOne.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Открытие и редактирование; синхронизация станет доступна после проверки на устройстве</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimateHome.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate Home</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Открытие и редактирование; синхронизация станет доступна после проверки на устройстве</span></span></li>
+      <li class="view"><img src="../assets/remotes/HHomeControl.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Только просмотр; эти модели синхронизируются через свой хаб</span></span></li>
+      <li class="view"><img src="../assets/remotes/HSmartControl.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Только просмотр; эти модели синхронизируются через свой хаб</span></span></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <p class="small">Logitech Harmony Touch с хабом и Logitech Harmony Ultimate One с хабом: открытие и редактирование, как у моделей без хаба.</p>
+    <p class="small">Владельцы одной из моделей, отмеченных янтарным цветом, могут открыть синхронизацию для всех, проверив ее на своем пульте: достаточно <a href="https://github.com/freebeamremote/freebeam/issues">создать обращение на GitHub</a> с названием модели.</p>
+    <p class="small quiet">Рисунки: собственная графика Freebeam, без изображений Logitech.</p>
+  </div>
+</section>
+
+<section class="shots" id="screens">
+  <div class="wrap">
+    <h2>Одно окно для всего пульта</h2>
+    <div role="tablist" aria-label="Снимки экрана">
+      <button role="tab" id="t-keys" aria-selected="true" aria-controls="p-keys">Кнопки</button>
+      <button role="tab" id="t-overview" aria-selected="false" aria-controls="p-overview" tabindex="-1">Обзор</button>
+      <button role="tab" id="t-touch" aria-selected="false" aria-controls="p-touch" tabindex="-1">Сенсорные кнопки</button>
+      <button role="tab" id="t-device" aria-selected="false" aria-controls="p-device" tabindex="-1">Устройства</button>
+      <button role="tab" id="t-backups" aria-selected="false" aria-controls="p-backups" tabindex="-1">Резервные копии</button>
+    </div>
+    <figure role="tabpanel" id="p-keys" aria-labelledby="t-keys">
+      <div class="frame"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="Вкладка &quot;Кнопки&quot; процесса: слева кнопки пульта, справа команды ресивера." loading="lazy"></div>
+      <figcaption>Выбрать кнопку на рисунке, затем команду, или перетащить команду на кнопку.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-overview" aria-labelledby="t-overview" hidden>
+      <div class="frame"><img src="../assets/screens/overview.webp" width="2000" height="1250" alt="Страница &quot;Обзор&quot;: подключение, процессы, устройства и неотправленные изменения." loading="lazy"></div>
+      <figcaption>Обзор показывает, что есть на пульте и что ждет следующей синхронизации.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-touch" aria-labelledby="t-touch" hidden>
+      <div class="frame"><img src="../assets/screens/touch.webp" width="2000" height="1250" alt="Вкладка &quot;Сенсорные кнопки&quot;: кнопки на экране пульта и команды для добавления." loading="lazy"></div>
+      <figcaption>Кнопки на сенсорном экране пульта. Можно добавить сразу несколько команд.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-device" aria-labelledby="t-device" hidden>
+      <div class="frame"><img src="../assets/screens/device.webp" width="2000" height="1250" alt="Настройки устройства: питание, входы и задержки устройства на одной странице." loading="lazy"></div>
+      <figcaption>Питание, входы, задержки и повторы команд устройства на одной странице.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-backups" aria-labelledby="t-backups" hidden>
+      <div class="frame"><img src="../assets/screens/backups.webp" width="2000" height="1250" alt="Страница &quot;Резервные копии&quot; со списком резервных копий одного пульта." loading="lazy"></div>
+      <figcaption>Резервная копия считывает всю конфигурацию с пульта и хранит ее в одном проверенном ZIP-файле.</figcaption>
+    </figure>
+    <p class="quiet small">На снимках экрана показана демонстрационная конфигурация. У приложения есть только темная тема.</p>
+  </div>
+</section>
+
+<section class="features" id="features">
+  <div class="wrap">
+    <h2>Что редактирует Freebeam</h2>
+    <div class="cols">
+      <div>
+        <h3>Процессы и устройства</h3>
+        <ul>
+          <li><b>Процессы:</b> порядок включения и выключения, входы, роли, порядок на экране, дублирование</li>
+          <li><b>Кнопки</b> на рисунке пульта и кнопки на его сенсорном экране</li>
+          <li><b>Последовательности:</b> до 25 команд и задержек на одной кнопке</li>
+          <li><b>Устройства:</b> питание, входы, задержки, повторы команд, номера каналов</li>
+          <li><b>Обучение командам</b> с исходного пульта (экспериментально)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Синхронизация со страховкой</h3>
+        <ul>
+          <li><b>Около 20 секунд</b> на полную синхронизацию, измерено на Logitech Harmony Touch</li>
+          <li><b>"Отменить" и "Повторить"</b> для каждого шага и список того, что запишет следующая синхронизация</li>
+          <li><b>Проверка перед каждой синхронизацией</b> отклоняет конфигурацию с битыми ссылками</li>
+          <li><b>Резервные копии</b> в одном ZIP-файле с контрольной суммой для каждой части</li>
+          <li><b>Изменения, сделанные на самом пульте,</b> переносятся при подключении</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Для повседневной работы</h3>
+        <ul>
+          <li><b>13 языков,</b> от датского до русского</li>
+          <li><b>Достаточно подключить:</b> приложение подключается, как только вставлен кабель</li>
+          <li><b>Перетаскивание</b> в каждом списке</li>
+          <li><b>Без окон подтверждения</b> для всего, что можно вернуть через "Отменить"</li>
+          <li><b>Избранные каналы</b> с собственными логотипами (синхронизация ждет проверки на устройстве)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div>
+      <h2>Logitech по-прежнему поддерживает серверы. Устарели программы вокруг них.</h2>
+    </div>
+    <div>
+      <dl>
+        <div>
+          <dt>На Mac</dt>
+          <dd>Официальное приложение собрано для Intel в январе 2022 года. Mac с Apple Silicon запускают его через Rosetta 2, а Apple назвала macOS 27 последним выпуском с полной поддержкой Rosetta.</dd>
+        </div>
+        <div>
+          <dt>В Windows</dt>
+          <dd>Официальное приложение построено на Microsoft Silverlight. Microsoft полностью прекратила поддержку Silverlight 12 октября 2021 года.</dd>
+        </div>
+        <div>
+          <dt>Везде</dt>
+          <dd>Оба приложения загружают свои экраны с серверов Logitech и требуют онлайн-учетную запись. Каждое изменение проходит через облако, и во время сбоев серверов ни один пульт не мог синхронизироваться.</dd>
+        </div>
+      </dl>
+      <p class="after">Freebeam обходится без этого пути. Он собирает конфигурацию пульта на компьютере и записывает ее напрямую по кабелю USB, используя собственную реализацию протокола USB и формата конфигурации.</p>
+    </div>
+  </div>
+</section>
+
+<section class="download" id="download">
+  <div class="wrap">
+    <h2>Скачать</h2>
+    <p>Бесплатно, без регистрации. Загрузка идет напрямую с GitHub. В каждом выпуске указана контрольная сумма SHA-256 для каждого файла.</p>
+    <div class="get">
+      <div class="sys">
+        <h3>macOS 12 или новее</h3>
+        <div class="pair">
+          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-macOS-arm64.dmg">
+            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 и новее</span><code>Freebeam-0.0.1-macOS-arm64.dmg</code><small class="size"></small></a>
+          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-macOS-x86_64.dmg">
+            <small class="you" hidden></small><b>Intel</b><span>Mac до 2020 года</span><code>Freebeam-0.0.1-macOS-x86_64.dmg</code><small class="size"></small></a>
+        </div>
+        <p class="small quiet">Какой Mac? Меню Apple > Об этом Mac: строка &quot;Чип&quot; означает Apple Silicon, строка &quot;Процессор&quot; означает Intel.</p>
+      </div>
+      <div class="sys">
+        <h3>Windows 10 и 11</h3>
+        <div class="pair">
+          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-Windows-x64.zip">
+            <small class="you" hidden></small><b>Windows</b><span>64-разрядная, ZIP</span><code>Freebeam-0.0.1-Windows-x64.zip</code><small class="size"></small></a>
+        </div>
+      </div>
+    </div>
+    <p class="relmeta" id="relMeta" hidden></p>
+    <p class="small quiet">Также нужен USB-кабель пульта. Примечания к выпуску и старые версии: <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">все выпуски на GitHub</a>.</p>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="wrap">
+    <h2>Первый запуск</h2>
+    <p>Freebeam не подписан ни Apple, ни Microsoft. Чтобы открыть его в первый раз:</p>
+    <div class="two">
+      <div>
+        <h3>macOS</h3>
+        <p>Открыть <code>.dmg</code> и дважды щелкнуть <b>Install Freebeam.command</b>. Скрипт копирует Freebeam в папку "Программы", снимает с этой копии флаг карантина и запускает приложение.</p>
+        <p class="sub">Вручную:</p>
+        <ol>
+          <li>Открыть <code>.dmg</code> и перетащить Freebeam в папку "Программы".</li>
+          <li>Открыть Freebeam. macOS сообщит, что не может проверить приложение.</li>
+          <li>Открыть "Системные настройки" > "Конфиденциальность и безопасность", прокрутить вниз и нажать <b>Все равно открыть</b>. В macOS с 12 по 14 также можно щелкнуть приложение правой кнопкой мыши и выбрать "Открыть".</li>
+        </ol>
+        <p class="sub">Или снять флаг карантина в Терминале:</p>
+        <pre><code>xattr -dr com.apple.quarantine "/Applications/Freebeam.app"</code></pre>
+        <p class="sub">Или скачать и установить в Терминале. Файл, загруженный через <code>curl</code>, не получает флага карантина. <code>V</code> — номер версии:</p>
+        <pre class="cmd"><code id="curlCmd">V=0.0.1
+curl -fL -o /tmp/Freebeam.dmg \
+  &quot;https://github.com/freebeamremote/freebeam/releases/download/v$V/Freebeam-$V-macOS-$(uname -m).dmg&quot; &amp;&amp;
+hdiutil attach -nobrowse -quiet -mountpoint /tmp/freebeam-dmg /tmp/Freebeam.dmg &amp;&amp;
+ditto /tmp/freebeam-dmg/Freebeam.app /Applications/Freebeam.app &amp;&amp;
+hdiutil detach -quiet /tmp/freebeam-dmg &amp;&amp;
+open /Applications/Freebeam.app</code></pre>
+      </div>
+      <div>
+        <h3>Windows</h3>
+        <ol>
+          <li>Распаковать загруженный архив в папку.</li>
+          <li>Запустить <code>Freebeam.exe</code>.</li>
+          <li>SmartScreen показывает сообщение "Система Windows защитила ваш компьютер". Нажать <b>Подробнее</b>, затем <b>Выполнить в любом случае</b>.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="first">
+      <p><b>Перед первой синхронизацией:</b> подключить пульт, открыть раздел "Резервные копии" и нажать "Создать резервную копию". Это займет около минуты и оставит путь назад.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2>Вопросы</h2>
+    <div class="list">
+      <details><summary>Нужна ли учетная запись Logitech?</summary><p>Для редактирования и синхронизации нет. Вход в Logitech нужен только для одного: для поиска модели устройства, которую приложение еще не знает, потому что база данных устройств находится на серверах Logitech. Полученные данные приложение хранит в локальной базе данных на компьютере. Без входа пульт по-прежнему можно обучить командам с исходного пульта.</p></details>
+      <details><summary>Logitech отключила серверы?</summary><p>Нет. Logitech по-прежнему их поддерживает. Для редактирования и синхронизации они Freebeam не нужны.</p></details>
+      <details><summary>Может ли это повредить пульт?</summary><p>Резервное копирование и синхронизация каждый день работают на Logitech Harmony Touch. Приложение проверяет каждую конфигурацию перед записью и отказывается записывать на модели, которые никто не проверял. Ошибки в программе все же возможны, поэтому перед первой синхронизацией рекомендуется создать резервную копию. Использование на свой страх и риск.</p></details>
+      <details><summary>Можно ли вернуть пульт к программе Logitech?</summary><p>Да. Программа Logitech хранит собственную копию настройки в учетной записи Logitech и не видит изменений, сделанных в Freebeam. Последующая синхронизация из программы Logitech может их перезаписать.</p></details>
+      <details><summary>Содержит ли загрузка прошивку, изображения или данные устройств Logitech?</summary><p>Нет. Она содержит собственный код и рисунки Freebeam. База данных устройств остается на компьютере и содержит только то, что приложение загрузило после входа пользователя в собственную учетную запись.</p></details>
+      <details><summary>Отправляет ли приложение куда-либо данные?</summary><p>Никакой телеметрии, никакой проверки обновлений. Приложение обращается к Logitech только после входа, а кнопка &quot;Пожертвовать&quot; открывает Ko-fi в браузере.</p></details>
+      <details><summary>Почему исходный код закрыт?</summary><p>Лицензия еще не выбрана. До тех пор публикуется только готовое приложение.</p></details>
+      <details><summary>Linux?</summary><p>Пока нет.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="support" id="support">
+  <div class="wrap">
+    <div>
+      <h2>Поддержать проект</h2>
+      <p>Freebeam бесплатен, и пожертвование ничего не открывает: все получают одно и то же приложение. На пожертвования покупаются другие модели Logitech Harmony для тестирования, чтобы синхронизироваться могло больше моделей.</p>
+    </div>
+    <a class="btn write" href="https://ko-fi.com/knutwurst">Пожертвовать через Ko-fi</a>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><p>Freebeam — независимый проект, не связанный с Logitech, не одобренный и не спонсируемый ею. Этот сайт упоминает продукты Logitech Harmony только для того, чтобы указать, с какими пультами работает приложение. Logitech, Logi, Harmony и их логотипы являются товарными знаками или зарегистрированными товарными знаками Logitech Europe S.A. и/или ее аффилированных лиц в США и/или других странах.</p><nav aria-label="Legal"><a href="../privacy.html">Конфиденциальность</a><a href="https://github.com/freebeamremote/freebeam">GitHub</a></nav><p class="note">Уведомление о конфиденциальности доступно на английском и немецком языках.</p></div></footer>
+
+<script>
+var FB = {"version": "Версия {v}", "pre": "предварительный выпуск", "released": "выпущена {date}", "none": "Первый выпуск еще не вышел. Ссылки заработают сразу после его публикации.", "forName": "Скачать для {name}", "yours": "Эта система", "locale": "ru"};
+</script>
+<script src="../assets/site.js?v=cb07c2ed"></script>
+<script src="../assets/stats.js?v=2" defer></script>
+</body>
+</html>

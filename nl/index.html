@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freebeam: offline synchroniseren voor Logitech Harmony-afstandsbedieningen</title>
+<meta name="description" content="Freebeam bewerkt en synchroniseert Logitech Harmony-afstandsbedieningen via USB, zonder Logitech-account en zonder cloud. Gratis voor macOS en Windows.">
+<meta name="theme-color" content="#0b1424">
+<meta property="og:title" content="Freebeam">
+<meta property="og:description" content="Native offline software voor Logitech Harmony-afstandsbedieningen. Een volledige synchronisatie in ongeveer 20 seconden.">
+<meta property="og:image" content="https://freebeamremote.github.io/assets/screens/activity.png">
+<link rel="canonical" href="https://freebeamremote.github.io/nl/">
+<link rel="alternate" hreflang="en" href="https://freebeamremote.github.io/">
+<link rel="alternate" hreflang="de" href="https://freebeamremote.github.io/de/">
+<link rel="alternate" hreflang="da" href="https://freebeamremote.github.io/da/">
+<link rel="alternate" hreflang="es" href="https://freebeamremote.github.io/es/">
+<link rel="alternate" hreflang="fi" href="https://freebeamremote.github.io/fi/">
+<link rel="alternate" hreflang="fr" href="https://freebeamremote.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://freebeamremote.github.io/it/">
+<link rel="alternate" hreflang="nl" href="https://freebeamremote.github.io/nl/">
+<link rel="alternate" hreflang="nb" href="https://freebeamremote.github.io/no/">
+<link rel="alternate" hreflang="pl" href="https://freebeamremote.github.io/pl/">
+<link rel="alternate" hreflang="pt" href="https://freebeamremote.github.io/pt/">
+<link rel="alternate" hreflang="ru" href="https://freebeamremote.github.io/ru/">
+<link rel="alternate" hreflang="sv" href="https://freebeamremote.github.io/sv/">
+<link rel="alternate" hreflang="x-default" href="https://freebeamremote.github.io/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48" media="(prefers-color-scheme: light)">
+<link rel="icon" href="../favicon-dark.ico" sizes="48x48" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preload" href="../fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css?v=028f6906">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f-en" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></symbol><symbol id="f-de" viewBox="0 0 5 3"><rect width="5" height="1"/><rect y="1" width="5" height="1" fill="#D00"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="f-da" viewBox="0 0 37 28"><rect width="37" height="28" fill="#C8102E"/><rect x="12" width="4" height="28" fill="#fff"/><rect y="12" width="37" height="4" fill="#fff"/></symbol><symbol id="f-es" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="f-fi" viewBox="0 0 18 11"><rect width="18" height="11" fill="#fff"/><rect x="5" width="3" height="11" fill="#002F6C"/><rect y="4" width="18" height="3" fill="#002F6C"/></symbol><symbol id="f-fr" viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="f-it" viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol><symbol id="f-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol><symbol id="f-no" viewBox="0 0 22 16"><rect width="22" height="16" fill="#BA0C2F"/><rect x="6" width="4" height="16" fill="#fff"/><rect y="6" width="22" height="4" fill="#fff"/><rect x="7" width="2" height="16" fill="#00205B"/><rect y="7" width="22" height="2" fill="#00205B"/></symbol><symbol id="f-pl" viewBox="0 0 8 5"><rect width="8" height="2.5" fill="#fff"/><rect y="2.5" width="8" height="2.5" fill="#DC143C"/></symbol><symbol id="f-pt" viewBox="0 0 600 400"><rect width="240" height="400" fill="#060"/><rect x="240" width="360" height="400" fill="#F00"/><circle cx="240" cy="200" r="64" fill="none" stroke="#FFE000" stroke-width="22"/></symbol><symbol id="f-ru" viewBox="0 0 9 6"><rect width="9" height="2" fill="#fff"/><rect y="2" width="9" height="2" fill="#0039A6"/><rect y="4" width="9" height="2" fill="#D52B1E"/></symbol><symbol id="f-sv" viewBox="0 0 16 10"><rect width="16" height="10" fill="#006AA7"/><rect x="5" width="2" height="10" fill="#FECC02"/><rect y="4" width="16" height="2" fill="#FECC02"/></symbol></svg>
+<a class="skip" href="#main">Naar de inhoud</a>
+
+<header class="bar">
+  <a class="home" href="#top"><img src="../assets/lockup-dark-tile.svg" width="109" height="40" alt="Freebeam"></a>
+  <nav aria-label="Freebeam">
+    <a href="#remotes">Afstandsbedieningen</a>
+    <a href="#screens">Screenshots</a>
+    <a href="#why">Waarom</a>
+    <a href="#faq">FAQ</a>
+    <a class="get" href="#download">Downloaden</a>
+  </nav>
+  <details class="lang"><summary aria-label="Taal: Nederlands"><svg class="flag" aria-hidden="true"><use href="#f-nl"/></svg><span>NL</span></summary><ul><li><a href="../da/" hreflang="da" lang="da" data-lang="da"><svg class="flag" aria-hidden="true"><use href="#f-da"/></svg>Dansk</a></li><li><a href="../de/" hreflang="de" lang="de" data-lang="de"><svg class="flag" aria-hidden="true"><use href="#f-de"/></svg>Deutsch</a></li><li><a href="../" hreflang="en" lang="en" data-lang="en"><svg class="flag" aria-hidden="true"><use href="#f-en"/></svg>English</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es"><svg class="flag" aria-hidden="true"><use href="#f-es"/></svg>Español</a></li><li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr"><svg class="flag" aria-hidden="true"><use href="#f-fr"/></svg>Français</a></li><li><a href="../it/" hreflang="it" lang="it" data-lang="it"><svg class="flag" aria-hidden="true"><use href="#f-it"/></svg>Italiano</a></li><li><a href="../nl/" hreflang="nl" lang="nl" data-lang="nl" aria-current="page"><svg class="flag" aria-hidden="true"><use href="#f-nl"/></svg>Nederlands</a></li><li><a href="../no/" hreflang="nb" lang="nb" data-lang="no"><svg class="flag" aria-hidden="true"><use href="#f-no"/></svg>Norsk</a></li><li><a href="../pl/" hreflang="pl" lang="pl" data-lang="pl"><svg class="flag" aria-hidden="true"><use href="#f-pl"/></svg>Polski</a></li><li><a href="../pt/" hreflang="pt" lang="pt" data-lang="pt"><svg class="flag" aria-hidden="true"><use href="#f-pt"/></svg>Português</a></li><li><a href="../fi/" hreflang="fi" lang="fi" data-lang="fi"><svg class="flag" aria-hidden="true"><use href="#f-fi"/></svg>Suomi</a></li><li><a href="../sv/" hreflang="sv" lang="sv" data-lang="sv"><svg class="flag" aria-hidden="true"><use href="#f-sv"/></svg>Svenska</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru"><svg class="flag" aria-hidden="true"><use href="#f-ru"/></svg>Русский</a></li></ul></details>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="copy">
+      <h1><img class="lockup" src="../assets/lockup-dark-tile.svg" width="565" height="208" alt="Freebeam"> <span>Offline synchroniseren voor Logitech Harmony®-afstandsbedieningen</span></h1>
+      <p class="lead">Freebeam bewerkt de configuratie van een Logitech Harmony-afstandsbediening op de computer en schrijft die via USB weg. Geen cloud, geen Logitech-account, een volledige synchronisatie in ongeveer 20 seconden.</p>
+      <div class="actions" id="heroActions">
+        <a class="btn write" id="heroGet" href="#download">Gratis downloaden</a>
+        <a class="btn ghost" href="#install">Installatie</a>
+      </div>
+      <p class="meta">macOS 12 of nieuwer op Apple Silicon en Intel. Windows 10 en 11.</p>
+    </div>
+    <figure class="stage">
+      <div class="window"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="Freebeam met de toetsen van een activiteit: links een tekening van de afstandsbediening, rechts de opdrachten van de receiver." fetchpriority="high"></div>
+      <div class="remote">
+        <svg class="beam" viewBox="0 0 400 1000" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="beamFill" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" stop-color="#3cf2c0" stop-opacity="1"/>
+              <stop offset=".4" stop-color="#4cc3ff" stop-opacity=".5"/>
+              <stop offset="1" stop-color="#4cc3ff" stop-opacity="0"/>
+            </linearGradient>
+            <filter id="beamBlur" x="-30%" y="-10%" width="160%" height="120%"><feGaussianBlur stdDeviation="14"/></filter>
+          </defs>
+          <polygon points="190,1000 210,1000 400,0 0,0" fill="url(#beamFill)" filter="url(#beamBlur)"/>
+          <polygon points="198,1000 202,1000 236,0 164,0" fill="url(#beamFill)" opacity=".7" filter="url(#beamBlur)"/>
+        </svg>
+        <img class="touch" src="../assets/hero-touch.webp" width="410" height="1352" alt="Tekening van een Logitech Harmony Touch">
+      </div>
+    </figure>
+  </div>
+  <div class="wrap"><p class="beta">Openbare bèta. Verbinden, back-up en synchronisatie draaien elke dag op een echte Logitech Harmony Touch. Maak een back-up vóór de eerste synchronisatie.</p></div>
+</section>
+
+<section class="lineup" id="remotes">
+  <div class="wrap">
+    <h2>Gemaakt voor Logitech Harmony-afstandsbedieningen</h2>
+    <p class="lead">Freebeam werkt met de afstandsbedieningen die via USB op een computer worden aangesloten. Elk model heeft een eigen tekening in de app, zodat toetsen worden toegewezen op een afbeelding van precies de afstandsbediening die in de hand ligt.</p>
+    <ul class="legend">
+      <li><span class="led full" aria-hidden="true"></span>Synchroniseert, bevestigd op hardware</li>
+      <li><span class="led edit" aria-hidden="true"></span>Openen en bewerken; synchroniseren wordt vrijgegeven na een hardwaretest</li>
+      <li><span class="led view" aria-hidden="true"></span>Alleen bekijken; deze synchroniseren via hun hub</li>
+    </ul>
+  </div>
+  <div class="shelf">
+    <ul>
+      <li class="full"><img src="../assets/remotes/HTouch.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Touch</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Synchroniseert, bevestigd op hardware</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H600.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>600</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Openen en bewerken; synchroniseren wordt vrijgegeven na een hardwaretest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H650.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>650</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Openen en bewerken; synchroniseren wordt vrijgegeven na een hardwaretest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H665.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>665</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Openen en bewerken; synchroniseren wordt vrijgegeven na een hardwaretest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H700.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>700</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Openen en bewerken; synchroniseren wordt vrijgegeven na een hardwaretest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H800.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>800</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Openen en bewerken; synchroniseren wordt vrijgegeven na een hardwaretest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HOne.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Openen en bewerken; synchroniseren wordt vrijgegeven na een hardwaretest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HElite.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Elite</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Openen en bewerken; synchroniseren wordt vrijgegeven na een hardwaretest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HElitePlus.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Elite Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Openen en bewerken; synchroniseren wordt vrijgegeven na een hardwaretest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HTouchPlus.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Touch Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Openen en bewerken; synchroniseren wordt vrijgegeven na een hardwaretest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimate.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Openen en bewerken; synchroniseren wordt vrijgegeven na een hardwaretest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimateOne.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Openen en bewerken; synchroniseren wordt vrijgegeven na een hardwaretest</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimateHome.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate Home</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Openen en bewerken; synchroniseren wordt vrijgegeven na een hardwaretest</span></span></li>
+      <li class="view"><img src="../assets/remotes/HHomeControl.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Alleen bekijken; deze synchroniseren via hun hub</span></span></li>
+      <li class="view"><img src="../assets/remotes/HSmartControl.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Alleen bekijken; deze synchroniseren via hun hub</span></span></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <p class="small">Logitech Harmony Touch with Hub en Ultimate One with Hub: openen en bewerken, net als de modellen zonder hub.</p>
+    <p class="small">Een van de amberkleurige modellen in bezit? Een hardwaretest geeft synchroniseren voor iedereen vrij. <a href="https://github.com/freebeamremote/freebeam/issues">Open een issue op GitHub</a> met de modelnaam.</p>
+    <p class="small quiet">Tekeningen: eigen illustraties van Freebeam, geen afbeeldingen van Logitech.</p>
+  </div>
+</section>
+
+<section class="shots" id="screens">
+  <div class="wrap">
+    <h2>Eén venster voor de hele afstandsbediening</h2>
+    <div role="tablist" aria-label="Screenshots">
+      <button role="tab" id="t-keys" aria-selected="true" aria-controls="p-keys">Toetsen</button>
+      <button role="tab" id="t-overview" aria-selected="false" aria-controls="p-overview" tabindex="-1">Overzicht</button>
+      <button role="tab" id="t-touch" aria-selected="false" aria-controls="p-touch" tabindex="-1">Aanraakknoppen</button>
+      <button role="tab" id="t-device" aria-selected="false" aria-controls="p-device" tabindex="-1">Apparaten</button>
+      <button role="tab" id="t-backups" aria-selected="false" aria-controls="p-backups" tabindex="-1">Back-ups</button>
+    </div>
+    <figure role="tabpanel" id="p-keys" aria-labelledby="t-keys">
+      <div class="frame"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="Het tabblad Toetsen van een activiteit: links de toetsen van de afstandsbediening, rechts de opdrachten van de receiver." loading="lazy"></div>
+      <figcaption>Kies een toets op de tekening en daarna een opdracht, of sleep een opdracht naar een toets.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-overview" aria-labelledby="t-overview" hidden>
+      <div class="frame"><img src="../assets/screens/overview.webp" width="2000" height="1250" alt="De overzichtspagina: verbinding, activiteiten, apparaten en openstaande wijzigingen." loading="lazy"></div>
+      <figcaption>Het overzicht toont wat er op de afstandsbediening staat en wat op de volgende synchronisatie wacht.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-touch" aria-labelledby="t-touch" hidden>
+      <div class="frame"><img src="../assets/screens/touch.webp" width="2000" height="1250" alt="Het tabblad Aanraakknoppen: de knoppen op het scherm van de afstandsbediening en de opdrachten om toe te voegen." loading="lazy"></div>
+      <figcaption>De knoppen op het aanraakscherm van de afstandsbediening. Meerdere opdrachten kunnen in één keer worden toegevoegd.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-device" aria-labelledby="t-device" hidden>
+      <div class="frame"><img src="../assets/screens/device.webp" width="2000" height="1250" alt="Apparaatinstellingen: aan/uit, ingangen en vertragingen van een apparaat op één pagina." loading="lazy"></div>
+      <figcaption>Aan/uit, ingangen, vertragingen en herhalingen van een apparaat op één pagina.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-backups" aria-labelledby="t-backups" hidden>
+      <div class="frame"><img src="../assets/screens/backups.webp" width="2000" height="1250" alt="De pagina voor back-up en herstel met de lijst met back-ups van één afstandsbediening." loading="lazy"></div>
+      <figcaption>Een back-up leest de volledige configuratie uit de afstandsbediening en bewaart die als één gecontroleerd ZIP-bestand.</figcaption>
+    </figure>
+    <p class="quiet small">De screenshots tonen een demo-opstelling. De app heeft alleen een donker thema.</p>
+  </div>
+</section>
+
+<section class="features" id="features">
+  <div class="wrap">
+    <h2>Wat Freebeam bewerkt</h2>
+    <div class="cols">
+      <div>
+        <h3>Activiteiten en apparaten</h3>
+        <ul>
+          <li><b>Activiteiten:</b> volgorde bij in- en uitschakelen, ingangen, rollen, schermvolgorde, dupliceren</li>
+          <li><b>Toetsen</b> op een tekening van de afstandsbediening, en de knoppen op het aanraakscherm</li>
+          <li><b>Reeksen:</b> tot 25 opdrachten en vertragingen op één toets</li>
+          <li><b>Apparaten:</b> aan/uit, ingangen, vertragingen, opdrachtherhalingen, kanaalnummers</li>
+          <li><b>Opdrachten leren</b> van de originele afstandsbediening (experimenteel)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Synchroniseren met een vangnet</h3>
+        <ul>
+          <li><b>Ongeveer 20 seconden</b> voor een volledige synchronisatie, gemeten op een Logitech Harmony Touch</li>
+          <li><b>Ongedaan maken en opnieuw</b> voor elke stap, en een lijst van wat de volgende synchronisatie wegschrijft</li>
+          <li><b>Een controle vóór elke synchronisatie</b> weigert een configuratie met verbroken koppelingen</li>
+          <li><b>Back-ups</b> als één ZIP-bestand met een checksum voor elk onderdeel</li>
+          <li><b>Wijzigingen op de afstandsbediening zelf</b> worden bij het verbinden overgenomen</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Gemaakt voor dagelijks gebruik</h3>
+        <ul>
+          <li><b>13 talen,</b> van Deens tot Russisch</li>
+          <li><b>Aansluiten en klaar:</b> de app maakt verbinding zodra de kabel erin gaat</li>
+          <li><b>Slepen en neerzetten</b> in elke lijst</li>
+          <li><b>Geen bevestigingsvensters</b> voor alles wat Ongedaan maken kan terugdraaien</li>
+          <li><b>Favoriete kanalen</b> met eigen logo's (synchroniseren wacht op een hardwaretest)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div>
+      <h2>Logitech houdt de servers nog in de lucht. De software eromheen is verouderd.</h2>
+    </div>
+    <div>
+      <dl>
+        <div>
+          <dt>Op een Mac</dt>
+          <dd>De officiële app is een Intel-build uit januari 2022. Macs met Apple Silicon draaien hem via Rosetta 2, en Apple heeft macOS 27 aangewezen als de laatste versie met volledige Rosetta-ondersteuning.</dd>
+        </div>
+        <div>
+          <dt>Op Windows</dt>
+          <dd>De officiële app is verpakt in Microsoft Silverlight. Microsoft heeft alle ondersteuning voor Silverlight op 12 oktober 2021 beëindigd.</dd>
+        </div>
+        <div>
+          <dt>Overal</dt>
+          <dd>Beide apps laden hun schermen van de servers van Logitech en vereisen een online account. Elke wijziging maakt een omweg via de cloud, en tijdens serverstoringen kon geen enkele afstandsbediening synchroniseren.</dd>
+        </div>
+      </dl>
+      <p class="after">Freebeam slaat die omweg over. De app bouwt de configuratie van de afstandsbediening op de computer en schrijft die rechtstreeks via de USB-kabel weg, met een eigen implementatie van het USB-protocol en het configuratieformaat.</p>
+    </div>
+  </div>
+</section>
+
+<section class="download" id="download">
+  <div class="wrap">
+    <h2>Downloaden</h2>
+    <p>Gratis, zonder registratie. De download start rechtstreeks vanaf GitHub. Elke release vermeldt een SHA-256-checksum voor elk bestand.</p>
+    <div class="get">
+      <div class="sys">
+        <h3>macOS 12 of nieuwer</h3>
+        <div class="pair">
+          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-macOS-arm64.dmg">
+            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 en nieuwer</span><code>Freebeam-0.0.1-macOS-arm64.dmg</code><small class="size"></small></a>
+          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-macOS-x86_64.dmg">
+            <small class="you" hidden></small><b>Intel</b><span>Macs tot en met 2020</span><code>Freebeam-0.0.1-macOS-x86_64.dmg</code><small class="size"></small></a>
+        </div>
+        <p class="small quiet">Welke Mac? Apple-menu > Over deze Mac: een regel &quot;Chip&quot; betekent Apple Silicon, een regel &quot;Processor&quot; betekent Intel.</p>
+      </div>
+      <div class="sys">
+        <h3>Windows 10 en 11</h3>
+        <div class="pair">
+          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.1/Freebeam-0.0.1-Windows-x64.zip">
+            <small class="you" hidden></small><b>Windows</b><span>64-bit, ZIP</span><code>Freebeam-0.0.1-Windows-x64.zip</code><small class="size"></small></a>
+        </div>
+      </div>
+    </div>
+    <p class="relmeta" id="relMeta" hidden></p>
+    <p class="small quiet">Ook nodig: de USB-kabel van de afstandsbediening. Release notes en oudere versies: <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">alle releases op GitHub</a>.</p>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="wrap">
+    <h2>De eerste keer openen</h2>
+    <p>Freebeam is niet ondertekend door Apple of Microsoft. De eerste keer openen gaat zo:</p>
+    <div class="two">
+      <div>
+        <h3>macOS</h3>
+        <p>Open de <code>.dmg</code> en dubbelklik op <b>Install Freebeam.command</b>. Dit kopieert Freebeam naar Apps, verwijdert de quarantainemarkering van die kopie en start de app.</p>
+        <p class="sub">Handmatig:</p>
+        <ol>
+          <li>Open de <code>.dmg</code> en sleep Freebeam naar Apps.</li>
+          <li>Open Freebeam. macOS meldt dat de app niet kan worden gecontroleerd.</li>
+          <li>Open Systeeminstellingen > Privacy en beveiliging, scrol omlaag en klik op <b>Open toch</b>. Op macOS 12 tot en met 14 werkt ook klikken met de rechtermuisknop op de app en dan Open.</li>
+        </ol>
+        <p class="sub">Of verwijder de quarantainemarkering in Terminal:</p>
+        <pre><code>xattr -dr com.apple.quarantine "/Applications/Freebeam.app"</code></pre>
+        <p class="sub">Of download en installeer in Terminal. Een bestand dat <code>curl</code> downloadt, krijgt geen quarantainemarkering. <code>V</code> is de versie:</p>
+        <pre class="cmd"><code id="curlCmd">V=0.0.1
+curl -fL -o /tmp/Freebeam.dmg \
+  &quot;https://github.com/freebeamremote/freebeam/releases/download/v$V/Freebeam-$V-macOS-$(uname -m).dmg&quot; &amp;&amp;
+hdiutil attach -nobrowse -quiet -mountpoint /tmp/freebeam-dmg /tmp/Freebeam.dmg &amp;&amp;
+ditto /tmp/freebeam-dmg/Freebeam.app /Applications/Freebeam.app &amp;&amp;
+hdiutil detach -quiet /tmp/freebeam-dmg &amp;&amp;
+open /Applications/Freebeam.app</code></pre>
+      </div>
+      <div>
+        <h3>Windows</h3>
+        <ol>
+          <li>Pak de download uit in een map.</li>
+          <li>Start <code>Freebeam.exe</code>.</li>
+          <li>SmartScreen toont "Windows heeft uw pc beschermd". Klik op <b>Meer informatie</b> en daarna op <b>Toch uitvoeren</b>.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="first">
+      <p><b>Vóór de eerste synchronisatie:</b> sluit de afstandsbediening aan, open Back-up &amp; herstel en klik op Back-up maken. Dit duurt ongeveer een minuut en houdt een weg terug open.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <h2>Vragen</h2>
+    <div class="list">
+      <details><summary>Is een Logitech-account nodig?</summary><p>Niet voor bewerken en synchroniseren. Een Logitech-aanmelding is voor één ding nodig: een apparaatmodel opzoeken dat de app nog niet kent, omdat de apparatendatabase op de servers van Logitech staat. De app bewaart wat is opgehaald in een lokale database op de computer. Zonder aanmelding kunnen opdrachten nog steeds van de originele afstandsbediening worden geleerd.</p></details>
+      <details><summary>Heeft Logitech de servers uitgeschakeld?</summary><p>Nee. Logitech houdt ze nog in de lucht. Freebeam heeft ze niet nodig voor bewerken en synchroniseren.</p></details>
+      <details><summary>Kan dit een afstandsbediening beschadigen?</summary><p>Back-up en synchronisatie draaien elke dag op een Logitech Harmony Touch. De app controleert elke configuratie voordat er iets wordt weggeschreven en weigert te schrijven naar modellen die niemand heeft getest. Software kan toch fouten bevatten, dus maak een back-up vóór de eerste synchronisatie. Gebruik op eigen risico.</p></details>
+      <details><summary>Kan de afstandsbediening terug naar de software van Logitech?</summary><p>Ja. De software van Logitech bewaart een eigen kopie van de configuratie in het Logitech-account en ziet geen wijzigingen die in Freebeam zijn gemaakt. Een latere synchronisatie vanuit de software van Logitech kan ze overschrijven.</p></details>
+      <details><summary>Bevat de download firmware, afbeeldingen of apparaatgegevens van Logitech?</summary><p>Nee. De download bevat eigen code en tekeningen van Freebeam. De apparatendatabase blijft op de computer en bevat alleen wat de app met de eigen aanmelding van de gebruiker heeft opgehaald.</p></details>
+      <details><summary>Stuurt de app ergens gegevens naartoe?</summary><p>Geen telemetrie, geen updatecontrole. De app neemt alleen na een aanmelding contact op met Logitech, en de knop Doneren opent Ko-fi in de browser.</p></details>
+      <details><summary>Waarom is de broncode gesloten?</summary><p>Over de licentie is nog niet beslist. Tot die tijd wordt alleen de kant-en-klare app gepubliceerd.</p></details>
+      <details><summary>Linux?</summary><p>Nog niet.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="support" id="support">
+  <div class="wrap">
+    <div>
+      <h2>Het project steunen</h2>
+      <p>Freebeam is gratis, en een donatie ontgrendelt niets: iedereen krijgt dezelfde app. Van donaties worden extra Logitech Harmony-modellen gekocht om te testen, zodat meer modellen kunnen synchroniseren.</p>
+    </div>
+    <a class="btn write" href="https://ko-fi.com/knutwurst">Doneren via Ko-fi</a>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><p>Freebeam is een onafhankelijk project dat niet is gelieerd aan, onderschreven door of gesponsord door Logitech. Deze site noemt Logitech Harmony-producten alleen om aan te geven met welke afstandsbedieningen de app werkt. Logitech, Logi, Harmony en de bijbehorende logo's zijn handelsmerken of gedeponeerde handelsmerken van Logitech Europe S.A. en/of haar dochterondernemingen in de Verenigde Staten en/of andere landen.</p><nav aria-label="Legal"><a href="../privacy.html">Privacy</a><a href="https://github.com/freebeamremote/freebeam">GitHub</a></nav><p class="note">De privacyverklaring is beschikbaar in het Engels en het Duits.</p></div></footer>
+
+<script>
+var FB = {"version": "Versie {v}", "pre": "pre-release", "released": "uitgebracht op {date}", "none": "De eerste release is nog niet verschenen. De links werken zodra die is gepubliceerd.", "forName": "Downloaden voor {name}", "yours": "Dit systeem", "locale": "nl"};
+</script>
+<script src="../assets/site.js?v=cb07c2ed"></script>
+<script src="../assets/stats.js?v=2" defer></script>
+</body>
+</html>

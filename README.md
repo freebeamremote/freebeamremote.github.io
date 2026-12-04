@@ -8,9 +8,9 @@ The app, its releases and the issue tracker: https://github.com/freebeamremote/f
 
 ## Editing
 
-- One page: `index.html`, styles in `style.css`, the privacy note in `privacy.html` (English and German).
-- After changing CSS or JS, bump the `?v=` number on the asset links, so browsers skip their cached copy.
-- Preview locally: `python3 -m http.server` in this folder. The visit counter (`assets/stats.js`) stays silent on any host other than freebeamremote.github.io.
+- English lives at the root (`index.html`, `privacy.html`), the other 12 languages in their own folders (`de/`, `fr/`, ...). The pages are generated from one template and one string file per language; edit those and rebuild rather than editing the HTML by hand.
+- Styles in `style.css`, scripts in `assets/site.js` (tabs, language menu, download links) and `assets/stats.js` (visit counter).
+- Preview locally: `python3 -m http.server` in this folder. The visit counter stays silent on any host other than freebeamremote.github.io.
 - A push to `main` publishes the site (`.github/workflows/pages.yml`).
 
 Freebeam is not affiliated with Logitech. Logitech, Logi and Harmony are trademarks or registered trademarks of Logitech Europe S.A. and/or its affiliates.
