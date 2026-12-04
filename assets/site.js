@@ -39,10 +39,12 @@
     });
   }
 
-  // ── Downloads. The page names no version: its links open the releases page. The script asks GitHub's
-  // API for the newest published release (pre-releases too, drafts are invisible) and switches every
-  // link to that release's file, so a click starts the download straight from GitHub. If the API does
-  // not answer (rate limit, offline), the links keep opening the releases page. ──
+  // ── Downloads. Every link points at releases/latest/download/<file>: GitHub answers with a
+  // redirect to that file of the newest full release, so a click starts the download without an
+  // API call. Each release carries copies of its files without the version for this. The script
+  // asks GitHub's API only for the version line and the file sizes. While no full release exists
+  // it switches the links to the newest pre-release's files. Without an answer (rate limit,
+  // offline) the links stay as they are. ──
   var REPO = 'https://github.com/freebeamremote/freebeam';
   var API = 'https://api.github.com/repos/freebeamremote/freebeam/releases?per_page=10';
   var rows = Array.prototype.slice.call(document.querySelectorAll('.download a.dl'));
@@ -108,6 +110,18 @@
     heroButtons();
   }
 
+  // Version-less copy first (Freebeam-macOS-arm64.dmg), else the file with the version in its name.
+  function asset(rel, platform) {
+    var plain = 'Freebeam-' + platform, re = new RegExp('^Freebeam-.+-' + platform.replace(/[.]/g, '\\.') + '\\.(dmg|zip)$');
+    var found = null;
+    for (var i = 0; i < rel.assets.length; i++) {
+      var x = rel.assets[i];
+      if (x.name === plain + '.dmg' || x.name === plain + '.zip') return x;
+      if (!found && re.test(x.name)) found = x;
+    }
+    return found;
+  }
+
   function useRelease(rel) {
     var v = rel.tag_name.replace(/^v/, '');
     var meta = document.getElementById('relMeta');
@@ -123,22 +137,18 @@
     meta.hidden = false;
     var notes = document.getElementById('relNotes');
     if (notes) notes.href = rel.html_url;
-    var cmd = document.getElementById('curlCmd');
-    if (cmd) cmd.textContent = cmd.textContent.replace(/^V=.*/, 'V=' + v);
     rows.forEach(function (a) {
-      var re = new RegExp('^Freebeam-.+-' + a.getAttribute('data-platform').replace(/[.]/g, '\\.') + '\\.(dmg|zip)$');
-      for (var i = 0; i < rel.assets.length; i++) {
-        var x = rel.assets[i];
-        if (!re.test(x.name)) continue;
-        a.href = x.browser_download_url;
-        a.querySelector('code').textContent = x.name;
-        a.querySelector('.size').textContent = size(x.size);
-        break;
-      }
+      var x = asset(rel, a.getAttribute('data-platform'));
+      if (!x) return;
+      // releases/latest/download serves a full release's version-less copy; link the file itself
+      // for a pre-release, or when the release lacks that copy
+      if (rel.prerelease || !/^Freebeam-(macOS|Windows)-/.test(x.name)) a.href = x.browser_download_url;
+      a.querySelector('code').textContent = x.name;
+      a.querySelector('.size').textContent = size(x.size);
     });
   }
 
-  // GitHub answered, but nothing is published yet: the links stay on the releases page; say so.
+  // GitHub answered, but nothing is published yet: point the links at the releases page and say so.
   function noRelease() {
     rows.forEach(function (a) { a.href = REPO + '/releases'; });
     var meta = document.getElementById('relMeta');
@@ -151,8 +161,15 @@
     fetch(API, { headers: { Accept: 'application/vnd.github+json' } })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (list) {
-        var rel = null;
-        for (var i = 0; i < list.length; i++) if (!list[i].draft && list[i].assets && list[i].assets.length) { rel = list[i]; break; }
+        // the newest full release (what releases/latest serves), else the newest pre-release
+        var rel = null, pre = null;
+        for (var i = 0; i < list.length; i++) {
+          var r = list[i];
+          if (r.draft || !r.assets || !r.assets.length) continue;
+          if (!r.prerelease) { rel = r; break; }
+          if (!pre) pre = r;
+        }
+        rel = rel || pre;
         if (rel) useRelease(rel); else noRelease();
         mark();
       })

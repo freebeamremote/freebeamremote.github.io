@@ -255,18 +255,18 @@
       <div class="sys">
         <h3>macOS 12 eller nyere</h3>
         <div class="pair">
-          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases">
-            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 og nyere</span><code>Freebeam-…-macOS-arm64.dmg</code><small class="size"></small></a>
-          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases">
-            <small class="you" hidden></small><b>Intel</b><span>Mac-computere til og med 2020</span><code>Freebeam-…-macOS-x86_64.dmg</code><small class="size"></small></a>
+          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/latest/download/Freebeam-macOS-arm64.dmg">
+            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 og nyere</span><code>Freebeam-macOS-arm64.dmg</code><small class="size"></small></a>
+          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/latest/download/Freebeam-macOS-x86_64.dmg">
+            <small class="you" hidden></small><b>Intel</b><span>Mac-computere til og med 2020</span><code>Freebeam-macOS-x86_64.dmg</code><small class="size"></small></a>
         </div>
         <p class="small quiet">Hvilken Mac? Apple-menuen > Om denne Mac: en linje &quot;Chip&quot; betyder Apple Silicon, en linje &quot;Processor&quot; betyder Intel.</p>
       </div>
       <div class="sys">
         <h3>Windows 10 og 11</h3>
         <div class="pair">
-          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases">
-            <small class="you" hidden></small><b>Windows</b><span>64-bit, ZIP</span><code>Freebeam-…-Windows-x64.zip</code><small class="size"></small></a>
+          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/latest/download/Freebeam-Windows-x64.zip">
+            <small class="you" hidden></small><b>Windows</b><span>64-bit, ZIP</span><code>Freebeam-Windows-x64.zip</code><small class="size"></small></a>
         </div>
       </div>
     </div>
@@ -291,10 +291,9 @@
         </ol>
         <p class="sub">Eller fjern karantænemarkeringen i Terminal:</p>
         <pre><code>xattr -dr com.apple.quarantine "/Applications/Freebeam.app"</code></pre>
-        <p class="sub">Eller download og installer i Terminal. En fil, som <code>curl</code> henter, har ingen karantænemarkering. <code>V</code> er versionen:</p>
-        <pre class="cmd"><code id="curlCmd">V=$(curl -fsSL https://api.github.com/repos/freebeamremote/freebeam/releases | tr , &#39;\n&#39; | sed -n &#39;s/.*&quot;tag_name&quot;: *&quot;v\([^&quot;]*\)&quot;.*/\1/p&#39; | head -n 1)
-curl -fL -o /tmp/Freebeam.dmg \
-  &quot;https://github.com/freebeamremote/freebeam/releases/download/v$V/Freebeam-$V-macOS-$(uname -m).dmg&quot; &amp;&amp;
+        <p class="sub">Eller download og installer i Terminal. En fil, som <code>curl</code> henter, har ingen karantænemarkering:</p>
+        <pre class="cmd"><code id="curlCmd">curl -fL -o /tmp/Freebeam.dmg \
+  &quot;https://github.com/freebeamremote/freebeam/releases/latest/download/Freebeam-macOS-$(uname -m).dmg&quot; &amp;&amp;
 hdiutil attach -nobrowse -quiet -mountpoint /tmp/freebeam-dmg /tmp/Freebeam.dmg &amp;&amp;
 ditto /tmp/freebeam-dmg/Freebeam.app /Applications/Freebeam.app &amp;&amp;
 hdiutil detach -quiet /tmp/freebeam-dmg &amp;&amp;
@@ -348,7 +347,7 @@ open /Applications/Freebeam.app</code></pre>
 <script>
 var FB = {"version": "Version {v}", "pre": "forhåndsudgivelse", "released": "udgivet {date}", "none": "Den første udgivelse er ikke ude endnu. Linkene virker, så snart den er udgivet.", "forName": "Download til {name}", "yours": "Dit system", "locale": "da"};
 </script>
-<script src="../assets/site.js?v=5ad1539e"></script>
+<script src="../assets/site.js?v=246e51af"></script>
 <script src="../assets/stats.js?v=2" defer></script>
 </body>
 </html>
