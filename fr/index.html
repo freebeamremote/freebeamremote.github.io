@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Freebeam : synchronisation hors ligne pour télécommandes Logitech Harmony</title>
-<meta name="description" content="Freebeam modifie et synchronise les télécommandes Logitech Harmony par USB, sans compte Logitech ni cloud. Pour macOS et Windows.">
+<meta name="description" content="Freebeam modifie et synchronise les télécommandes Logitech Harmony par USB, sans compte Logitech et sans passer par le cloud. Pour macOS et Windows.">
 <meta name="theme-color" content="#0b1424">
 <meta property="og:title" content="Freebeam">
-<meta property="og:description" content="Logiciel natif hors ligne pour télécommandes Logitech Harmony. Une synchronisation complète en 20 secondes environ.">
+<meta property="og:description" content="Logiciel natif hors ligne pour télécommandes Logitech Harmony. Synchronisation complète en 20 secondes environ.">
 <meta property="og:image" content="https://freebeamremote.github.io/assets/screens/activity.png">
 <link rel="canonical" href="https://freebeamremote.github.io/fr/">
 <link rel="alternate" hreflang="en" href="https://freebeamremote.github.io/">
@@ -47,7 +47,7 @@
   <div class="wrap">
     <div class="copy">
       <h1><img class="lockup" src="../assets/lockup-dark-tile.svg" width="565" height="208" alt="Freebeam"> <span>Synchronisation hors ligne pour télécommandes Logitech Harmony®</span></h1>
-      <p class="lead">Freebeam modifie la configuration d'une télécommande Logitech Harmony sur l'ordinateur et l'écrit par USB. Sans cloud, sans compte Logitech, une synchronisation complète en 20 secondes environ.</p>
+      <p class="lead">Freebeam permet de modifier la configuration d'une télécommande Logitech Harmony sur ordinateur, puis de la transférer par USB. Pas de cloud, pas de compte Logitech, et une synchronisation complète en 20 secondes environ.</p>
       <div class="actions" id="heroActions">
         <a class="btn write" id="heroGet" href="#download">Télécharger</a>
         <a class="btn ghost" href="#install">Installation</a>
@@ -55,7 +55,7 @@
       <p class="meta">macOS 12 ou version ultérieure sur Apple Silicon et Intel. Windows 10 et 11.</p>
     </div>
     <figure class="stage">
-      <div class="window"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="Freebeam avec les touches d'une activité : le dessin de la télécommande à gauche, les commandes du récepteur à droite." fetchpriority="high"></div>
+      <div class="window"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="Freebeam avec les touches d'une activité : à gauche, le dessin de la télécommande ; à droite, les commandes du récepteur." fetchpriority="high"></div>
       <div class="remote">
         <svg class="beam" viewBox="0 0 400 1000" preserveAspectRatio="none" aria-hidden="true">
           <defs>
@@ -73,42 +73,42 @@
       </div>
     </figure>
   </div>
-  <div class="wrap"><p class="beta">Bêta publique. Connexion, sauvegarde et synchronisation tournent chaque jour sur une vraie Logitech Harmony Touch. Créer une sauvegarde avant la première synchronisation.</p></div>
+  <div class="wrap"><p class="beta">Bêta publique. Connexion, sauvegarde et synchronisation sont utilisées chaque jour avec une vraie Logitech Harmony Touch. Faites une sauvegarde avant la première synchronisation.</p></div>
 </section>
 
 <section class="lineup" id="remotes">
   <div class="wrap">
     <h2>Conçu pour les télécommandes Logitech Harmony</h2>
-    <p class="lead">Freebeam communique avec les télécommandes qui se connectent à un ordinateur par USB. Chaque modèle a son propre dessin dans l'application : les touches s'attribuent sur une image de la télécommande que l'on a en main.</p>
+    <p class="lead">Freebeam fonctionne avec les télécommandes Logitech Harmony qui se branchent en USB sur un ordinateur. Chaque modèle a son propre dessin dans l'application, sur lequel on attribue les touches : l'image correspond donc à la télécommande que l'on a en main.</p>
     <ul class="legend">
-      <li><span class="led full" aria-hidden="true"></span>Synchronisation confirmée sur le matériel</li>
-      <li><span class="led edit" aria-hidden="true"></span>Ouverture et modification ; la synchronisation se débloque après un test sur le matériel</li>
-      <li><span class="led view" aria-hidden="true"></span>Consultation seule ; ces modèles se synchronisent via leur hub</li>
+      <li><span class="led full" aria-hidden="true"></span>Synchronisation validée sur le matériel</li>
+      <li><span class="led edit" aria-hidden="true"></span>Ouverture et modification possibles ; la synchronisation sera activée après un test sur le matériel</li>
+      <li><span class="led view" aria-hidden="true"></span>Consultation uniquement ; ces modèles se synchronisent via leur hub</li>
     </ul>
   </div>
   <div class="shelf">
     <ul>
-      <li class="full"><img src="../assets/remotes/HTouch.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Touch</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Synchronisation confirmée sur le matériel</span></span></li>
-      <li class="edit"><img src="../assets/remotes/H600.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>600</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification ; la synchronisation se débloque après un test sur le matériel</span></span></li>
-      <li class="edit"><img src="../assets/remotes/H650.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>650</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification ; la synchronisation se débloque après un test sur le matériel</span></span></li>
-      <li class="edit"><img src="../assets/remotes/H665.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>665</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification ; la synchronisation se débloque après un test sur le matériel</span></span></li>
-      <li class="edit"><img src="../assets/remotes/H700.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>700</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification ; la synchronisation se débloque après un test sur le matériel</span></span></li>
-      <li class="edit"><img src="../assets/remotes/H800.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>800</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification ; la synchronisation se débloque après un test sur le matériel</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HOne.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification ; la synchronisation se débloque après un test sur le matériel</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HElite.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Elite</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification ; la synchronisation se débloque après un test sur le matériel</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HElitePlus.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Elite Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification ; la synchronisation se débloque après un test sur le matériel</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HTouchPlus.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Touch Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification ; la synchronisation se débloque après un test sur le matériel</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HUltimate.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification ; la synchronisation se débloque après un test sur le matériel</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HUltimateOne.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification ; la synchronisation se débloque après un test sur le matériel</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HUltimateHome.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate Home</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification ; la synchronisation se débloque après un test sur le matériel</span></span></li>
-      <li class="view"><img src="../assets/remotes/HHomeControl.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Consultation seule ; ces modèles se synchronisent via leur hub</span></span></li>
-      <li class="view"><img src="../assets/remotes/HSmartControl.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Consultation seule ; ces modèles se synchronisent via leur hub</span></span></li>
+      <li class="full"><img src="../assets/remotes/HTouch.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Touch</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Synchronisation validée sur le matériel</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H600.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>600</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification possibles ; la synchronisation sera activée après un test sur le matériel</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H650.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>650</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification possibles ; la synchronisation sera activée après un test sur le matériel</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H665.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>665</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification possibles ; la synchronisation sera activée après un test sur le matériel</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H700.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>700</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification possibles ; la synchronisation sera activée après un test sur le matériel</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H800.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>800</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification possibles ; la synchronisation sera activée après un test sur le matériel</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HOne.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification possibles ; la synchronisation sera activée après un test sur le matériel</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HElite.webp" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Elite</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification possibles ; la synchronisation sera activée après un test sur le matériel</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HElitePlus.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Elite Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification possibles ; la synchronisation sera activée après un test sur le matériel</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HTouchPlus.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Touch Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification possibles ; la synchronisation sera activée après un test sur le matériel</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimate.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification possibles ; la synchronisation sera activée après un test sur le matériel</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimateOne.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification possibles ; la synchronisation sera activée après un test sur le matériel</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimateHome.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate Home</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Ouverture et modification possibles ; la synchronisation sera activée après un test sur le matériel</span></span></li>
+      <li class="view"><img src="../assets/remotes/HHomeControl.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Consultation uniquement ; ces modèles se synchronisent via leur hub</span></span></li>
+      <li class="view"><img src="../assets/remotes/HSmartControl.webp" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Consultation uniquement ; ces modèles se synchronisent via leur hub</span></span></li>
     </ul>
   </div>
   <div class="wrap">
-    <p class="small">Logitech Harmony Touch with Hub et Ultimate One with Hub : ouverture et modification, comme les modèles sans hub.</p>
-    <p class="small">Vous possédez l'un des modèles en ambre ? Un test sur le matériel débloque la synchronisation pour tout le monde. <a href="https://github.com/freebeamremote/freebeam/issues">Ouvrez un ticket sur GitHub</a> en indiquant le nom du modèle.</p>
-    <p class="small quiet">Dessins : illustrations propres à Freebeam, aucune image Logitech.</p>
+    <p class="small">Logitech Harmony Touch with Hub et Ultimate One with Hub : ouverture et modification possibles, comme pour les modèles sans hub.</p>
+    <p class="small">Vous possédez l'un des modèles en ambre ? Un test sur le matériel débloque la synchronisation pour tout le monde. <a href="https://github.com/freebeamremote/freebeam/issues">Ouvrez un ticket sur GitHub</a> en précisant le modèle.</p>
+    <p class="small quiet">Dessins : illustrations originales de Freebeam, aucune image Logitech.</p>
   </div>
 </section>
 
@@ -123,26 +123,26 @@
       <button role="tab" id="t-backups" aria-selected="false" aria-controls="p-backups" tabindex="-1">Sauvegardes</button>
     </div>
     <figure role="tabpanel" id="p-keys" aria-labelledby="t-keys">
-      <div class="frame"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="L'onglet Touches d'une activité : les touches de la télécommande à gauche, les commandes du récepteur à droite." loading="lazy"></div>
-      <figcaption>Choisir une touche sur le dessin, puis une commande, ou faire glisser une commande sur une touche.</figcaption>
+      <div class="frame"><img src="../assets/screens/activity.webp" width="2000" height="1250" alt="L'onglet Touches d'une activité : à gauche, les touches de la télécommande ; à droite, les commandes du récepteur." loading="lazy"></div>
+      <figcaption>Choisissez une touche sur le dessin, puis une commande, ou faites glisser une commande sur une touche.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-overview" aria-labelledby="t-overview" hidden>
       <div class="frame"><img src="../assets/screens/overview.webp" width="2000" height="1250" alt="La page Aperçu : connexion, activités, dispositifs et modifications en attente." loading="lazy"></div>
-      <figcaption>L'aperçu montre ce qui se trouve sur la télécommande et ce qui attend la prochaine synchronisation.</figcaption>
+      <figcaption>L'aperçu montre le contenu de la télécommande et ce qui partira à la prochaine synchronisation.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-touch" aria-labelledby="t-touch" hidden>
       <div class="frame"><img src="../assets/screens/touch.webp" width="2000" height="1250" alt="L'onglet Boutons tactiles : les boutons de l'écran de la télécommande et les commandes à ajouter." loading="lazy"></div>
-      <figcaption>Les boutons de l'écran tactile de la télécommande. Plusieurs commandes s'ajoutent en une seule fois.</figcaption>
+      <figcaption>Les boutons de l'écran tactile de la télécommande. Plusieurs commandes s'ajoutent d'un coup.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-device" aria-labelledby="t-device" hidden>
-      <div class="frame"><img src="../assets/screens/device.webp" width="2000" height="1250" alt="Paramètres d'un dispositif : alimentation, entrées et délais réunis sur une seule page." loading="lazy"></div>
+      <div class="frame"><img src="../assets/screens/device.webp" width="2000" height="1250" alt="Paramètres d'un dispositif : alimentation, entrées et délais sur une seule page." loading="lazy"></div>
       <figcaption>Alimentation, entrées, délais et répétitions d'un dispositif sur une seule page.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-backups" aria-labelledby="t-backups" hidden>
       <div class="frame"><img src="../assets/screens/backups.webp" width="2000" height="1250" alt="La page Sauvegarde et restauration avec la liste des sauvegardes d'une télécommande." loading="lazy"></div>
-      <figcaption>Une sauvegarde lit toute la configuration de la télécommande et la conserve dans un seul fichier ZIP vérifié.</figcaption>
+      <figcaption>Une sauvegarde lit toute la configuration de la télécommande et l'enregistre dans un seul fichier ZIP vérifié.</figcaption>
     </figure>
-    <p class="quiet small">Les captures d'écran montrent une configuration de démonstration. L'application existe uniquement en thème sombre.</p>
+    <p class="quiet small">Les captures montrent une configuration de démonstration. L'application n'existe qu'en thème sombre.</p>
   </div>
 </section>
 
@@ -161,22 +161,22 @@
         </ul>
       </div>
       <div>
-        <h3>Synchroniser avec un filet de sécurité</h3>
+        <h3>Synchronisation avec filet de sécurité</h3>
         <ul>
           <li><b>Environ 20 secondes</b> pour une synchronisation complète, mesurées sur une Logitech Harmony Touch</li>
-          <li><b>Annuler et Rétablir</b> pour chaque étape, et la liste de ce que la prochaine synchronisation écrit</li>
-          <li><b>Une vérification avant chaque synchronisation</b> refuse une configuration aux liens cassés</li>
+          <li><b>Annuler et Rétablir</b> pour chaque étape, et la liste de ce qui sera envoyé à la prochaine synchronisation</li>
+          <li><b>Une vérification avant chaque synchronisation</b> bloque toute configuration contenant des liens cassés</li>
           <li><b>Sauvegardes</b> dans un seul fichier ZIP, avec une somme de contrôle pour chaque partie</li>
-          <li><b>Les modifications faites sur la télécommande</b> elle-même sont reprises à la connexion</li>
+          <li><b>Les modifications faites sur la télécommande</b> elle-même sont récupérées à la connexion</li>
         </ul>
       </div>
       <div>
-        <h3>Conçu pour l'usage quotidien</h3>
+        <h3>Pensé pour le quotidien</h3>
         <ul>
           <li><b>13 langues,</b> du danois au russe</li>
-          <li><b>Brancher et c'est parti :</b> l'application se connecte dès que le câble est branché</li>
+          <li><b>Il suffit de brancher :</b> l'application se connecte dès que le câble est en place</li>
           <li><b>Glisser-déposer</b> dans toutes les listes</li>
-          <li><b>Aucune boîte de confirmation</b> pour ce qu'Annuler peut rétablir</li>
+          <li><b>Aucune boîte de dialogue de confirmation</b> pour ce qu'Annuler permet de rétablir</li>
           <li><b>Chaînes préférées</b> avec logos personnalisés (synchronisation en attente d'un test sur le matériel)</li>
         </ul>
       </div>
@@ -187,16 +187,16 @@
 <section class="offline" id="offline">
   <div class="wrap">
     <h2>Ce qui fonctionne hors ligne</h2>
-    <p class="lead">Une télécommande déjà configurée n'a pas besoin d'internet. La base de données des dispositifs de Logitech ne compte que pour un dispositif que l'ordinateur ne connaît pas encore.</p>
+    <p class="lead">Une télécommande déjà configurée n'a besoin d'aucune connexion internet. La base de données des dispositifs de Logitech ne sert que pour un dispositif que l'ordinateur ne connaît pas encore.</p>
     <div class="cases">
       <div class="case here">
         <h3>Une télécommande déjà configurée</h3>
-        <p>La lecture de la télécommande apporte toute sa configuration, y compris les codes IR et la temporisation du protocole de chaque dispositif. Sans téléchargement ni connexion, tout ceci fonctionne :</p>
+        <p>En lisant la télécommande, Freebeam récupère toute sa configuration, y compris les codes IR et la temporisation du protocole de chaque dispositif. Tout ceci fonctionne sans téléchargement ni connexion :</p>
         <ul>
           <li>Touches et boutons tactiles</li>
           <li>Activités, avec leur ordre de démarrage et d'extinction</li>
           <li>Entrées et délais</li>
-          <li>Les réglages de la télécommande</li>
+          <li>Les paramètres de la télécommande</li>
           <li>Apprendre des commandes depuis la télécommande d'origine (expérimental)</li>
           <li>Sauvegarde et restauration</li>
         </ul>
@@ -204,11 +204,11 @@
       <div class="side">
         <div class="case once">
           <h3>Un nouveau dispositif</h3>
-          <p>Seul un dispositif qui n'est pas encore sur l'ordinateur demande un téléchargement unique depuis la base de données des dispositifs de Logitech. Freebeam demande avant de se connecter, et n'importe quel compte MyHarmony convient pour la connexion. Le dispositif reste ensuite sur l'ordinateur et fonctionne hors ligne.</p>
+          <p>Seul un dispositif absent de l'ordinateur nécessite un téléchargement ponctuel depuis la base de données des dispositifs de Logitech. Freebeam demande l'autorisation avant de se connecter, et n'importe quel compte MyHarmony permet de s'identifier. Le dispositif reste ensuite sur l'ordinateur et fonctionne hors ligne.</p>
         </div>
         <div class="case later">
           <h3>Plus tard</h3>
-          <p>Une base de données complète des dispositifs à télécharger pourrait suivre. Aucune date n'est prévue.</p>
+          <p>Une base de données complète des dispositifs, à télécharger, pourrait suivre. Aucune date n'est fixée.</p>
         </div>
       </div>
     </div>
@@ -218,24 +218,24 @@
 <section class="why" id="why">
   <div class="wrap">
     <div>
-      <h2>Logitech fait toujours tourner les serveurs. Le logiciel autour a vieilli.</h2>
+      <h2>Les serveurs de Logitech tournent toujours. C'est le logiciel qui a vieilli.</h2>
     </div>
     <div>
       <dl>
         <div>
           <dt>Sur Mac</dt>
-          <dd>L'application officielle est une version Intel de janvier 2022. Les Mac Apple Silicon l'exécutent via Rosetta 2, et Apple a désigné macOS 27 comme la dernière version avec une prise en charge complète de Rosetta.</dd>
+          <dd>L'application officielle est une version Intel datant de janvier 2022. Sur les Mac Apple Silicon, elle passe par Rosetta 2, et Apple a annoncé que macOS 27 serait la dernière version à prendre pleinement en charge Rosetta.</dd>
         </div>
         <div>
           <dt>Sous Windows</dt>
-          <dd>L'application officielle repose sur Microsoft Silverlight. Microsoft a mis fin à toute prise en charge de Silverlight le 12 octobre 2021.</dd>
+          <dd>L'application officielle repose sur Microsoft Silverlight, dont Microsoft a arrêté tout support le 12 octobre 2021.</dd>
         </div>
         <div>
           <dt>Partout</dt>
-          <dd>Les deux applications chargent leurs écrans depuis les serveurs de Logitech et exigent un compte en ligne. Chaque modification passe par le cloud, et pendant les pannes de serveur, aucune télécommande ne pouvait se synchroniser.</dd>
+          <dd>Les deux applications chargent leurs écrans depuis les serveurs de Logitech et nécessitent un compte en ligne. Chaque modification transite par le cloud, et lors des pannes de serveur, aucune télécommande ne pouvait se synchroniser.</dd>
         </div>
       </dl>
-      <p class="after">Freebeam évite ce détour. Il construit la configuration de la télécommande sur l'ordinateur et l'écrit directement par le câble USB, avec sa propre implémentation du protocole USB et du format de configuration.</p>
+      <p class="after">Freebeam évite ce détour : il génère la configuration de la télécommande sur l'ordinateur et l'envoie directement par le câble USB, grâce à sa propre implémentation du protocole USB et du format de configuration.</p>
     </div>
   </div>
 </section>
@@ -243,7 +243,7 @@
 <section class="download" id="download">
   <div class="wrap">
     <h2>Téléchargement</h2>
-    <p>Sans inscription. Le téléchargement démarre directement depuis GitHub. Chaque version indique une somme de contrôle SHA-256 pour chaque fichier.</p>
+    <p>Sans inscription. Le téléchargement se fait directement depuis GitHub. Chaque version indique la somme de contrôle SHA-256 de chaque fichier.</p>
     <div class="get">
       <div class="sys">
         <h3>macOS 12 ou version ultérieure</h3>
@@ -253,7 +253,7 @@
           <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/latest/download/Freebeam-macOS-x86_64.dmg">
             <small class="you" hidden></small><b>Intel</b><span>Mac jusqu'à 2020</span><code>Freebeam-macOS-x86_64.dmg</code><small class="size"></small></a>
         </div>
-        <p class="small quiet">Quel Mac ? Menu Apple > À propos de ce Mac : une ligne &quot;Puce&quot; signifie Apple Silicon, une ligne &quot;Processeur&quot; signifie Intel.</p>
+        <p class="small quiet">Quel Mac avez-vous ? Menu Apple > À propos de ce Mac : une ligne &quot;Puce&quot; indique un Mac Apple Silicon, une ligne &quot;Processeur&quot; un Mac Intel.</p>
       </div>
       <div class="sys">
         <h3>Windows 10 et 11</h3>
@@ -264,7 +264,7 @@
       </div>
     </div>
     <p class="relmeta" id="relMeta" hidden></p>
-    <p class="small quiet">Également nécessaire : le câble USB de la télécommande. Notes de version et versions antérieures : <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">toutes les versions sur GitHub</a>.</p>
+    <p class="small quiet">À prévoir aussi : le câble USB de la télécommande. Notes de version et versions antérieures : <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">toutes les versions sur GitHub</a>.</p>
   </div>
 </section>
 
@@ -275,16 +275,16 @@
     <div class="two">
       <div>
         <h3>macOS</h3>
-        <p>Ouvrir le <code>.dmg</code> et double-cliquer sur <b>Install Freebeam.command</b>. Ce script copie Freebeam dans Applications, retire l'attribut de quarantaine de cette copie et lance l'application.</p>
-        <p class="sub">À la main :</p>
+        <p>Ouvrez le <code>.dmg</code> et double-cliquez sur <b>Install Freebeam.command</b>. Ce script copie Freebeam dans Applications, retire l'attribut de quarantaine de cette copie et lance l'application.</p>
+        <p class="sub">Manuellement :</p>
         <ol>
-          <li>Ouvrir le <code>.dmg</code> et faire glisser Freebeam dans Applications.</li>
-          <li>Ouvrir Freebeam. macOS indique qu'il ne peut pas vérifier l'application.</li>
-          <li>Ouvrir Réglages Système > Confidentialité et sécurité, faire défiler vers le bas et cliquer sur <b>Ouvrir quand même</b>. Sous macOS 12 à 14, un clic droit sur l'application puis Ouvrir fonctionne aussi.</li>
+          <li>Ouvrez le <code>.dmg</code> et faites glisser Freebeam dans Applications.</li>
+          <li>Ouvrez Freebeam. macOS indique qu'il ne peut pas vérifier l'application.</li>
+          <li>Ouvrez Réglages Système > Confidentialité et sécurité, faites défiler vers le bas et cliquez sur <b>Ouvrir quand même</b>. Sous macOS 12 à 14, vous pouvez aussi faire un clic droit sur l'application et choisir Ouvrir.</li>
         </ol>
-        <p class="sub">Ou retirer l'attribut de quarantaine dans Terminal :</p>
+        <p class="sub">Ou retirez l'attribut de quarantaine dans Terminal :</p>
         <pre><code>xattr -dr com.apple.quarantine "/Applications/Freebeam.app"</code></pre>
-        <p class="sub">Ou télécharger et installer dans Terminal. Un fichier téléchargé par <code>curl</code> ne porte pas d'attribut de quarantaine :</p>
+        <p class="sub">Ou téléchargez et installez depuis Terminal. Un fichier téléchargé avec <code>curl</code> ne reçoit pas d'attribut de quarantaine :</p>
         <pre class="cmd"><code id="curlCmd">curl -fL -o /tmp/Freebeam.dmg \
   &quot;https://github.com/freebeamremote/freebeam/releases/latest/download/Freebeam-macOS-$(uname -m).dmg&quot; &amp;&amp;
 hdiutil attach -nobrowse -quiet -mountpoint /tmp/freebeam-dmg /tmp/Freebeam.dmg &amp;&amp;
@@ -295,14 +295,14 @@ open /Applications/Freebeam.app</code></pre>
       <div>
         <h3>Windows</h3>
         <ol>
-          <li>Décompresser le téléchargement dans un dossier.</li>
-          <li>Lancer <code>Freebeam.exe</code>.</li>
-          <li>SmartScreen affiche "Windows a protégé votre PC". Cliquer sur <b>Informations complémentaires</b>, puis sur <b>Exécuter quand même</b>.</li>
+          <li>Décompressez le fichier téléchargé dans un dossier.</li>
+          <li>Lancez <code>Freebeam.exe</code>.</li>
+          <li>SmartScreen affiche "Windows a protégé votre PC". Cliquez sur <b>Informations complémentaires</b>, puis sur <b>Exécuter quand même</b>.</li>
         </ol>
       </div>
     </div>
     <div class="first">
-      <p><b>Avant la première synchronisation :</b> brancher la télécommande, ouvrir Sauvegarde et restauration et cliquer sur Créer une sauvegarde. Cela prend environ une minute et garde un moyen de revenir en arrière.</p>
+      <p><b>Avant la première synchronisation :</b> branchez la télécommande, ouvrez Sauvegarde et restauration et cliquez sur Créer une sauvegarde. Cela prend environ une minute et vous permet de revenir en arrière.</p>
     </div>
   </div>
 </section>
@@ -311,13 +311,13 @@ open /Applications/Freebeam.app</code></pre>
   <div class="wrap">
     <h2>Questions</h2>
     <div class="list">
-      <details><summary>Faut-il un compte Logitech ?</summary><p>Pas pour modifier et synchroniser. Une connexion Logitech sert à une seule chose : rechercher un modèle de dispositif que l'application ne connaît pas encore, car la base de données des dispositifs se trouve sur les serveurs de Logitech. L'application conserve ce qu'elle a récupéré dans une base de données locale sur l'ordinateur. Sans connexion, les commandes peuvent toujours être apprises depuis la télécommande d'origine.</p></details>
-      <details><summary>Logitech a-t-il arrêté les serveurs ?</summary><p>Non. Logitech les fait toujours tourner. Freebeam n'en a pas besoin pour modifier et synchroniser.</p></details>
-      <details><summary>Cela peut-il endommager une télécommande ?</summary><p>Sauvegarde et synchronisation tournent chaque jour sur une Logitech Harmony Touch. L'application vérifie chaque configuration avant de l'écrire et refuse d'écrire sur les modèles que personne n'a testés. Un logiciel peut toujours contenir des bugs : créer une sauvegarde avant la première synchronisation. Utilisation à vos propres risques.</p></details>
-      <details><summary>La télécommande peut-elle revenir au logiciel de Logitech ?</summary><p>Oui. Le logiciel de Logitech garde sa propre copie de la configuration dans le compte Logitech et ne voit pas les modifications faites dans Freebeam. Une synchronisation ultérieure depuis le logiciel de Logitech peut les écraser.</p></details>
-      <details><summary>Le téléchargement contient-il un firmware, des images ou des données de dispositifs de Logitech ?</summary><p>Non. Il contient le code et les dessins propres à Freebeam. La base de données des dispositifs reste sur l'ordinateur et ne contient que ce que l'application a récupéré avec la connexion de l'utilisateur lui-même.</p></details>
-      <details><summary>L'application envoie-t-elle des données quelque part ?</summary><p>Aucune télémétrie, aucune recherche de mises à jour. L'application ne contacte Logitech qu'après une connexion, et le bouton Faire un don ouvre Ko-fi dans le navigateur.</p></details>
-      <details><summary>Pourquoi le code source est-il fermé ?</summary><p>La licence n'est pas encore décidée. D'ici là, seule l'application finie est publiée.</p></details>
+      <details><summary>Faut-il un compte Logitech ?</summary><p>Pas pour modifier ni pour synchroniser. Une connexion à Logitech ne sert qu'à une chose : rechercher un modèle de dispositif que l'application ne connaît pas encore, car la base de données des dispositifs se trouve sur les serveurs de Logitech. L'application enregistre ce qu'elle a récupéré dans une base de données locale, sur l'ordinateur. Sans connexion, l'application peut toujours apprendre des commandes depuis la télécommande d'origine.</p></details>
+      <details><summary>Logitech a-t-il fermé ses serveurs ?</summary><p>Non, Logitech les fait toujours tourner. Freebeam n'en a simplement pas besoin pour modifier et synchroniser.</p></details>
+      <details><summary>Freebeam peut-il endommager une télécommande ?</summary><p>La sauvegarde et la synchronisation sont utilisées chaque jour avec une Logitech Harmony Touch. L'application vérifie chaque configuration avant de l'écrire et refuse d'écrire sur les modèles que personne n'a testés. Un logiciel peut toujours contenir des bugs : faites donc une sauvegarde avant la première synchronisation. Utilisation à vos risques et périls.</p></details>
+      <details><summary>Peut-on revenir au logiciel de Logitech ?</summary><p>Oui. Le logiciel de Logitech conserve sa propre copie de la configuration dans le compte Logitech et ne voit pas les modifications faites dans Freebeam. Une synchronisation ultérieure depuis le logiciel de Logitech peut donc les écraser.</p></details>
+      <details><summary>Le téléchargement contient-il un firmware, des images ou des données de dispositifs de Logitech ?</summary><p>Non. Il contient le code et les dessins propres à Freebeam. La base de données des dispositifs reste sur l'ordinateur et ne contient que ce que l'application a récupéré avec le compte personnel de l'utilisateur.</p></details>
+      <details><summary>L'application envoie-t-elle des données quelque part ?</summary><p>Ni télémétrie, ni recherche de mises à jour. L'application ne contacte Logitech qu'après une connexion, et le bouton Faire un don ouvre Ko-fi dans le navigateur.</p></details>
+      <details><summary>Pourquoi le code source n'est-il pas ouvert ?</summary><p>La licence n'est pas encore choisie. D'ici là, seule l'application prête à l'emploi est publiée.</p></details>
       <details><summary>Linux ?</summary><p>Pas encore.</p></details>
     </div>
   </div>
@@ -327,7 +327,7 @@ open /Applications/Freebeam.app</code></pre>
   <div class="wrap">
     <div>
       <h2>Soutenir le projet</h2>
-      <p>Un don ne débloque rien : tout le monde reçoit la même application. Les dons servent à acheter d'autres modèles Logitech Harmony pour les tests, afin que davantage d'entre eux puissent se synchroniser.</p>
+      <p>Un don ne débloque rien : tout le monde a la même application. Les dons servent à acheter d'autres modèles Logitech Harmony à tester, pour que davantage de modèles puissent se synchroniser.</p>
     </div>
     <a class="btn write" href="https://ko-fi.com/knutwurst">Faire un don sur Ko-fi</a>
   </div>
@@ -335,7 +335,7 @@ open /Applications/Freebeam.app</code></pre>
 
 </main>
 
-<footer><div class="wrap"><p>Freebeam est un projet indépendant, sans lien avec Logitech et ni approuvé ni parrainé par Logitech. Ce site cite des produits Logitech Harmony uniquement pour indiquer avec quelles télécommandes l'application fonctionne. Logitech, Logi, Harmony et leurs logos sont des marques commerciales ou des marques déposées de Logitech Europe S.A. et/ou de ses sociétés affiliées aux États-Unis et/ou dans d'autres pays.</p><nav aria-label="Legal"><a href="../privacy.html">Confidentialité</a><a href="https://github.com/freebeamremote/freebeam">GitHub</a></nav><p class="note">La déclaration de confidentialité est disponible en anglais et en allemand.</p></div></footer>
+<footer><div class="wrap"><p>Freebeam est un projet indépendant, qui n'est ni affilié à Logitech, ni approuvé ou parrainé par Logitech. Ce site cite des produits Logitech Harmony uniquement pour indiquer avec quelles télécommandes l'application fonctionne. Logitech, Logi, Harmony et leurs logos sont des marques commerciales ou des marques déposées de Logitech Europe S.A. et/ou de ses sociétés affiliées aux États-Unis et/ou dans d'autres pays.</p><nav aria-label="Legal"><a href="../privacy.html">Confidentialité</a><a href="https://github.com/freebeamremote/freebeam">GitHub</a></nav><p class="note">La déclaration de confidentialité est disponible en anglais et en allemand.</p></div></footer>
 
 <script>
 var FB = {"version": "Version {v}", "pre": "préversion", "released": "publiée le {date}", "none": "La première version n'est pas encore sortie. Les liens fonctionneront dès sa publication.", "forName": "Télécharger pour {name}", "yours": "Votre système", "locale": "fr"};
