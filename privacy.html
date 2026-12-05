@@ -14,7 +14,7 @@
 <link rel="icon" href="favicon-dark.ico" sizes="48x48" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="style.css?v=047130d2">
+<link rel="stylesheet" href="style.css?v=e8eac87a">
 </head>
 <body class="page">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f-en" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></symbol><symbol id="f-de" viewBox="0 0 5 3"><rect width="5" height="1"/><rect y="1" width="5" height="1" fill="#D00"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="f-es" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="f-fr" viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="f-it" viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol><symbol id="f-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol></svg>
@@ -34,8 +34,11 @@
 
     <h2>Visit counter</h2>
     <p>To see how many people read the site and download the app, the project runs its own counter on Cloudflare (a Worker named freebeam-stats). It stores nothing on the device, sets no cookies and assigns no id, so it cannot recognise a visitor on a later visit. Cloudflare reads the IP address to limit abuse and to derive a rough location; the counter does not store it. Of the browser's identification string it keeps only the browser and system family, not the string itself.</p>
-    <p>For each page view the counter stores: the page, the site that linked to it and a campaign tag from the address, the page and browser language, the country, region and city Cloudflare derives from the connection, device type, operating system and browser, a rough window width, light or dark mode, how long the page was visible, how far it was scrolled, which sections came into view, and clicks on downloads and outside links. One page view cannot be linked to another. The records are deleted after 400 days.</p>
+    <p>For each page view the counter stores: the page, the host name of the site that linked to it, the campaign tags <code>utm_source</code>, <code>utm_medium</code> and <code>utm_campaign</code> if the address carries them and they are short labels shared by many readers (up to 32 characters, no long numbers or codes), the page and browser language, the continent, country, region, city and time zone Cloudflare derives from the connection, device type, operating system and browser, a rough window width, light or dark mode, how long the page was visible, how far it was scrolled, which sections came into view, and clicks on downloads and outside links. One page view cannot be linked to another; the rules for campaign tags keep a tag from marking a single reader. The records are deleted after 400 days.</p>
     <p>The legal basis is the legitimate interest in knowing how the site and the downloads are used (Art. 6(1)(f) GDPR). To stop the counting in a browser, open <a href="index.html#toggle-stats">this address</a>; opening it again switches counting back on. For this switch, the site keeps one entry (<code>skipstats</code>) in the browser's local storage.</p>
+
+    <h2>Transfers to the United States</h2>
+    <p>GitHub and Cloudflare are US companies, so the data named above can be processed on servers in the United States. Both describe the safeguards for such transfers in their privacy statements: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
 
     <h2>Language choice</h2>
     <p>On the first visit the home page opens in the browser's language, if the site has it. A language picked in the menu at the top right is kept as one entry (<code>lang</code>) in the browser's local storage, so the home page opens in that language next time. The entry never leaves the browser. Deleting the site data in the browser removes it.</p>
@@ -44,7 +47,9 @@
     <p>The downloads come from GitHub Releases; the donation link leads to Ko-fi. Their own privacy rules apply there. To show the current version and the file sizes, the browser asks GitHub's public API (api.github.com) for the release list when the home page opens. The project reads the total number of downloads per file from GitHub; those totals say nothing about individual people.</p>
 
     <h2>The app</h2>
-    <p>Freebeam works offline and keeps everything on the computer: backups, settings, logs and the device data it fetched. It sends nothing to the project, has no telemetry and does not check for updates. It contacts Logitech's servers only after a sign-in with one's own Logitech account to fetch device data; that exchange is between the user and Logitech.</p>
+    <p>Freebeam works offline and keeps everything on the computer: backups, settings, logs and the device data it fetched. It sends nothing to the project and has no telemetry.</p>
+    <p>Once a day the app asks GitHub's public interface for the newest Freebeam release (<code>api.github.com</code>, the release list of the Freebeam repository). The request names only the app and its version (<code>Freebeam/&lt;version&gt;</code>), nothing about the user, the remote or its configuration. GitHub sees the IP address, as with any visit to a website; the project receives nothing. When a newer version is out, the app shows a notice with a button that opens this website. The check can be switched off with "Check for updates" in Settings &gt; Freebeam; Help &gt; Check for Updates… asks on demand.</p>
+    <p>The app contacts Logitech's servers only after a sign-in with one's own Logitech account to fetch device data; that exchange is between the user and Logitech.</p>
 
     <h2>Rights</h2>
     <p>Under the GDPR, everyone can ask what data is stored about them, have it corrected or deleted, restrict or object to its use, and take it with them. Since the counter keeps no id, the page views of a single person usually cannot be found. Complaints can also go to a data protection authority.</p>
@@ -53,7 +58,7 @@
 </main>
 <footer><div class="wrap"><p>Freebeam is an independent project, not affiliated with, endorsed by or sponsored by Logitech. This site names Logitech Harmony products only to say which remotes the app works with. Logitech, Logi, Harmony and their logos are trademarks or registered trademarks of Logitech Europe S.A. and/or its affiliates in the United States and/or other countries.</p><nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="https://github.com/freebeamremote/freebeam">GitHub</a></nav></div></footer>
 <script>var FB = {};</script>
-<script src="assets/site.js?v=246e51af"></script>
-<script src="assets/stats.js?v=2" defer></script>
+<script src="assets/site.js?v=21984c09"></script>
+<script src="assets/stats.js?v=185cbbdc" defer></script>
 </body>
 </html>

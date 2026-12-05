@@ -14,7 +14,7 @@
 <link rel="icon" href="../favicon-dark.ico" sizes="48x48" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
-<link rel="stylesheet" href="../style.css?v=047130d2">
+<link rel="stylesheet" href="../style.css?v=e8eac87a">
 </head>
 <body class="page">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f-en" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></symbol><symbol id="f-de" viewBox="0 0 5 3"><rect width="5" height="1"/><rect y="1" width="5" height="1" fill="#D00"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="f-es" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="f-fr" viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="f-it" viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol><symbol id="f-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol></svg>
@@ -34,8 +34,11 @@
 
     <h2>Besucherzähler</h2>
     <p>Um zu sehen, wie viele Menschen die Seite lesen und die App laden, betreibt das Projekt einen eigenen Zähler bei Cloudflare (einen Worker namens freebeam-stats). Er speichert nichts auf dem Gerät, setzt keine Cookies und vergibt keine Kennung, erkennt einen Besuch also später nicht wieder. Cloudflare liest die IP-Adresse, um Missbrauch zu begrenzen und den ungefähren Ort abzuleiten; der Zähler speichert sie nicht. Von der Kennung des Browsers behält er nur die Browser- und Systemfamilie, nicht die Kennung selbst.</p>
-    <p>Je Seitenaufruf speichert der Zähler: die Seite, die verweisende Seite und einen Kampagnen-Hinweis aus der Adresse, die Sprache der Seite und des Browsers, Land, Region und Stadt, wie Cloudflare sie aus der Verbindung ableitet, Geräteart, Betriebssystem und Browser, eine grobe Fensterbreite, helles oder dunkles Design, wie lange die Seite sichtbar war, wie weit gescrollt wurde, welche Abschnitte ins Bild kamen, sowie Klicks auf Downloads und externe Links. Ein Aufruf lässt sich keinem anderen zuordnen. Die Einträge werden nach 400 Tagen gelöscht.</p>
+    <p>Je Seitenaufruf speichert der Zähler: die Seite, den Hostnamen der verweisenden Seite, die Kampagnen-Angaben <code>utm_source</code>, <code>utm_medium</code> und <code>utm_campaign</code>, falls die Adresse sie enthält und es kurze Bezeichnungen für viele Leser sind (bis 32 Zeichen, keine langen Zahlen oder Codes), die Sprache der Seite und des Browsers, Kontinent, Land, Region, Stadt und Zeitzone, wie Cloudflare sie aus der Verbindung ableitet, Geräteart, Betriebssystem und Browser, eine grobe Fensterbreite, helles oder dunkles Design, wie lange die Seite sichtbar war, wie weit gescrollt wurde, welche Abschnitte ins Bild kamen, sowie Klicks auf Downloads und externe Links. Ein Aufruf lässt sich keinem anderen zuordnen; die Regeln für Kampagnen-Angaben verhindern, dass eine Angabe eine einzelne Person kennzeichnet. Die Einträge werden nach 400 Tagen gelöscht.</p>
     <p>Rechtsgrundlage ist das berechtigte Interesse zu wissen, wie die Seite und die Downloads genutzt werden (Art. 6 Abs. 1 lit. f DSGVO). Um die Zählung in einem Browser abzuschalten, <a href="index.html#toggle-stats">diese Adresse</a> öffnen; ein zweiter Aufruf schaltet sie wieder an. Für diesen Schalter legt die Seite einen Eintrag (<code>skipstats</code>) im lokalen Speicher des Browsers ab.</p>
+
+    <h2>Übermittlung in die USA</h2>
+    <p>GitHub und Cloudflare sind Unternehmen aus den USA. Die oben genannten Daten können deshalb auf Servern in den USA verarbeitet werden. Welche Garantien für solche Übermittlungen gelten, beschreiben beide in ihren Datenschutzerklärungen: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>, <a href="https://www.cloudflare.com/de-de/privacypolicy/">Cloudflare</a>.</p>
 
     <h2>Sprachwahl</h2>
     <p>Beim ersten Besuch öffnet sich die Startseite in der Sprache des Browsers, wenn es sie gibt. Eine im Menü oben rechts gewählte Sprache bleibt als ein Eintrag (<code>lang</code>) im lokalen Speicher des Browsers, damit die Startseite beim nächsten Mal in dieser Sprache öffnet. Der Eintrag verlässt den Browser nie. Wer die Websitedaten im Browser löscht, entfernt ihn.</p>
@@ -44,16 +47,18 @@
     <p>Die Downloads kommen von GitHub Releases, der Spenden-Link führt zu Ko-fi. Dort gelten deren Datenschutzregeln. Um die aktuelle Version und die Dateigrößen anzuzeigen, fragt der Browser beim Öffnen der Startseite die öffentliche Release-Liste bei GitHub ab (api.github.com). Wie oft jede Datei geladen wurde, liest das Projekt als Gesamtzahl bei GitHub ab; diese Zahlen sagen nichts über einzelne Personen.</p>
 
     <h2>Die App</h2>
-    <p>Freebeam funktioniert offline und speichert alles auf dem Computer: Backups, Einstellungen, Protokolle und die abgerufenen Gerätedaten. Die App sendet nichts an das Projekt, hat keine Telemetrie und prüft nicht auf Updates. Mit Servern von Logitech verbindet sie sich nur nach einer Anmeldung mit dem eigenen Logitech-Konto, um Gerätedaten abzurufen; dieser Austausch findet zwischen Nutzer und Logitech statt.</p>
+    <p>Freebeam funktioniert offline und speichert alles auf dem Computer: Backups, Einstellungen, Protokolle und die abgerufenen Gerätedaten. Die App sendet nichts an das Projekt und hat keine Telemetrie.</p>
+    <p>Einmal am Tag fragt die App über die öffentliche Schnittstelle von GitHub nach der neuesten Freebeam-Version (<code>api.github.com</code>, die Release-Liste des Freebeam-Repositorys). Die Anfrage nennt nur die App und ihre Version (<code>Freebeam/&lt;Version&gt;</code>), nichts über die Person, die Fernbedienung oder ihre Konfiguration. GitHub sieht dabei die IP-Adresse, wie bei jedem Besuch einer Webseite; das Projekt erhält nichts. Gibt es eine neuere Version, zeigt die App einen Hinweis mit einem Button, der diese Webseite öffnet. Die Prüfung lässt sich mit "Nach Updates suchen" unter Einstellungen &gt; Freebeam abschalten; Hilfe &gt; Nach Updates suchen… startet sie jederzeit von Hand.</p>
+    <p>Mit Servern von Logitech verbindet sich die App nur nach einer Anmeldung mit dem eigenen Logitech-Konto, um Gerätedaten abzurufen; dieser Austausch findet zwischen Nutzer und Logitech statt.</p>
 
     <h2>Rechte</h2>
     <p>Nach der DSGVO kann jede Person Auskunft über die zu ihr gespeicherten Daten verlangen, sie berichtigen oder löschen lassen, ihre Verarbeitung einschränken lassen oder ihr widersprechen und sie mitnehmen. Da der Zähler keine Kennung speichert, lassen sich die Aufrufe einer einzelnen Person meist nicht finden. Beschwerden sind außerdem bei einer Datenschutz-Aufsichtsbehörde möglich.</p>
 
   </div>
 </main>
-<footer><div class="wrap"><p>Freebeam ist ein unabhängiges Projekt, das weder mit Logitech verbunden ist noch von Logitech unterstützt oder gesponsert wird. Diese Website nennt Logitech Harmony Produkte nur, um anzugeben, mit welchen Fernbedienungen die App funktioniert. Logitech, Logi, Harmony und die zugehörigen Logos sind Marken oder eingetragene Marken von Logitech Europe S.A. und/oder verbundenen Unternehmen in den Vereinigten Staaten und/oder anderen Ländern.</p><nav aria-label="Legal"><a href="privacy.html">Datenschutz</a><a href="https://github.com/freebeamremote/freebeam">GitHub</a></nav></div></footer>
+<footer><div class="wrap"><p>Freebeam ist ein unabhängiges Projekt, das weder mit Logitech verbunden ist noch von Logitech unterstützt oder gesponsert wird. Diese Website nennt Logitech Harmony Produkte nur, um anzugeben, mit welchen Fernbedienungen die App funktioniert. Logitech, Logi, Harmony und die zugehörigen Logos sind Marken oder eingetragene Marken von Logitech Europe S.A. und/oder verbundenen Unternehmen in den Vereinigten Staaten und/oder anderen Ländern.</p><nav aria-label="Rechtliches"><a href="privacy.html">Datenschutz</a><a href="https://github.com/freebeamremote/freebeam">GitHub</a></nav></div></footer>
 <script>var FB = {};</script>
-<script src="../assets/site.js?v=246e51af"></script>
-<script src="../assets/stats.js?v=2" defer></script>
+<script src="../assets/site.js?v=21984c09"></script>
+<script src="../assets/stats.js?v=185cbbdc" defer></script>
 </body>
 </html>

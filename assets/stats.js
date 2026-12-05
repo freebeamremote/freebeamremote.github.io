@@ -16,7 +16,9 @@
     if (location.hash === "#toggle-stats") {
       var off = localStorage.getItem("skipstats") === "t";
       if (off) localStorage.removeItem("skipstats"); else localStorage.setItem("skipstats", "t");
-      alert(off ? "Statistics: this browser is counted again." : "Statistics: this browser is no longer counted.");
+      var FB = window.FB || {};
+      alert(off ? (FB.statsOn || "Statistics: this browser is counted again.")
+                : (FB.statsOff || "Statistics: this browser is no longer counted."));
     }
     skip = localStorage.getItem("skipstats") === "t";
   } catch (e) { /* storage blocked: count */ }
@@ -119,17 +121,28 @@
   }
   window.addEventListener("scroll", measure, { passive: true });
   window.addEventListener("load", measure);
-  var reached = {};
+  var reached = {}, io = null, secs = [];
   if (window.IntersectionObserver) {
-    var io = new IntersectionObserver(function (entries) {
+    io = new IntersectionObserver(function (entries) {
       for (var i = 0; i < entries.length; i++) {
         if (entries[i].isIntersecting) { reached[entries[i].target.id] = 1; io.unobserve(entries[i].target); }
       }
     }, { rootMargin: "0px 0px -40% 0px" });
-    var secs = document.querySelectorAll("section[id]");
+    secs = document.querySelectorAll("section[id]");
     for (var s = 0; s < secs.length; s++) io.observe(secs[s]);
   }
   var ended = false;
+  // Back/forward cache: the page comes back without a new load. Measure the new stay from here.
+  window.addEventListener("pageshow", function (e) {
+    if (!e.persisted) return;
+    ended = false;
+    visibleMs = 0;
+    shownAt = document.visibilityState === "hidden" ? 0 : Date.now();
+    deepest = 0;
+    reached = {};
+    if (io) for (var k = 0; k < secs.length; k++) io.observe(secs[k]);
+    measure();
+  });
   window.addEventListener("pagehide", function () {
     if (ended) return;
     ended = true;

@@ -6,9 +6,16 @@
 <title>Freebeam: sincronizzazione offline per telecomandi Logitech Harmony</title>
 <meta name="description" content="Freebeam modifica e sincronizza i telecomandi Logitech Harmony via USB, senza account Logitech e senza cloud. Per macOS e Windows.">
 <meta name="theme-color" content="#0b1424">
-<meta property="og:title" content="Freebeam">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Freebeam">
+<meta property="og:title" content="Freebeam: sincronizzazione offline per telecomandi Logitech Harmony">
+<meta property="og:url" content="https://freebeamremote.github.io/it/">
+<meta property="og:locale" content="it_IT">
 <meta property="og:description" content="Software nativo offline per telecomandi Logitech Harmony. Una sincronizzazione completa in circa 20 secondi.">
 <meta property="og:image" content="https://freebeamremote.github.io/assets/screens/activity.png?v=23069e56">
+<meta property="og:image:width" content="1400">
+<meta property="og:image:height" content="875">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://freebeamremote.github.io/it/">
 <link rel="alternate" hreflang="en" href="https://freebeamremote.github.io/">
 <link rel="alternate" hreflang="de" href="https://freebeamremote.github.io/de/">
@@ -23,7 +30,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
 <link rel="preload" href="../fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=047130d2">
+<link rel="stylesheet" href="../style.css?v=e8eac87a">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f-en" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></symbol><symbol id="f-de" viewBox="0 0 5 3"><rect width="5" height="1"/><rect y="1" width="5" height="1" fill="#D00"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="f-es" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="f-fr" viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="f-it" viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol><symbol id="f-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol></svg>
@@ -49,13 +56,12 @@
       <h1><img class="lockup" src="../assets/lockup-dark-tile.svg?v=26f2ea25" width="565" height="208" alt="Freebeam"> <span>Sincronizzazione offline per telecomandi Logitech Harmony®</span></h1>
       <p class="lead">Freebeam permette di configurare i telecomandi Logitech Harmony direttamente dal computer. Le modifiche passano al telecomando tramite il cavo USB, senza cloud e senza account Logitech. Una sincronizzazione completa richiede circa 20 secondi.</p>
       <div class="actions" id="heroActions">
-        <a class="btn write" id="heroGet" href="#download">Scarica</a>
-        <a class="btn ghost" href="#install">Installazione</a>
+        <a class="btn write" id="heroGet" href="#download"><b>Scarica</b></a>
       </div>
-      <p class="meta">macOS 12 o successivo su Apple Silicon e Intel. Windows 10 e 11.</p>
+      <p class="meta"><span id="heroVer">Versione 0.0.3. </span>macOS 12 o successivo su Apple Silicon e Intel. Windows 10 e 11. <a href="#install">Installazione</a></p>
     </div>
     <figure class="stage">
-      <div class="window rotate"><img src="../assets/screens/activity.webp?v=4a3e8f67" width="2000" height="1250" alt="Freebeam con i tasti di un'attività: a sinistra il disegno del telecomando, a destra i comandi del ricevitore." fetchpriority="high"><img src="../assets/screens/overview.webp?v=3012aa9f" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="../assets/screens/touch.webp?v=269b5012" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="../assets/screens/device.webp?v=15ebfcbb" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"></div>
+      <div class="window rotate"><img src="../assets/screens/activity.webp?v=4a3e8f67" width="2000" height="1250" alt="Freebeam con i tasti di un'attività: a sinistra il disegno del telecomando, a destra i comandi del ricevitore." fetchpriority="high"><img src="../assets/screens/overview.webp?v=3012aa9f" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="../assets/screens/touch.webp?v=269b5012" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="../assets/screens/device.webp?v=15ebfcbb" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><button class="shot-pause" type="button" aria-pressed="false" aria-label="Metti in pausa il cambio di immagini" data-pause="Metti in pausa il cambio di immagini" data-play="Riprendi il cambio di immagini"><svg class="pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" rx="1" fill="currentColor"/></svg><svg class="play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg></button></div>
       <div class="remote">
         <svg class="beam" viewBox="0 0 400 1000" preserveAspectRatio="none" aria-hidden="true">
           <defs>
@@ -88,21 +94,21 @@
   </div>
   <div class="shelf">
     <ul>
-      <li class="full"><img src="../assets/remotes/HTouch.webp?v=7f9d1914" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Touch</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Sincronizzazione verificata su hardware reale</span></span></li>
-      <li class="edit"><img src="../assets/remotes/H600.webp?v=19c79157" alt="" height="600"><span class="name"><small>Logitech Harmony</small>600</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
-      <li class="edit"><img src="../assets/remotes/H650.webp?v=d308213a" alt="" height="600"><span class="name"><small>Logitech Harmony</small>650</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
-      <li class="edit"><img src="../assets/remotes/H665.webp?v=086495d6" alt="" height="600"><span class="name"><small>Logitech Harmony</small>665</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
-      <li class="edit"><img src="../assets/remotes/H700.webp?v=4aa8a437" alt="" height="600"><span class="name"><small>Logitech Harmony</small>700</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
-      <li class="edit"><img src="../assets/remotes/H800.webp?v=6fbd5f53" alt="" height="600"><span class="name"><small>Logitech Harmony</small>800</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HOne.webp?v=738a35ec" alt="" height="600"><span class="name"><small>Logitech Harmony</small>One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HElite.webp?v=c06aeb61" alt="" height="600"><span class="name"><small>Logitech Harmony</small>Elite</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HElitePlus.webp?v=b3ba0c78" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Elite Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HTouchPlus.webp?v=2c6d06fd" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Touch Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HUltimate.webp?v=2c6d06fd" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HUltimateOne.webp?v=2c6d06fd" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
-      <li class="edit"><img src="../assets/remotes/HUltimateHome.webp?v=2362b499" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate Home</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
-      <li class="view"><img src="../assets/remotes/HHomeControl.webp?v=441395d8" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Solo visualizzazione; questi modelli si sincronizzano tramite il loro hub</span></span></li>
-      <li class="view"><img src="../assets/remotes/HSmartControl.webp?v=86cce2d8" alt="" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Solo visualizzazione; questi modelli si sincronizzano tramite il loro hub</span></span></li>
+      <li class="full"><img src="../assets/remotes/HTouch.webp?v=7f9d1914" alt="" width="182" height="600"><span class="name"><small>Logitech Harmony</small>Touch</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Sincronizzazione verificata su hardware reale</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H600.webp?v=19c79157" alt="" width="161" height="600"><span class="name"><small>Logitech Harmony</small>600</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H650.webp?v=d308213a" alt="" width="161" height="600"><span class="name"><small>Logitech Harmony</small>650</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H665.webp?v=086495d6" alt="" width="161" height="600"><span class="name"><small>Logitech Harmony</small>665</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H700.webp?v=4aa8a437" alt="" width="163" height="600"><span class="name"><small>Logitech Harmony</small>700</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
+      <li class="edit"><img src="../assets/remotes/H800.webp?v=6fbd5f53" alt="" width="188" height="600"><span class="name"><small>Logitech Harmony</small>800</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HOne.webp?v=738a35ec" alt="" width="161" height="600"><span class="name"><small>Logitech Harmony</small>One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HElite.webp?v=c06aeb61" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>Elite</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HElitePlus.webp?v=b3ba0c78" alt="" width="179" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Elite Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HTouchPlus.webp?v=2c6d06fd" alt="" width="179" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Touch Plus</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimate.webp?v=2c6d06fd" alt="" width="179" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimateOne.webp?v=2c6d06fd" alt="" width="179" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate One</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
+      <li class="edit"><img src="../assets/remotes/HUltimateHome.webp?v=2362b499" alt="" width="179" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Ultimate Home</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Apertura e modifica; la sincronizzazione si sblocca dopo un test su hardware reale</span></span></li>
+      <li class="view"><img src="../assets/remotes/HHomeControl.webp?v=441395d8" alt="" width="188" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Solo visualizzazione; questi modelli si sincronizzano tramite il loro hub</span></span></li>
+      <li class="view"><img src="../assets/remotes/HSmartControl.webp?v=86cce2d8" alt="" width="210" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Solo visualizzazione; questi modelli si sincronizzano tramite il loro hub</span></span></li>
     </ul>
   </div>
   <div class="wrap">
@@ -160,7 +166,7 @@
         <ul>
           <li><b>Attività:</b> ordine di accensione e spegnimento, ingressi, ruoli, ordine sullo schermo, duplicazione</li>
           <li><b>Tasti</b> su un disegno del telecomando, e i pulsanti del suo touch screen</li>
-          <li><b>Sequenze:</b> fino a 25 comandi e ritardi su un solo tasto</li>
+          <li><b>Sequenze:</b> fino a 25 comandi e ritardi su un solo tasto (sincronizzazione in attesa di un test sull'hardware)</li>
           <li><b>Dispositivi:</b> accensione, ingressi, ritardi, ripetizioni dei comandi, numeri dei canali</li>
           <li><b>Acquisizione di comandi</b> dal telecomando originale (sperimentale)</li>
         </ul>
@@ -202,7 +208,7 @@
           <li>Tasti e pulsanti touch</li>
           <li>Attività, con il loro ordine di accensione e spegnimento</li>
           <li>Ingressi e ritardi</li>
-          <li>Le impostazioni del telecomando</li>
+          <li>Le impostazioni del telecomando (lingua del telecomando: sincronizzazione in attesa di un test sull'hardware)</li>
           <li>Acquisizione di comandi dal telecomando originale (sperimentale)</li>
           <li>Backup e ripristino</li>
         </ul>
@@ -254,22 +260,22 @@
       <div class="sys">
         <h3>macOS 12 o successivo</h3>
         <div class="pair">
-          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/latest/download/Freebeam-macOS-arm64.dmg">
-            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 e successivi</span><code>Freebeam-macOS-arm64.dmg</code><small class="size"></small></a>
-          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/latest/download/Freebeam-macOS-x86_64.dmg">
-            <small class="you" hidden></small><b>Intel</b><span>Mac fino al 2020</span><code>Freebeam-macOS-x86_64.dmg</code><small class="size"></small></a>
+          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.3/Freebeam-0.0.3-macOS-arm64.dmg">
+            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 e successivi</span><code>Freebeam-0.0.3-macOS-arm64.dmg</code><small class="size">48.9 MB</small></a>
+          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.3/Freebeam-0.0.3-macOS-x86_64.dmg">
+            <small class="you" hidden></small><b>Intel</b><span>Mac fino al 2020</span><code>Freebeam-0.0.3-macOS-x86_64.dmg</code><small class="size">52.3 MB</small></a>
         </div>
         <p class="small quiet">Quale Mac hai? Menu Apple > Informazioni su questo Mac: se c'è la riga &quot;Chip&quot; è un Mac Apple Silicon, se c'è la riga &quot;Processore&quot; è un Mac Intel.</p>
       </div>
       <div class="sys">
         <h3>Windows 10 e 11</h3>
         <div class="pair">
-          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/latest/download/Freebeam-Windows-x64.zip">
-            <small class="you" hidden></small><b>Windows</b><span>64 bit, ZIP</span><code>Freebeam-Windows-x64.zip</code><small class="size"></small></a>
+          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.3/Freebeam-0.0.3-Windows-x64.zip">
+            <small class="you" hidden></small><b>Windows</b><span>64 bit, ZIP</span><code>Freebeam-0.0.3-Windows-x64.zip</code><small class="size">48.3 MB</small></a>
         </div>
       </div>
     </div>
-    <p class="relmeta" id="relMeta" hidden></p>
+    <p class="relmeta" id="relMeta">Versione 0.0.3, rilasciata il 5 dicembre 2026.</p>
     <p class="small quiet">Serve anche il cavo USB del telecomando. Note di rilascio e versioni precedenti: <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">tutte le release su GitHub</a>.</p>
   </div>
 </section>
@@ -281,7 +287,7 @@
     <div class="two">
       <div>
         <h3>macOS</h3>
-        <p>Apri il <code>.dmg</code> e fai doppio clic su <b>Install Freebeam.command</b>. Lo script copia Freebeam in Applicazioni, rimuove l'attributo di quarantena da quella copia e avvia l'app.</p>
+        <p>Apri il <code>.dmg</code> e fai doppio clic su <b>Install Freebeam.command</b>. Lo script copia Freebeam in Applicazioni, rimuove l'attributo di quarantena da quella copia e avvia l'app. Se macOS blocca anche questo script, fai clic su <b>Apri comunque</b> in Impostazioni di Sistema > Privacy e sicurezza, oppure usa la riga <code>xattr</code> qui sotto.</p>
         <p class="sub">Manualmente:</p>
         <ol>
           <li>Apri il <code>.dmg</code> e trascina Freebeam in Applicazioni.</li>
@@ -290,10 +296,12 @@
         </ol>
         <p class="sub">Oppure rimuovi l'attributo di quarantena dal Terminale:</p>
         <pre><code>xattr -dr com.apple.quarantine "/Applications/Freebeam.app"</code></pre>
-        <p class="sub">Oppure scarica e installa dal Terminale. Un file scaricato con <code>curl</code> non ha l'attributo di quarantena:</p>
-        <pre class="cmd"><code id="curlCmd">curl -fL -o /tmp/Freebeam.dmg \
-  &quot;https://github.com/freebeamremote/freebeam/releases/latest/download/Freebeam-macOS-$(uname -m).dmg&quot; &amp;&amp;
+        <p class="sub">Oppure scarica e installa dal Terminale. Un file scaricato con <code>curl</code> non ha l'attributo di quarantena. Chiudi prima Freebeam, perché il comando sostituisce la copia installata:</p>
+        <pre class="cmd"><code id="curlCmd">hdiutil detach -quiet /tmp/freebeam-dmg 2&gt;/dev/null
+curl -fL -o /tmp/Freebeam.dmg \
+  &quot;https://github.com/freebeamremote/freebeam/releases/download/v0.0.3/Freebeam-0.0.3-macOS-$(uname -m).dmg&quot; &amp;&amp;
 hdiutil attach -nobrowse -quiet -mountpoint /tmp/freebeam-dmg /tmp/Freebeam.dmg &amp;&amp;
+rm -rf /Applications/Freebeam.app &amp;&amp;
 ditto /tmp/freebeam-dmg/Freebeam.app /Applications/Freebeam.app &amp;&amp;
 hdiutil detach -quiet /tmp/freebeam-dmg &amp;&amp;
 open /Applications/Freebeam.app</code></pre>
@@ -322,7 +330,7 @@ open /Applications/Freebeam.app</code></pre>
       <details><summary>Freebeam può danneggiare un telecomando?</summary><p>Backup e sincronizzazione vengono usati ogni giorno con un Logitech Harmony Touch. L'app verifica ogni configurazione prima di scriverla e non scrive su modelli che nessuno ha testato. Il software può comunque avere dei bug, quindi fai un backup prima di sincronizzare la prima volta. L'uso è a tuo rischio.</p></details>
       <details><summary>Si può tornare al software di Logitech?</summary><p>Sì. Il software di Logitech conserva una propria copia della configurazione nell'account Logitech e non vede le modifiche fatte con Freebeam. Una successiva sincronizzazione dal software di Logitech può sovrascriverle.</p></details>
       <details><summary>Il download contiene firmware, immagini o dati dei dispositivi di Logitech?</summary><p>No. Contiene codice e disegni originali di Freebeam. Il database dei dispositivi resta sul computer e contiene solo ciò che l'app ha scaricato con l'account dell'utente.</p></details>
-      <details><summary>L'app invia dati da qualche parte?</summary><p>Nessuna telemetria e nessun controllo degli aggiornamenti. L'app contatta Logitech solo dopo l'accesso, e il pulsante Dona apre Ko-fi nel browser.</p></details>
+      <details><summary>L'app invia dati da qualche parte?</summary><p>Nessuna telemetria. Una volta al giorno l'app chiede a GitHub se è uscita una versione più recente, inviando solo la propria versione; si può disattivare nelle impostazioni. Contatta Logitech solo dopo l'accesso, e il pulsante Dona apre Ko-fi nel browser.</p></details>
       <details><summary>Perché il codice sorgente è chiuso?</summary><p>La licenza non è ancora stata decisa. Fino ad allora viene pubblicata solo l'app pronta all'uso.</p></details>
       <details><summary>Linux?</summary><p>Non ancora.</p></details>
     </div>
@@ -341,12 +349,12 @@ open /Applications/Freebeam.app</code></pre>
 
 </main>
 
-<footer><div class="wrap"><p>Freebeam è un progetto indipendente, non affiliato a Logitech né approvato o sponsorizzato da Logitech. Questo sito cita prodotti Logitech Harmony solo per indicare con quali telecomandi funziona l'app. Logitech, Logi, Harmony e i relativi loghi sono marchi o marchi registrati di Logitech Europe S.A. e/o delle sue società affiliate negli Stati Uniti e/o in altri paesi.</p><nav aria-label="Legal"><a href="../privacy.html">Privacy</a><a href="https://github.com/freebeamremote/freebeam">GitHub</a></nav><p class="note">L'informativa sulla privacy è disponibile in inglese e in tedesco.</p></div></footer>
+<footer><div class="wrap"><p>Freebeam è un progetto indipendente, non affiliato a Logitech né approvato o sponsorizzato da Logitech. Questo sito cita prodotti Logitech Harmony solo per indicare con quali telecomandi funziona l'app. Logitech, Logi, Harmony e i relativi loghi sono marchi o marchi registrati di Logitech Europe S.A. e/o delle sue società affiliate negli Stati Uniti e/o in altri paesi.</p><nav aria-label="Note legali"><a href="../privacy.html">Privacy</a><a href="https://github.com/freebeamremote/freebeam">GitHub</a></nav><p class="note">L'informativa sulla privacy è disponibile in inglese e in tedesco.</p></div></footer>
 
 <script>
-var FB = {"version": "Versione {v}", "pre": "pre-release", "released": "rilasciata il {date}", "none": "La prima release non è ancora uscita. I link funzioneranno appena sarà pubblicata.", "forName": "Scarica per {name}", "yours": "Il tuo sistema", "locale": "it"};
+var FB = {"version": "Versione {v}", "pre": "pre-release", "released": "rilasciata il {date}", "none": "La prima release non è ancora uscita. I link funzioneranno appena sarà pubblicata.", "forName": "Scarica per {name}", "yours": "Il tuo sistema", "get": "Scarica", "locale": "it", "statsOn": "Statistiche: questo browser viene di nuovo contato.", "statsOff": "Statistiche: questo browser non viene più contato."};
 </script>
-<script src="../assets/site.js?v=246e51af"></script>
-<script src="../assets/stats.js?v=2" defer></script>
+<script src="../assets/site.js?v=21984c09"></script>
+<script src="../assets/stats.js?v=185cbbdc" defer></script>
 </body>
 </html>

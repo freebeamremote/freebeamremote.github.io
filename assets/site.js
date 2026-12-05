@@ -1,6 +1,6 @@
-/* Freebeam website: screenshot tabs, language menu, download links. Written in ES5.
+/* Freebeam website: screenshot tabs, hero slideshow, language menu, download links. Written in ES5.
    FB (set by each page) holds the page's strings: version, pre, released, none, forName, yours,
-   likely, locale. */
+   get (the hero button), locale. */
 (function () {
   var FB = window.FB || {};
 
@@ -17,12 +17,24 @@
   tabs.forEach(function (t, i) {
     t.addEventListener('click', function () { select(t); });
     t.addEventListener('keydown', function (e) {
-      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-      if (!d) return;
-      var next = tabs[(i + d + tabs.length) % tabs.length];
+      var next = e.key === 'ArrowRight' ? tabs[(i + 1) % tabs.length]
+        : e.key === 'ArrowLeft' ? tabs[(i - 1 + tabs.length) % tabs.length]
+        : e.key === 'Home' ? tabs[0] : e.key === 'End' ? tabs[tabs.length - 1] : null;
+      if (!next) return;
       select(next); next.focus(); e.preventDefault();
     });
   });
+
+  // ── Hero slideshow: runs by itself (also under the cursor); the button stops and restarts it. ──
+  var shotBtn = document.querySelector('.stage .shot-pause');
+  if (shotBtn) {
+    shotBtn.addEventListener('click', function () {
+      var win = document.querySelector('.stage .window.rotate');
+      var paused = win.classList.toggle('paused');
+      shotBtn.setAttribute('aria-pressed', paused);
+      shotBtn.setAttribute('aria-label', shotBtn.getAttribute(paused ? 'data-play' : 'data-pause'));
+    });
+  }
 
   // ── Language menu: a <details> element, so it works without script. The script closes it on
   // Escape or a click elsewhere, and remembers the chosen language for the next visit to the home page.
@@ -39,14 +51,14 @@
     });
   }
 
-  // ── Downloads. Every link points at releases/latest/download/<file>: GitHub answers with a
-  // redirect to that file of the newest full release, so a click starts the download without an
-  // API call. Each release carries copies of its files without the version for this. The script
-  // asks GitHub's API only for the version line and the file sizes. While no full release exists
-  // it switches the links to the newest pre-release's files. Without an answer (rate limit,
-  // offline) the links stay as they are. ──
+  // ── Downloads. The build (site-src/build.py) writes the newest full release into the page:
+  // version, date, sizes and links to its files (releases/download/v<version>/Freebeam-<version>-
+  // <platform>), so a click needs no API call. The script asks GitHub's API once and brings all
+  // of it up to date when a newer release is out; while no full release exists it switches to the
+  // newest pre-release's files. Without an answer (rate limit, offline) the built-in release
+  // stays. ──
   var REPO = 'https://github.com/freebeamremote/freebeam';
-  var API = 'https://api.github.com/repos/freebeamremote/freebeam/releases?per_page=10';
+  var API = 'https://api.github.com/repos/freebeamremote/freebeam/releases';
   var rows = Array.prototype.slice.call(document.querySelectorAll('.download a.dl'));
   if (!rows.length) return;
   var yours = null;
@@ -63,7 +75,13 @@
     var nav = navigator, ua = nav.userAgent || '', uad = nav.userAgentData;
     if ((uad && uad.mobile) || /Android|iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && nav.maxTouchPoints > 1)) return done(null);
     var os = (uad && uad.platform) || nav.platform || ua;
-    if (/Win/i.test(os)) return done({ platform: 'Windows-x64', sure: true });
+    if (/Win/i.test(os)) {
+      // Windows on ARM runs the x64 build emulated: offer it, but not as "your system"
+      if (!uad || !uad.getHighEntropyValues) return done({ platform: 'Windows-x64', sure: true });
+      return uad.getHighEntropyValues(['architecture']).then(function (v) {
+        done({ platform: 'Windows-x64', sure: v.architecture !== 'arm' });
+      }, function () { done({ platform: 'Windows-x64', sure: true }); });
+    }
     if (!/Mac/i.test(os)) return done(null);
     if (!uad || !uad.getHighEntropyValues) return done({ platform: 'mac', sure: false });
     uad.getHighEntropyValues(['architecture']).then(function (v) {
@@ -82,6 +100,7 @@
     });
     if (!picks.length) return;
     // first pick goes on the main button, a second one (the other Mac chip) gets its own button
+    // of the same size beside it: "Download" over the system's name
     var extra = document.getElementById('heroGet2');
     picks.forEach(function (a, i) {
       var btn = i === 0 ? get : extra;
@@ -92,9 +111,16 @@
         get.parentNode.insertBefore(btn, get.nextSibling);
         extra = btn;
       }
+      var name = a.getAttribute('data-name');
       btn.href = a.href;
       btn.setAttribute('data-click', a.getAttribute('data-click'));
-      btn.textContent = fill(FB.forName, 'name', a.getAttribute('data-name'));
+      btn.setAttribute('aria-label', fill(FB.forName, 'name', name));
+      btn.textContent = '';
+      var b = document.createElement('b'), s = document.createElement('small');
+      b.textContent = FB.get || 'Download';
+      s.textContent = name;
+      btn.appendChild(b);
+      btn.appendChild(s);
     });
   }
 
@@ -110,42 +136,44 @@
     heroButtons();
   }
 
-  // Version-less copy first (Freebeam-macOS-arm64.dmg), else the file with the version in its name.
+  // The release file for a platform: Freebeam-<version>-<platform>.dmg/.zip.
   function asset(rel, platform) {
-    var plain = 'Freebeam-' + platform, re = new RegExp('^Freebeam-.+-' + platform.replace(/[.]/g, '\\.') + '\\.(dmg|zip)$');
-    var found = null;
-    for (var i = 0; i < rel.assets.length; i++) {
-      var x = rel.assets[i];
-      if (x.name === plain + '.dmg' || x.name === plain + '.zip') return x;
-      if (!found && re.test(x.name)) found = x;
-    }
-    return found;
+    var v = rel.tag_name.replace(/^v/, '');
+    var want = 'Freebeam-' + v + '-' + platform + (platform === 'Windows-x64' ? '.zip' : '.dmg');
+    for (var i = 0; i < rel.assets.length; i++) if (rel.assets[i].name === want) return rel.assets[i];
+    return null;
   }
 
+  // The page comes with the newest release built in (site-src/build.py); this brings it up to
+  // date when a newer one is out, or a pre-release is all there is.
   function useRelease(rel) {
     var v = rel.tag_name.replace(/^v/, '');
+    var arm = asset(rel, 'macOS-arm64'), intel = asset(rel, 'macOS-x86_64'), win = asset(rel, 'Windows-x64');
+    if (!arm || !intel || !win) return;   // not the files the page expects: keep the built-in links
     var meta = document.getElementById('relMeta');
     var bits = [fill(FB.version, 'v', v)];
     if (rel.prerelease) bits.push(FB.pre);
     if (rel.published_at) {
       var d = new Date(rel.published_at), when;
-      try { when = d.toLocaleDateString(FB.locale || 'en', { day: 'numeric', month: 'long', year: 'numeric' }); }
+      try { when = d.toLocaleDateString(FB.locale || 'en', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); }
       catch (e) { when = d.toISOString().slice(0, 10); }
       bits.push(fill(FB.released, 'date', when));
     }
     meta.textContent = bits.join(', ') + '.';
     meta.hidden = false;
-    var notes = document.getElementById('relNotes');
-    if (notes) notes.href = rel.html_url;
+    var hv = document.getElementById('heroVer');
+    if (hv) hv.textContent = fill(FB.version, 'v', v) + '. ';
     rows.forEach(function (a) {
       var x = asset(rel, a.getAttribute('data-platform'));
-      if (!x) return;
-      // releases/latest/download serves a full release's version-less copy; link the file itself
-      // for a pre-release, or when the release lacks that copy
-      if (rel.prerelease || !/^Freebeam-(macOS|Windows)-/.test(x.name)) a.href = x.browser_download_url;
+      a.href = x.browser_download_url;
       a.querySelector('code').textContent = x.name;
       a.querySelector('.size').textContent = size(x.size);
     });
+    var cmd = document.getElementById('curlCmd');
+    if (cmd) {
+      var url = arm.browser_download_url.replace(/macOS-arm64\.dmg$/, 'macOS-$(uname -m).dmg');
+      cmd.textContent = cmd.textContent.replace(/"https:\/\/[^"]*"/, '"' + url + '"');
+    }
   }
 
   // GitHub answered, but nothing is published yet: point the links at the releases page and say so.
@@ -154,25 +182,35 @@
     var meta = document.getElementById('relMeta');
     meta.textContent = FB.none || '';
     meta.hidden = false;
+    var hv = document.getElementById('heroVer');
+    if (hv) hv.textContent = '';
   }
 
   detect(function (p) { yours = p; mark(); });
+  function getJSON(url) {
+    return fetch(url, { headers: { Accept: 'application/vnd.github+json' } }).then(function (r) {
+      if (r.status === 404) return null;
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    });
+  }
   if (window.fetch) {
-    fetch(API, { headers: { Accept: 'application/vnd.github+json' } })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (list) {
-        // the newest full release (what releases/latest serves), else the newest pre-release
-        var rel = null, pre = null;
-        for (var i = 0; i < list.length; i++) {
-          var r = list[i];
-          if (r.draft || !r.assets || !r.assets.length) continue;
-          if (!r.prerelease) { rel = r; break; }
-          if (!pre) pre = r;
-        }
-        rel = rel || pre;
+    // the newest full release; only without one, the newest pre-release that has files
+    getJSON(API + '/latest')
+      .then(function (rel) {
+        if (rel && rel.assets && rel.assets.length) return rel;
+        return getJSON(API + '?per_page=30').then(function (list) {
+          for (var i = 0; list && i < list.length; i++) {
+            var r = list[i];
+            if (!r.draft && r.assets && r.assets.length) return r;
+          }
+          return null;
+        });
+      })
+      .then(function (rel) {
         if (rel) useRelease(rel); else noRelease();
         mark();
       })
-      .catch(function () { /* rate limit or offline: the built-in direct links stay */ });
+      .catch(function () { /* rate limit or offline: the built-in release stays */ });
   }
 })();
