@@ -276,6 +276,7 @@ h2 + p, h2 + .lead { margin-top: 22px; }
 .led { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 10px; flex: none; }
 .led.full { background: var(--ok); box-shadow: 0 0 0 3px rgba(79, 208, 138, .22), 0 0 10px rgba(79, 208, 138, .7); }
 .led.edit { background: var(--amber); box-shadow: 0 0 0 3px rgba(240, 180, 76, .22); }
+.led.none { background: #6f7f92; }
 .led.view { background: transparent; border: 1.5px solid #8fa2b8; }
 
 .shelf { margin: clamp(36px, 5vw, 56px) auto 36px; max-width: 1320px; padding: 0 var(--gutter); }
@@ -285,7 +286,7 @@ h2 + p, h2 + .lead { margin-top: 22px; }
 }
 .shelf li { display: flex; flex-direction: column; align-items: center; min-width: 92px; text-align: center; }
 .shelf img { height: 260px; width: auto; filter: drop-shadow(0 0 1px rgba(205, 225, 250, .55)) drop-shadow(0 22px 18px rgba(2, 8, 18, .55)); }
-.shelf li.view img { opacity: .78; }
+.shelf li.view img, .shelf li.none img { opacity: .78; }
 .shelf .name { display: block; white-space: nowrap; margin-top: 18px; font: 600 .95rem/1.2 var(--display); letter-spacing: -.01em; }
 .shelf .name small { display: block; margin-bottom: 3px; font: 500 .66rem var(--body); letter-spacing: .02em; color: var(--muted); }
 .shelf .st { display: block; margin-top: 8px; }
