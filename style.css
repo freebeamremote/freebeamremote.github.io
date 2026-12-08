@@ -276,6 +276,7 @@ h2 + p, h2 + .lead { margin-top: 22px; }
 .led { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 10px; flex: none; }
 .led.full { background: var(--ok); box-shadow: 0 0 0 3px rgba(79, 208, 138, .22), 0 0 10px rgba(79, 208, 138, .7); }
 .led.edit { background: var(--amber); box-shadow: 0 0 0 3px rgba(240, 180, 76, .22); }
+.led.beta { background: #4fa8e8; box-shadow: 0 0 0 3px rgba(79, 168, 232, .22); }
 .led.none { background: #6f7f92; }
 .led.view { background: transparent; border: 1.5px solid #8fa2b8; }
 
