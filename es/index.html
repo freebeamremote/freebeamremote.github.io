@@ -59,7 +59,7 @@
       <div class="actions" id="heroActions">
         <a class="btn write" id="heroGet" href="#download"><b>Descargar</b></a>
       </div>
-      <p class="meta"><span id="heroVer">Versión 0.0.5. </span>macOS 12 o posterior en Apple Silicon e Intel. Windows 10 y 11. <a href="#install">Instalación</a></p>
+      <p class="meta"><span id="heroVer">Versión 0.0.6. </span>macOS 12 o posterior en Apple Silicon e Intel. Windows 10 y 11. <a href="#install">Instalación</a></p>
     </div>
     <figure class="stage">
       <div class="window rotate"><img src="../assets/screens/activity.webp?v=4a3e8f67" width="2000" height="1250" alt="Freebeam con las teclas de una actividad: a la izquierda, el dibujo del mando; a la derecha, los comandos del receptor." fetchpriority="high"><img src="../assets/screens/overview.webp?v=3012aa9f" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="../assets/screens/touch.webp?v=269b5012" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="../assets/screens/device.webp?v=15ebfcbb" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><button class="shot-pause" type="button" aria-pressed="false" aria-label="Detener el cambio de imágenes" data-pause="Detener el cambio de imágenes" data-play="Reanudar el cambio de imágenes"><svg class="pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" rx="1" fill="currentColor"/></svg><svg class="play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg></button></div>
@@ -266,22 +266,22 @@
       <div class="sys">
         <h3>macOS 12 o posterior</h3>
         <div class="pair">
-          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.5/Freebeam-0.0.5-macOS-arm64.dmg">
-            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 y posteriores</span><code>Freebeam-0.0.5-macOS-arm64.dmg</code><small class="size">49.2 MB</small></a>
-          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.5/Freebeam-0.0.5-macOS-x86_64.dmg">
-            <small class="you" hidden></small><b>Intel</b><span>Mac hasta 2020</span><code>Freebeam-0.0.5-macOS-x86_64.dmg</code><small class="size">52.6 MB</small></a>
+          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.6/Freebeam-0.0.6-macOS-arm64.dmg">
+            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 y posteriores</span><code>Freebeam-0.0.6-macOS-arm64.dmg</code><small class="size">65.8 MB</small></a>
+          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.6/Freebeam-0.0.6-macOS-x86_64.dmg">
+            <small class="you" hidden></small><b>Intel</b><span>Mac hasta 2020</span><code>Freebeam-0.0.6-macOS-x86_64.dmg</code><small class="size">71.1 MB</small></a>
         </div>
         <p class="small quiet">¿Qué Mac tiene? Menú Apple > Acerca de este Mac: si aparece la línea &quot;Chip&quot;, es Apple Silicon; si aparece &quot;Procesador&quot;, es Intel.</p>
       </div>
       <div class="sys">
         <h3>Windows 10 y 11</h3>
         <div class="pair">
-          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.5/Freebeam-0.0.5-Windows-x64.zip">
-            <small class="you" hidden></small><b>Windows</b><span>64 bits, ZIP</span><code>Freebeam-0.0.5-Windows-x64.zip</code><small class="size">48.6 MB</small></a>
+          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.6/Freebeam-0.0.6-Windows-x64.zip">
+            <small class="you" hidden></small><b>Windows</b><span>64 bits, ZIP</span><code>Freebeam-0.0.6-Windows-x64.zip</code><small class="size">68.6 MB</small></a>
         </div>
       </div>
     </div>
-    <p class="relmeta" id="relMeta">Versión 0.0.5, publicada el 7 de diciembre de 2026.</p>
+    <p class="relmeta" id="relMeta">Versión 0.0.6, publicada el 9 de diciembre de 2026.</p>
     <p class="small quiet">También hace falta el cable USB del mando. Notas de la versión y versiones anteriores: <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">todas las versiones en GitHub</a>.</p>
   </div>
 </section>
@@ -305,7 +305,7 @@
         <p class="sub">O descárguelo e instálelo desde Terminal. Los archivos descargados con <code>curl</code> no llevan atributo de cuarentena. Cierre Freebeam antes, porque el comando sustituye la copia instalada:</p>
         <pre class="cmd"><code id="curlCmd">hdiutil detach -quiet /tmp/freebeam-dmg 2&gt;/dev/null
 curl -fL -o /tmp/Freebeam.dmg \
-  &quot;https://github.com/freebeamremote/freebeam/releases/download/v0.0.5/Freebeam-0.0.5-macOS-$(uname -m).dmg&quot; &amp;&amp;
+  &quot;https://github.com/freebeamremote/freebeam/releases/download/v0.0.6/Freebeam-0.0.6-macOS-$(uname -m).dmg&quot; &amp;&amp;
 hdiutil attach -nobrowse -quiet -mountpoint /tmp/freebeam-dmg /tmp/Freebeam.dmg &amp;&amp;
 rm -rf /Applications/Freebeam.app &amp;&amp;
 ditto /tmp/freebeam-dmg/Freebeam.app /Applications/Freebeam.app &amp;&amp;
