@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://freebeamremote.github.io/">
 <meta property="og:locale" content="en_US">
 <meta property="og:description" content="Native offline software for Logitech Harmony remotes. A full sync in about 20 seconds.">
-<meta property="og:image" content="https://freebeamremote.github.io/assets/screens/activity.png?v=23069e56">
+<meta property="og:image" content="https://freebeamremote.github.io/assets/screens/activity.png?v=7e35a8ed">
 <meta property="og:image:width" content="1400">
 <meta property="og:image:height" content="875">
 <meta name="twitter:card" content="summary_large_image">
@@ -31,7 +31,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=09bd6185">
+<link rel="stylesheet" href="style.css?v=30d2e3b5">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f-en" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></symbol><symbol id="f-de" viewBox="0 0 5 3"><rect width="5" height="1"/><rect y="1" width="5" height="1" fill="#D00"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="f-es" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="f-fr" viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="f-it" viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol><symbol id="f-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol></svg>
@@ -60,10 +60,10 @@
       <div class="actions" id="heroActions">
         <a class="btn write" id="heroGet" href="#download"><b>Download</b></a>
       </div>
-      <p class="meta"><span id="heroVer">Version 0.0.10. </span>macOS 12 or newer on Apple Silicon and Intel. Windows 10 and 11. <a href="#install">Installation</a></p>
+      <p class="meta"><span id="heroVer">Version 0.1.0. </span>macOS 12 or newer on Apple Silicon and Intel. Windows 10 and 11. <a href="#install">Installation</a></p>
     </div>
     <figure class="stage">
-      <div class="window rotate"><img src="assets/screens/activity.webp?v=4a3e8f67" width="2000" height="1250" alt="Freebeam with the keys of an activity: a drawing of the remote on the left, the receiver's commands on the right." fetchpriority="high"><img src="assets/screens/overview.webp?v=3012aa9f" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="assets/screens/touch.webp?v=269b5012" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="assets/screens/device.webp?v=15ebfcbb" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><button class="shot-pause" type="button" aria-pressed="false" aria-label="Pause the screenshots" data-pause="Pause the screenshots" data-play="Play the screenshots"><svg class="pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" rx="1" fill="currentColor"/></svg><svg class="play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg></button></div>
+      <div class="window rotate"><img src="assets/screens/activity.webp?v=632a26c1" width="2000" height="1250" alt="Freebeam with the keys of an activity: a drawing of the remote on the left, the receiver's commands on the right." fetchpriority="high"><img src="assets/screens/overview.webp?v=5462c521" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="assets/screens/touch.webp?v=63b28285" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="assets/screens/device.webp?v=e3c18596" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><button class="shot-pause" type="button" aria-pressed="false" aria-label="Pause the screenshots" data-pause="Pause the screenshots" data-play="Play the screenshots"><svg class="pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" rx="1" fill="currentColor"/></svg><svg class="play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg></button></div>
       <div class="remote">
         <svg class="beam" viewBox="0 0 400 1000" preserveAspectRatio="none" aria-hidden="true">
           <defs>
@@ -90,7 +90,6 @@
     <p class="lead">Freebeam works with the Logitech Harmony remotes that plug into a computer over USB and run the same firmware as the Harmony Touch. The app draws each model, and keys are assigned on that drawing, so the picture matches the remote in hand.</p>
     <ul class="legend">
       <li><span class="led full" aria-hidden="true"></span>Fully supported</li>
-      <li><span class="led beta" aria-hidden="true"></span>Sync built, not tested yet</li>
       <li><span class="led edit" aria-hidden="true"></span>Recognised, cannot sync yet</li>
       <li><span class="led none" aria-hidden="true"></span>Not supported yet</li>
       <li><span class="led view" aria-hidden="true"></span>View only; these sync through their hub</li>
@@ -105,7 +104,7 @@
       <li class="full"><img src="assets/remotes/HUltimateHome.webp?v=2362b499" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>Ultimate Home</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Fully supported</span></span></li>
       <li class="full"><img src="assets/remotes/HElitePlus.webp?v=b3ba0c78" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>Elite</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Fully supported</span></span></li>
       <li class="full"><img src="assets/remotes/HElite.webp?v=c06aeb61" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>950</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Fully supported</span></span></li>
-      <li class="beta"><img src="assets/remotes/HOne.webp?v=738a35ec" alt="" width="161" height="600"><span class="name"><small>Logitech Harmony</small>One / One+</span><span class="st"><span class="led beta" aria-hidden="true"></span><span class="sr">Sync built, not tested yet</span></span></li>
+      <li class="full"><img src="assets/remotes/HOne.webp?v=738a35ec" alt="" width="161" height="600"><span class="name"><small>Logitech Harmony</small>One / One+</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Fully supported</span></span></li>
       <li class="edit"><img src="assets/remotes/H800.webp?v=6fbd5f53" alt="" width="188" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>800</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Recognised, cannot sync yet</span></span></li>
       <li class="edit"><img src="assets/remotes/H350.webp?v=261deb6c" alt="" width="164" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>350</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Recognised, cannot sync yet</span></span></li>
       <li class="edit"><img src="assets/remotes/H300.webp?v=1c88ef70" alt="" width="161" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>300</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">Recognised, cannot sync yet</span></span></li>
@@ -120,7 +119,7 @@
   </div>
   <div class="wrap">
     <p class="small">Logitech Harmony Touch with Hub and Ultimate One with Hub: open and edit, like the models without hub.</p>
-    <p class="small">The green models run the same firmware and sync the same way as the Logitech Harmony Touch, and they are fully supported. The blue Harmony One and One+ have their own sync: Freebeam builds their configuration on the computer and writes it over USB, but this has not run on a real remote yet. Freebeam recognises the yellow models and already speaks their USB protocol; they cannot sync yet, because the compiler for their configuration is still missing. The grey models use an older protocol that Freebeam does not support yet. Own a yellow or grey one? <a href="https://github.com/freebeamremote/freebeam/issues">Tell me on GitHub</a>, with the model name.</p>
+    <p class="small">The green models are fully supported. The Touch family runs the same firmware and syncs the same way as the Logitech Harmony Touch; the Harmony One and One+ have their own sync, which Freebeam builds on the computer and writes over USB. Freebeam recognises the yellow models and already speaks their USB protocol; they cannot sync yet, because the compiler for their configuration is still missing. The grey models use an older protocol that Freebeam does not support yet. Own a yellow or grey one? <a href="https://github.com/freebeamremote/freebeam/issues">Tell me on GitHub</a>, with the model name.</p>
     <p class="small quiet">Drawings: Freebeam's own artwork, no Logitech pictures.</p>
   </div>
 </section>
@@ -135,32 +134,86 @@
       <button role="tab" id="t-device" aria-selected="false" aria-controls="p-device" tabindex="-1">Devices</button>
       <button role="tab" id="t-backups" aria-selected="false" aria-controls="p-backups" tabindex="-1">Backups</button>
       <button role="tab" id="t-setup" aria-selected="false" aria-controls="p-setup" tabindex="-1">Set-up</button>
+      <button role="tab" id="t-looks" aria-selected="false" aria-controls="p-looks" tabindex="-1">Looks</button>
+      <button role="tab" id="t-icons" aria-selected="false" aria-controls="p-icons" tabindex="-1">Icon packs</button>
     </div>
     <figure role="tabpanel" id="p-keys" aria-labelledby="t-keys">
-      <div class="frame"><img src="assets/screens/activity.webp?v=4a3e8f67" width="2000" height="1250" alt="The Keys tab of an activity: the remote's keys on the left, the receiver's commands on the right." loading="lazy"></div>
+      <div class="frame"><img src="assets/screens/activity.webp?v=632a26c1" width="2000" height="1250" alt="The Keys tab of an activity: the remote's keys on the left, the receiver's commands on the right." loading="lazy"></div>
       <figcaption>Pick a key on the drawing, then a command, or drag a command onto a key.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-overview" aria-labelledby="t-overview" hidden>
-      <div class="frame"><img src="assets/screens/overview.webp?v=3012aa9f" width="2000" height="1250" alt="The overview page: connection, activities, devices and pending changes." loading="lazy"></div>
+      <div class="frame"><img src="assets/screens/overview.webp?v=5462c521" width="2000" height="1250" alt="The overview page: connection, activities, devices and pending changes." loading="lazy"></div>
       <figcaption>The overview shows what is on the remote and what the next sync will change.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-touch" aria-labelledby="t-touch" hidden>
-      <div class="frame"><img src="assets/screens/touch.webp?v=269b5012" width="2000" height="1250" alt="The Touch buttons tab: the buttons on the remote's screen and the commands to add." loading="lazy"></div>
+      <div class="frame"><img src="assets/screens/touch.webp?v=63b28285" width="2000" height="1250" alt="The Touch buttons tab: the buttons on the remote's screen and the commands to add." loading="lazy"></div>
       <figcaption>The buttons on the remote's touch screen. Several commands go in at once.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-device" aria-labelledby="t-device" hidden>
-      <div class="frame"><img src="assets/screens/device.webp?v=15ebfcbb" width="2000" height="1250" alt="Device settings: power, inputs and delays of a device on one page." loading="lazy"></div>
+      <div class="frame"><img src="assets/screens/device.webp?v=e3c18596" width="2000" height="1250" alt="Device settings: power, inputs and delays of a device on one page." loading="lazy"></div>
       <figcaption>Power, inputs, delays and repeats of a device on one page.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-backups" aria-labelledby="t-backups" hidden>
-      <div class="frame"><img src="assets/screens/backups.webp?v=7811d539" width="2000" height="1250" alt="The Backup and Restore page with the list of backups of one remote." loading="lazy"></div>
+      <div class="frame"><img src="assets/screens/backups.webp?v=8b057478" width="2000" height="1250" alt="The Backup and Restore page with the list of backups of one remote." loading="lazy"></div>
       <figcaption>A backup reads the whole configuration from the remote and keeps it as one checked ZIP file.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-setup" aria-labelledby="t-setup" hidden>
-      <div class="frame"><img src="assets/screens/setup.webp?v=f3384a7d" width="2000" height="1250" alt="An erased remote is connected: Freebeam offers to set it up and restore one of its backups, or to set it up empty." loading="lazy"></div>
+      <div class="frame"><img src="assets/screens/setup.webp?v=3f5c37b7" width="2000" height="1250" alt="An erased remote is connected: Freebeam offers to set it up and restore one of its backups, or to set it up empty." loading="lazy"></div>
       <figcaption>An erased or new remote is set up offline, empty or from one of its backups.</figcaption>
     </figure>
+    <figure role="tabpanel" id="p-looks" aria-labelledby="t-looks" hidden>
+      <div class="frame"><img src="assets/screens/looks.webp?v=3af49730" width="2000" height="1250" alt="The look overview: every screen look of the Harmony One with a large preview." loading="lazy"></div>
+      <figcaption>Pick the Harmony One's screen look from an overview with a large preview.</figcaption>
+    </figure>
+    <figure role="tabpanel" id="p-icons" aria-labelledby="t-icons" hidden>
+      <div class="frame"><img src="assets/screens/icons.webp?v=6a23f51f" width="2000" height="1250" alt="The icon picker of the Harmony Touch with an icon pack; the pack can go to every activity at once." loading="lazy"></div>
+      <figcaption>Give an activity an icon from one of 19 packs, or the whole remote at once.</figcaption>
+    </figure>
     <p class="quiet small">The screenshots show a demo setup. The app has a dark theme only.</p>
+  </div>
+</section>
+
+<section class="looks" id="looks">
+  <div class="wrap">
+    <h2>Looks for your Harmony</h2>
+    <p class="lead">Freebeam brings looks of its own for every remote with a colour screen: 18 screen looks for the Harmony One, or its activities and devices as glowing icons on one of 20 background pictures or a picture of your own, and 19 activity icon packs for the Harmony Touch, Touch Plus, Ultimate, Ultimate One, Ultimate Home, Elite and Elite Plus. Pick one in the app; the next Sync writes it to the remote.</p>
+    <div class="wearing">
+      <figure><img src="assets/looks/lineup-HOne.webp?v=c6c92bf1" width="520" height="704" alt="Harmony One with the look Moonlit lake background" loading="lazy"><figcaption><strong>Harmony One</strong><span>Look: Moonlit lake background</span></figcaption></figure>
+      <figure><img src="assets/looks/lineup-HTouch.webp?v=315b60be" width="520" height="1049" alt="Harmony Touch with the look Candy" loading="lazy"><figcaption><strong>Harmony Touch</strong><span>Look: Candy</span></figcaption></figure>
+      <figure><img src="assets/looks/lineup-HUltimate.webp?v=bd4f699e" width="520" height="1053" alt="Harmony Ultimate with the look Colour Tiles" loading="lazy"><figcaption><strong>Harmony Ultimate</strong><span>Look: Colour Tiles</span></figcaption></figure>
+      <figure><img src="assets/looks/lineup-HElite.webp?v=1ebfc6d2" width="520" height="818" alt="Harmony Elite with the look Freebeam Neon" loading="lazy"><figcaption><strong>Harmony Elite</strong><span>Look: Freebeam Neon</span></figcaption></figure>
+    </div>
+    <div class="walls">
+      <div class="walls-text"><h3>Your Harmony One on a background picture</h3><p>Its activities and devices as glowing icons, the picture behind every page, status strip included. Pick one of 20 pictures or a photo of your own, and set how bright it shows. The next Sync writes it to the remote.</p></div>
+      <ul class="walls-row">
+        <li style="--d:2"><img src="assets/looks/wall-show-aurora.webp?v=91bb1918" width="352" height="440" alt="The Harmony One&#x27;s screen on the background picture Aurora" loading="lazy"><span>Aurora</span></li>
+        <li style="--d:1"><img src="assets/looks/wall-show-dusk-mountains.webp?v=e7a8bbe5" width="352" height="440" alt="The Harmony One&#x27;s screen on the background picture Mountains at dusk" loading="lazy"><span>Mountains at dusk</span></li>
+        <li style="--d:0"><img src="assets/looks/wall-show-galaxy.webp?v=908a9880" width="352" height="440" alt="The Harmony One&#x27;s screen on the background picture Galaxy" loading="lazy"><span>Galaxy</span></li>
+        <li style="--d:1"><img src="assets/looks/wall-show-embers.webp?v=023c5dbe" width="352" height="440" alt="The Harmony One&#x27;s screen on the background picture Embers" loading="lazy"><span>Embers</span></li>
+        <li style="--d:2"><img src="assets/looks/wall-show-city-rain.webp?v=d10f8d4c" width="352" height="440" alt="The Harmony One&#x27;s screen on the background picture City lights in the rain" loading="lazy"><span>City lights in the rain</span></li>
+      </ul>
+    </div>
+    <div class="fans">
+      <figure class="fan fan-one">
+        <ul>
+          <li style="--i:0"><img src="assets/looks/aqua.webp?v=0d5ee7c3" width="176" height="220" alt="The activity menu in the look Aqua" loading="lazy"></li>
+          <li style="--i:1"><img src="assets/looks/freebeam-neon.webp?v=49741c6f" width="176" height="220" alt="The activity menu in the look Freebeam Neon" loading="lazy"></li>
+          <li style="--i:2"><img src="assets/looks/colour-tiles.webp?v=34cf6153" width="176" height="220" alt="The activity menu in the look Colour Tiles" loading="lazy"></li>
+          <li style="--i:3"><img src="assets/looks/wall-aurora.webp?v=40830edc" width="176" height="220" alt="The activity menu in the look Aurora background" loading="lazy"></li>
+        </ul>
+        <figcaption><strong>Harmony One</strong><span>18 screen looks and 20 background pictures</span></figcaption>
+      </figure>
+      <figure class="fan fan-touch">
+        <ul>
+          <li style="--i:0"><img src="assets/looks/touch-arcade.webp?v=e149aa11" width="240" height="320" alt="Activity icons from the pack Arcade" loading="lazy"></li>
+          <li style="--i:1"><img src="assets/looks/touch-candy.webp?v=524d68d6" width="240" height="320" alt="Activity icons from the pack Candy" loading="lazy"></li>
+          <li style="--i:2"><img src="assets/looks/touch-freebeam-neon.webp?v=f65d07c9" width="240" height="320" alt="Activity icons from the pack Freebeam Neon" loading="lazy"></li>
+          <li style="--i:3"><img src="assets/looks/touch-colour-tiles.webp?v=a6e07656" width="240" height="320" alt="Activity icons from the pack Colour Tiles" loading="lazy"></li>
+        </ul>
+        <figcaption><strong>Touch, Ultimate, Elite</strong><span>19 icon packs</span></figcaption>
+      </figure>
+    </div>
+    <p class="quiet small">Shown: Freebeam's own drawings of the remotes and a demo setup. The Touch family's screens are a mock-up of its activity screen.</p>
   </div>
 </section>
 
@@ -267,22 +320,22 @@
       <div class="sys">
         <h3>macOS 12 or newer</h3>
         <div class="pair">
-          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.10/Freebeam-0.0.10-macOS-arm64.dmg">
-            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 and newer</span><code>Freebeam-0.0.10-macOS-arm64.dmg</code><small class="size">67.2 MB</small></a>
-          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.10/Freebeam-0.0.10-macOS-x86_64.dmg">
-            <small class="you" hidden></small><b>Intel</b><span>Macs up to 2020</span><code>Freebeam-0.0.10-macOS-x86_64.dmg</code><small class="size">72.5 MB</small></a>
+          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.1.0/Freebeam-0.1.0-macOS-arm64.dmg">
+            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 and newer</span><code>Freebeam-0.1.0-macOS-arm64.dmg</code><small class="size">76.5 MB</small></a>
+          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.1.0/Freebeam-0.1.0-macOS-x86_64.dmg">
+            <small class="you" hidden></small><b>Intel</b><span>Macs up to 2020</span><code>Freebeam-0.1.0-macOS-x86_64.dmg</code><small class="size">82.0 MB</small></a>
         </div>
         <p class="small quiet">Which Mac? Apple menu > About This Mac: a line &quot;Chip&quot; means Apple Silicon, a line &quot;Processor&quot; means Intel.</p>
       </div>
       <div class="sys">
         <h3>Windows 10 and 11</h3>
         <div class="pair">
-          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/download/v0.0.10/Freebeam-0.0.10-Windows-x64.zip">
-            <small class="you" hidden></small><b>Windows</b><span>64-bit, ZIP</span><code>Freebeam-0.0.10-Windows-x64.zip</code><small class="size">69.9 MB</small></a>
+          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/download/v0.1.0/Freebeam-0.1.0-Windows-x64.zip">
+            <small class="you" hidden></small><b>Windows</b><span>64-bit, ZIP</span><code>Freebeam-0.1.0-Windows-x64.zip</code><small class="size">78.0 MB</small></a>
         </div>
       </div>
     </div>
-    <p class="relmeta" id="relMeta">Version 0.0.10, released December 13, 2026.</p>
+    <p class="relmeta" id="relMeta">Version 0.1.0, released December 14, 2026.</p>
     <p class="small quiet">Also needed: the USB cable of the remote. Release notes and older versions: <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">all releases on GitHub</a>.</p>
   </div>
 </section>
@@ -306,7 +359,7 @@
         <p class="sub">Or download and install in Terminal. A file that <code>curl</code> downloads carries no quarantine flag. Quit Freebeam first; the command replaces the installed copy:</p>
         <pre class="cmd"><code id="curlCmd">hdiutil detach -quiet /tmp/freebeam-dmg 2&gt;/dev/null
 curl -fL -o /tmp/Freebeam.dmg \
-  &quot;https://github.com/freebeamremote/freebeam/releases/download/v0.0.10/Freebeam-0.0.10-macOS-$(uname -m).dmg&quot; &amp;&amp;
+  &quot;https://github.com/freebeamremote/freebeam/releases/download/v0.1.0/Freebeam-0.1.0-macOS-$(uname -m).dmg&quot; &amp;&amp;
 hdiutil attach -nobrowse -quiet -mountpoint /tmp/freebeam-dmg /tmp/Freebeam.dmg &amp;&amp;
 rm -rf /Applications/Freebeam.app &amp;&amp;
 ditto /tmp/freebeam-dmg/Freebeam.app /Applications/Freebeam.app &amp;&amp;
