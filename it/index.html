@@ -30,7 +30,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
 <link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=30d2e3b5">
+<link rel="stylesheet" href="../style.css?v=1c1c48ef">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f-en" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></symbol><symbol id="f-de" viewBox="0 0 5 3"><rect width="5" height="1"/><rect y="1" width="5" height="1" fill="#D00"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="f-es" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="f-fr" viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="f-it" viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol><symbol id="f-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol></svg>
@@ -125,7 +125,7 @@
 
 <section class="shots" id="screens">
   <div class="wrap">
-    <h2>Una sola finestra per tutto il telecomando</h2>
+    <h2>Tutto il telecomando in un'unica app</h2>
     <div role="tablist" aria-label="Screenshot">
       <button role="tab" id="t-keys" aria-selected="true" aria-controls="p-keys">Tasti</button>
       <button role="tab" id="t-overview" aria-selected="false" aria-controls="p-overview" tabindex="-1">Panoramica</button>
@@ -162,7 +162,7 @@
     </figure>
     <figure role="tabpanel" id="p-looks" aria-labelledby="t-looks" hidden>
       <div class="frame"><img src="../assets/screens/looks.webp?v=3af49730" width="2000" height="1250" alt="La panoramica dei look: tutti i look dello schermo dell'Harmony One con un'anteprima grande." loading="lazy"></div>
-      <figcaption>Il look dello schermo dell'Harmony One si sceglie in una panoramica con un'anteprima grande.</figcaption>
+      <figcaption>Tutti i look dell'Harmony One affiancati, con un'anteprima grande e un regolatore di luminosità per le immagini di sfondo.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-icons" aria-labelledby="t-icons" hidden>
       <div class="frame"><img src="../assets/screens/icons.webp?v=6a23f51f" width="2000" height="1250" alt="La scelta dell'icona dell'Harmony Touch con un pacchetto di icone; il pacchetto può andare a tutte le attività in una volta." loading="lazy"></div>
@@ -174,45 +174,73 @@
 
 <section class="looks" id="looks">
   <div class="wrap">
-    <h2>Look per il tuo Harmony</h2>
-    <p class="lead">Freebeam porta look propri per ogni telecomando con schermo a colori: 18 look dello schermo per l'Harmony One, oppure le sue attività e i suoi dispositivi come icone luminose su una di 20 immagini di sfondo o su un'immagine tua, e 19 pacchetti di icone delle attività per Harmony Touch, Touch Plus, Ultimate, Ultimate One, Ultimate Home, Elite ed Elite Plus. Si sceglie nell'app; la sincronizzazione successiva lo scrive sul telecomando.</p>
+    <h2>Nuovi look per lo schermo</h2>
+    <p class="lead">Ogni Harmony con schermo a colori può cambiare look. L'Harmony One ha 18 look e immagini di sfondo; Touch, Touch Plus, Ultimate, Ultimate One, Ultimate Home, Elite ed Elite Plus hanno 19 set di icone delle attività. Si sceglie nell'app, e la sincronizzazione successiva trasferisce il look sul telecomando.</p>
     <div class="wearing">
-      <figure><img src="../assets/looks/lineup-HOne.webp?v=c6c92bf1" width="520" height="704" alt="Harmony One con il look Sfondo Lago al chiaro di luna" loading="lazy"><figcaption><strong>Harmony One</strong><span>Look: Sfondo Lago al chiaro di luna</span></figcaption></figure>
-      <figure><img src="../assets/looks/lineup-HTouch.webp?v=315b60be" width="520" height="1049" alt="Harmony Touch con il look Caramella" loading="lazy"><figcaption><strong>Harmony Touch</strong><span>Look: Caramella</span></figcaption></figure>
-      <figure><img src="../assets/looks/lineup-HUltimate.webp?v=bd4f699e" width="520" height="1053" alt="Harmony Ultimate con il look Riquadri colorati" loading="lazy"><figcaption><strong>Harmony Ultimate</strong><span>Look: Riquadri colorati</span></figcaption></figure>
-      <figure><img src="../assets/looks/lineup-HElite.webp?v=1ebfc6d2" width="520" height="818" alt="Harmony Elite con il look Freebeam Neon" loading="lazy"><figcaption><strong>Harmony Elite</strong><span>Look: Freebeam Neon</span></figcaption></figure>
-    </div>
-    <div class="walls">
-      <div class="walls-text"><h3>Il tuo Harmony One su un'immagine di sfondo</h3><p>Attività e dispositivi come icone luminose, l'immagine dietro ogni pagina, barra di stato compresa. Scegli una di 20 immagini o una tua foto e regola quanto appare luminosa. La sincronizzazione successiva la scrive sul telecomando.</p></div>
-      <ul class="walls-row">
-        <li style="--d:2"><img src="../assets/looks/wall-show-aurora.webp?v=91bb1918" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One sull&#x27;immagine di sfondo Aurora boreale" loading="lazy"><span>Aurora boreale</span></li>
-        <li style="--d:1"><img src="../assets/looks/wall-show-dusk-mountains.webp?v=e7a8bbe5" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One sull&#x27;immagine di sfondo Montagne al tramonto" loading="lazy"><span>Montagne al tramonto</span></li>
-        <li style="--d:0"><img src="../assets/looks/wall-show-galaxy.webp?v=908a9880" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One sull&#x27;immagine di sfondo Galassia" loading="lazy"><span>Galassia</span></li>
-        <li style="--d:1"><img src="../assets/looks/wall-show-embers.webp?v=023c5dbe" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One sull&#x27;immagine di sfondo Brace" loading="lazy"><span>Brace</span></li>
-        <li style="--d:2"><img src="../assets/looks/wall-show-city-rain.webp?v=d10f8d4c" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One sull&#x27;immagine di sfondo Luci della città sotto la pioggia" loading="lazy"><span>Luci della città sotto la pioggia</span></li>
-      </ul>
+      <figure><img src="../assets/looks/lineup-HOne.webp?v=d5d9c24f" width="520" height="704" alt="Harmony One con un look di Freebeam" loading="lazy"><figcaption><strong>Harmony One</strong></figcaption></figure>
+      <figure><img src="../assets/looks/lineup-HTouch.webp?v=0997b15a" width="520" height="1049" alt="Harmony Touch con un look di Freebeam" loading="lazy"><figcaption><strong>Harmony Touch</strong></figcaption></figure>
+      <figure><img src="../assets/looks/lineup-HUltimate.webp?v=86c9561b" width="520" height="1053" alt="Harmony Ultimate con un look di Freebeam" loading="lazy"><figcaption><strong>Harmony Ultimate</strong></figcaption></figure>
+      <figure><img src="../assets/looks/lineup-HElite.webp?v=8bf93538" width="520" height="818" alt="Harmony Elite con un look di Freebeam" loading="lazy"><figcaption><strong>Harmony Elite</strong></figcaption></figure>
     </div>
     <div class="fans">
       <figure class="fan fan-one">
-        <ul>
-          <li style="--i:0"><img src="../assets/looks/aqua.webp?v=0d5ee7c3" width="176" height="220" alt="Il menu delle attività nello stile Aqua" loading="lazy"></li>
-          <li style="--i:1"><img src="../assets/looks/freebeam-neon.webp?v=49741c6f" width="176" height="220" alt="Il menu delle attività nello stile Freebeam Neon" loading="lazy"></li>
-          <li style="--i:2"><img src="../assets/looks/colour-tiles.webp?v=34cf6153" width="176" height="220" alt="Il menu delle attività nello stile Riquadri colorati" loading="lazy"></li>
-          <li style="--i:3"><img src="../assets/looks/wall-aurora.webp?v=40830edc" width="176" height="220" alt="Il menu delle attività nello stile Sfondo Aurora boreale" loading="lazy"></li>
-        </ul>
-        <figcaption><strong>Harmony One</strong><span>18 look dello schermo e 20 immagini di sfondo</span></figcaption>
+        <button type="button" class="fan-open" data-dialog="fan-one-big" aria-haspopup="dialog" aria-label="Mostra in grande i look per Harmony One"><ul>
+          <li style="--i:0"><img src="../assets/looks/hifi-alu.webp?v=ee15242c" width="176" height="220" alt="Il menu delle attività nello stile Alluminio hi-fi" loading="lazy"></li>
+          <li style="--i:1"><img src="../assets/looks/vfd.webp?v=411d264f" width="176" height="220" alt="Il menu delle attività nello stile VFD" loading="lazy"></li>
+          <li style="--i:2"><img src="../assets/looks/chrome.webp?v=cff2f779" width="176" height="220" alt="Il menu delle attività nello stile Cromo" loading="lazy"></li>
+          <li style="--i:3"><img src="../assets/looks/freebeam.webp?v=623c56a9" width="176" height="220" alt="Il menu delle attività nello stile Freebeam Glossy" loading="lazy"></li>
+        </ul></button>
+        <figcaption><strong>Harmony One</strong><span>18 look, 20 immagini di sfondo, foto proprie</span></figcaption>
       </figure>
       <figure class="fan fan-touch">
-        <ul>
-          <li style="--i:0"><img src="../assets/looks/touch-arcade.webp?v=e149aa11" width="240" height="320" alt="Icone delle attività dal pacchetto Arcade" loading="lazy"></li>
-          <li style="--i:1"><img src="../assets/looks/touch-candy.webp?v=524d68d6" width="240" height="320" alt="Icone delle attività dal pacchetto Caramella" loading="lazy"></li>
-          <li style="--i:2"><img src="../assets/looks/touch-freebeam-neon.webp?v=f65d07c9" width="240" height="320" alt="Icone delle attività dal pacchetto Freebeam Neon" loading="lazy"></li>
-          <li style="--i:3"><img src="../assets/looks/touch-colour-tiles.webp?v=a6e07656" width="240" height="320" alt="Icone delle attività dal pacchetto Riquadri colorati" loading="lazy"></li>
-        </ul>
-        <figcaption><strong>Touch, Ultimate, Elite</strong><span>19 pacchetti di icone</span></figcaption>
+        <button type="button" class="fan-open" data-dialog="fan-touch-big" aria-haspopup="dialog" aria-label="Mostra in grande i look per Touch, Ultimate, Elite"><ul>
+          <li style="--i:0"><img src="../assets/looks/touch-hifi-alu.webp?v=9f03f5d7" width="240" height="320" alt="Icone delle attività dal pacchetto Alluminio hi-fi" loading="lazy"></li>
+          <li style="--i:1"><img src="../assets/looks/touch-vfd.webp?v=160784b1" width="240" height="320" alt="Icone delle attività dal pacchetto VFD" loading="lazy"></li>
+          <li style="--i:2"><img src="../assets/looks/touch-pearl.webp?v=204356e3" width="240" height="320" alt="Icone delle attività dal pacchetto Perla" loading="lazy"></li>
+          <li style="--i:3"><img src="../assets/looks/touch-freebeam.webp?v=f5750d9d" width="240" height="320" alt="Icone delle attività dal pacchetto Freebeam Glossy" loading="lazy"></li>
+        </ul></button>
+        <figcaption><strong>Touch, Ultimate, Elite</strong><span>19 set di icone</span></figcaption>
       </figure>
     </div>
-    <p class="quiet small">Si vedono i disegni dei telecomandi fatti da Freebeam e una configurazione dimostrativa. Gli schermi della famiglia Touch riproducono la sua schermata delle attività.</p>
+    <dialog class="fan-big fan-big-one" id="fan-one-big" aria-label="Harmony One">
+      <form method="dialog"><button class="fan-close" aria-label="Chiudi">&times;</button></form>
+      <div class="fan-big-row">
+          <img src="../assets/looks/hifi-alu.webp?v=ee15242c" width="176" height="220" alt="Il menu delle attività nello stile Alluminio hi-fi" loading="lazy">
+          <img src="../assets/looks/vfd.webp?v=411d264f" width="176" height="220" alt="Il menu delle attività nello stile VFD" loading="lazy">
+          <img src="../assets/looks/chrome.webp?v=cff2f779" width="176" height="220" alt="Il menu delle attività nello stile Cromo" loading="lazy">
+          <img src="../assets/looks/freebeam.webp?v=623c56a9" width="176" height="220" alt="Il menu delle attività nello stile Freebeam Glossy" loading="lazy">
+      </div>
+      <p>18 look, 20 immagini di sfondo, foto proprie</p>
+    </dialog>
+    <dialog class="fan-big fan-big-touch" id="fan-touch-big" aria-label="Touch, Ultimate, Elite">
+      <form method="dialog"><button class="fan-close" aria-label="Chiudi">&times;</button></form>
+      <div class="fan-big-row">
+          <img src="../assets/looks/touch-hifi-alu.webp?v=9f03f5d7" width="240" height="320" alt="Icone delle attività dal pacchetto Alluminio hi-fi" loading="lazy">
+          <img src="../assets/looks/touch-vfd.webp?v=160784b1" width="240" height="320" alt="Icone delle attività dal pacchetto VFD" loading="lazy">
+          <img src="../assets/looks/touch-pearl.webp?v=204356e3" width="240" height="320" alt="Icone delle attività dal pacchetto Perla" loading="lazy">
+          <img src="../assets/looks/touch-freebeam.webp?v=f5750d9d" width="240" height="320" alt="Icone delle attività dal pacchetto Freebeam Glossy" loading="lazy">
+      </div>
+      <p>19 set di icone</p>
+    </dialog>
+    <div class="walls">
+      <div class="walls-text"><h3>Immagini di sfondo per l'Harmony One</h3><p>L'One mostra attività e dispositivi come icone luminose davanti a un'immagine che riempie tutto lo schermo. Le immagini tra cui scegliere sono 20, e la luminosità è regolabile.</p></div>
+      <ul class="walls-row">
+        <li style="--d:2"><img src="../assets/looks/wall-show-moon-lake.webp?v=dbad5127" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con icone davanti a un&#x27;immagine di sfondo" loading="lazy"></li>
+        <li style="--d:1"><img src="../assets/looks/wall-show-dusk-mountains.webp?v=e7a8bbe5" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con icone davanti a un&#x27;immagine di sfondo" loading="lazy"></li>
+        <li style="--d:0"><img src="../assets/looks/wall-show-slate.webp?v=723ea61a" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con icone davanti a un&#x27;immagine di sfondo" loading="lazy"></li>
+        <li style="--d:1"><img src="../assets/looks/wall-show-deep-sea.webp?v=66a4a67a" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con icone davanti a un&#x27;immagine di sfondo" loading="lazy"></li>
+        <li style="--d:2"><img src="../assets/looks/wall-show-milky-way.webp?v=27c67a67" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con icone davanti a un&#x27;immagine di sfondo" loading="lazy"></li>
+      </ul>
+    </div>
+    <div class="own">
+      <div class="own-text"><h3>Una foto propria sull'Harmony One</h3><p>Finora l'Harmony One non aveva alcuna immagine di sfondo. Con Freebeam va bene qualsiasi foto: l'app la ritaglia sulla misura dello schermo, ci mette sopra le icone e la sincronizzazione successiva la scrive sul telecomando.</p></div>
+      <div class="own-show">
+        <figure class="own-photo"><img src="../assets/looks/own-photo.webp?v=e192963a" width="480" height="600" alt="Una foto di esempio: un lago di montagna al tramonto" loading="lazy"><figcaption>La tua foto</figcaption></figure>
+        <svg class="own-arrow" viewBox="0 0 120 40" aria-hidden="true"><path d="M4 20h100" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M92 8l16 12-16 12" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        <figure class="own-remote"><img src="../assets/looks/own-HOne.webp?v=6664c9a7" width="520" height="704" alt="L&#x27;Harmony One mostra la foto di esempio dietro le icone delle attività" loading="lazy"><figcaption>Sull'Harmony One</figcaption></figure>
+      </div>
+    </div>
+    <p class="quiet small">Le immagini mostrano i disegni dei telecomandi realizzati da Freebeam, con una configurazione dimostrativa. Gli schermi del Touch riprendono il suo elenco delle attività.</p>
   </div>
 </section>
 
@@ -418,7 +446,7 @@ open /Applications/Freebeam.app</code></pre>
 <script>
 var FB = {"version": "Versione {v}", "pre": "pre-release", "released": "rilasciata il {date}", "none": "La prima release non è ancora uscita. I link funzioneranno appena sarà pubblicata.", "forName": "Scarica per {name}", "yours": "Il tuo sistema", "get": "Scarica", "locale": "it", "statsOn": "Statistiche: questo browser viene di nuovo contato.", "statsOff": "Statistiche: questo browser non viene più contato."};
 </script>
-<script src="../assets/site.js?v=21984c09"></script>
+<script src="../assets/site.js?v=e58406ad"></script>
 <script src="../assets/stats.js?v=185cbbdc" defer></script>
 </body>
 </html>

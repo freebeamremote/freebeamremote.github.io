@@ -25,6 +25,14 @@
     });
   });
 
+  // ── The looks' fans: a click opens their cards large in a dialog; a click beside them closes it.
+  Array.prototype.forEach.call(document.querySelectorAll('.fan-open'), function (btn) {
+    var dlg = document.getElementById(btn.getAttribute('data-dialog'));
+    if (!dlg || !dlg.showModal) return;
+    btn.addEventListener('click', function () { dlg.showModal(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  });
+
   // ── Hero slideshow: runs by itself (also under the cursor); the button stops and restarts it. ──
   var shotBtn = document.querySelector('.stage .shot-pause');
   if (shotBtn) {
