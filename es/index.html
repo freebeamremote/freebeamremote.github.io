@@ -30,7 +30,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
 <link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=550cd340">
+<link rel="stylesheet" href="../style.css?v=26c9a439">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f-en" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></symbol><symbol id="f-de" viewBox="0 0 5 3"><rect width="5" height="1"/><rect y="1" width="5" height="1" fill="#D00"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="f-es" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="f-fr" viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="f-it" viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol><symbol id="f-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol></svg>
@@ -39,6 +39,7 @@
 <header class="bar">
   <a class="home" href="#top"><img src="../assets/lockup-dark-tile.svg?v=26f2ea25" width="109" height="40" alt="Freebeam"></a>
   <nav aria-label="Freebeam">
+    <a href="#new">Novedades</a>
     <a href="#remotes">Mandos</a>
     <a href="#screens">Capturas</a>
     <a href="#why">Por qué</a>
@@ -59,7 +60,7 @@
       <div class="actions" id="heroActions">
         <a class="btn write" id="heroGet" href="#download"><b>Descargar</b></a>
       </div>
-      <p class="meta"><span id="heroVer">Versión 0.1.0. </span>macOS 12 o posterior en Apple Silicon e Intel. Windows 10 y 11. <a href="#install">Instalación</a></p>
+      <p class="meta"><span id="heroVer">Versión 0.2.0. </span>macOS 12 o posterior en Apple Silicon e Intel. Windows 10 y 11. <a href="#install">Instalación</a></p>
     </div>
     <figure class="stage">
       <div class="window rotate"><img src="../assets/screens/activity.webp?v=632a26c1" width="2000" height="1250" alt="Freebeam con las teclas de una actividad: a la izquierda, el dibujo del mando; a la derecha, los comandos del receptor." fetchpriority="high"><img src="../assets/screens/overview.webp?v=5462c521" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="../assets/screens/touch.webp?v=63b28285" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="../assets/screens/device.webp?v=e3c18596" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><button class="shot-pause" type="button" aria-pressed="false" aria-label="Detener el cambio de imágenes" data-pause="Detener el cambio de imágenes" data-play="Reanudar el cambio de imágenes"><svg class="pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" rx="1" fill="currentColor"/></svg><svg class="play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg></button></div>
@@ -80,45 +81,103 @@
       </div>
     </figure>
   </div>
-  <div class="wrap"><p class="beta">Versión beta pública. La conexión, las copias de seguridad y la sincronización se usan a diario con un Logitech Harmony Touch real. Haga una copia de seguridad antes de sincronizar por primera vez.</p></div>
+  <div class="wrap"><p class="beta">Versión beta pública. Haga una copia de seguridad antes de sincronizar por primera vez e informe de los errores en GitHub.</p></div>
+</section>
+
+<section class="new" id="new">
+  <div class="wrap">
+    <h2>Novedades de la versión 0.2.0</h2>
+    <p class="lead">Doce modelos Harmony más se sincronizan con Freebeam. Y una configuración pasa ahora de un mando a otro.</p>
+    <div class="move">
+      <figure class="route" aria-hidden="true">
+        <div class="end"><img src="../assets/remotes/HTouch.webp?v=7f9d1914" alt="" height="600" loading="lazy"><span>Copia de un Touch</span></div>
+        <ul>
+          <li>Actividades</li><li>Dispositivos</li><li>Teclas</li><li>Secuencias</li><li>Retardos</li>
+        </ul>
+        <div class="end"><img src="../assets/remotes/H555.webp?v=22da1aa0" alt="" height="600" loading="lazy"><span>Sincronizar con un 555</span></div>
+      </figure>
+      <div class="say">
+        <h3>Llévese su configuración</h3>
+        <p>Cargue la copia de seguridad del mando antiguo, sincronice, y el nuevo toma el relevo. Si le falta un gesto o una pulsación larga, Freebeam pone un botón en su pantalla. También indica lo que el mando nuevo no puede hacer.</p>
+      </div>
+    </div>
+    <dl class="news">
+      <div>
+        <dt>Harmony 510 a 555</dt>
+        <dd>Copia de seguridad, restauración y sincronización para ocho modelos, con un editor para las páginas de su pantalla.</dd>
+      </div>
+      <div>
+        <dt>Harmony 600, 650, 665 y 700</dt>
+        <dd>Copia de seguridad, restauración y sincronización, con los textos de la pantalla en 12 idiomas.</dd>
+      </div>
+      <div>
+        <dt>Modo demo</dt>
+        <dd>Pruebe cada modelo compatible sin tenerlo. Edita y sincroniza un mando simulado, y nada sale por USB.</dd>
+      </div>
+      <div>
+        <dt>Harmony One en Windows</dt>
+        <dd>La sincronización funciona. En la 0.1.0 se detenía con un error en Windows.</dd>
+      </div>
+      <div>
+        <dt>Reparación tras una sincronización interrumpida</dt>
+        <dd>Si el cable se soltó durante la escritura, Freebeam conserva lo que aún puede leer y escribe una configuración completa.</dd>
+      </div>
+      <div class="more"><a href="https://github.com/freebeamremote/freebeam/blob/main/CHANGELOG.md">Todos los cambios de la 0.2.0</a></div>
+    </dl>
+  </div>
 </section>
 
 <section class="lineup" id="remotes">
   <div class="wrap">
     <h2>Pensado para los mandos Logitech Harmony</h2>
-    <p class="lead">Freebeam funciona con los mandos Logitech Harmony que se conectan al ordenador por USB. La lista de abajo muestra qué modelos y hasta qué punto. Cada modelo tiene su propio dibujo en la aplicación y las teclas se asignan sobre él, así que la imagen coincide con el mando que se tiene en la mano.</p>
+    <p class="lead">Freebeam funciona con los mandos Logitech Harmony que se conectan al ordenador por USB. Cada modelo tiene su propio dibujo en la aplicación y las teclas se asignan sobre él, así que la imagen coincide con el mando que se tiene en la mano.</p>
     <ul class="legend">
-      <li><span class="led full" aria-hidden="true"></span>Totalmente compatible</li>
-      <li><span class="led edit" aria-hidden="true"></span>En desarrollo, disponible pronto</li>
+      <li><span class="led full" aria-hidden="true"></span>Compatible</li>
       <li><span class="led none" aria-hidden="true"></span>Aún no compatible</li>
       <li><span class="led view" aria-hidden="true"></span>Solo lectura; estos modelos se sincronizan a través de su hub</li>
     </ul>
   </div>
+  <div class="wrap">
+    <div class="sort"><span class="sort-label" id="sort-label">Ordenar por</span>
+      <div class="seg" role="group" aria-labelledby="sort-label" data-pos="0"><i aria-hidden="true"></i>
+        <button type="button" data-by="date" aria-pressed="true">Fecha de lanzamiento</button>
+        <button type="button" data-by="tier" aria-pressed="false">Nivel de prestaciones</button>
+        <button type="button" data-by="arch" aria-pressed="false">Arquitectura</button>
+      </div>
+    </div>
+  </div>
   <div class="shelf">
     <ul>
-      <li class="full"><img src="../assets/remotes/HTouch.webp?v=7f9d1914" alt="" width="182" height="600"><span class="name"><small>Logitech Harmony</small>Touch</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Totalmente compatible</span></span></li>
-      <li class="full"><img src="../assets/remotes/HTouchPlus.webp?v=2c6d06fd" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>Touch Plus</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Totalmente compatible</span></span></li>
-      <li class="full"><img src="../assets/remotes/HUltimate.webp?v=2c6d06fd" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>Ultimate</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Totalmente compatible</span></span></li>
-      <li class="full"><img src="../assets/remotes/HUltimateOne.webp?v=2c6d06fd" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>Ultimate One</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Totalmente compatible</span></span></li>
-      <li class="full"><img src="../assets/remotes/HUltimateHome.webp?v=2362b499" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>Ultimate Home</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Totalmente compatible</span></span></li>
-      <li class="full"><img src="../assets/remotes/HElitePlus.webp?v=b3ba0c78" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>Elite</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Totalmente compatible</span></span></li>
-      <li class="full"><img src="../assets/remotes/HElite.webp?v=c06aeb61" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>950</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Totalmente compatible</span></span></li>
-      <li class="full"><img src="../assets/remotes/HOne.webp?v=738a35ec" alt="" width="161" height="600"><span class="name"><small>Logitech Harmony</small>One / One+</span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Totalmente compatible</span></span></li>
-      <li class="none"><img src="../assets/remotes/H600.webp?v=19c79157" alt="" width="161" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>600</span><span class="st"><span class="led none" aria-hidden="true"></span><span class="sr">Aún no compatible</span></span></li>
-      <li class="none"><img src="../assets/remotes/H650.webp?v=d308213a" alt="" width="161" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>650</span><span class="st"><span class="led none" aria-hidden="true"></span><span class="sr">Aún no compatible</span></span></li>
-      <li class="none"><img src="../assets/remotes/H665.webp?v=086495d6" alt="" width="161" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>665</span><span class="st"><span class="led none" aria-hidden="true"></span><span class="sr">Aún no compatible</span></span></li>
-      <li class="none"><img src="../assets/remotes/H700.webp?v=4aa8a437" alt="" width="163" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>700</span><span class="st"><span class="led none" aria-hidden="true"></span><span class="sr">Aún no compatible</span></span></li>
-      <li class="edit"><img src="../assets/remotes/H350.webp?v=261deb6c" alt="" width="164" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>350</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">En desarrollo, disponible pronto</span></span></li>
-      <li class="edit"><img src="../assets/remotes/H300.webp?v=1c88ef70" alt="" width="161" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>300</span><span class="st"><span class="led edit" aria-hidden="true"></span><span class="sr">En desarrollo, disponible pronto</span></span></li>
-      <li class="none"><img src="../assets/remotes/H800.webp?v=6fbd5f53" alt="" width="188" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>800</span><span class="st"><span class="led none" aria-hidden="true"></span><span class="sr">Aún no compatible</span></span></li>
-      <li class="none"><img src="../assets/remotes/H200.webp?v=ab4e1d7e" alt="" width="177" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>200</span><span class="st"><span class="led none" aria-hidden="true"></span><span class="sr">Aún no compatible</span></span></li>
-      <li class="view"><img src="../assets/remotes/HHomeControl.webp?v=441395d8" alt="" width="188" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Solo lectura; estos modelos se sincronizan a través de su hub</span></span></li>
-      <li class="view"><img src="../assets/remotes/HSmartControl.webp?v=86cce2d8" alt="" width="210" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Solo lectura; estos modelos se sincronizan a través de su hub</span></span></li>
+      <li class="full" data-date="0" data-tier="1" data-by-arch="0"><img src="../assets/remotes/HUltimateHome.webp?v=2362b499" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>Ultimate Home</span><span class="meta"><b data-m="date">2013–2020</b><b data-m="tier">15 dispositivos</b><b data-m="arch">Arquitectura 17</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="1" data-tier="0" data-by-arch="1"><img src="../assets/remotes/HElitePlus.webp?v=b3ba0c78" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>Elite</span><span class="meta"><b data-m="date">2013–2020</b><b data-m="tier">15 dispositivos</b><b data-m="arch">Arquitectura 17</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="2" data-tier="4" data-by-arch="2"><img src="../assets/remotes/HElite.webp?v=c06aeb61" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>950</span><span class="meta"><b data-m="date">2013–2020</b><b data-m="tier">15 dispositivos</b><b data-m="arch">Arquitectura 17</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="3" data-tier="2" data-by-arch="3"><img src="../assets/remotes/HUltimateOne.webp?v=2c6d06fd" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>Ultimate One</span><span class="meta"><b data-m="date">2013–2020</b><b data-m="tier">15 dispositivos</b><b data-m="arch">Arquitectura 17</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="4" data-tier="3" data-by-arch="4"><img src="../assets/remotes/HUltimate.webp?v=2c6d06fd" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>Ultimate</span><span class="meta"><b data-m="date">2013</b><b data-m="tier">15 dispositivos</b><b data-m="arch">Arquitectura 17</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="5" data-tier="8" data-by-arch="2005"><img src="../assets/remotes/H665.webp?v=086495d6" alt="" width="161" height="600"><span class="name"><small>Logitech Harmony</small>665</span><span class="meta"><b data-m="date">2013–2020</b><b data-m="tier">10 dispositivos</b><b data-m="arch">Arquitectura 14</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="6" data-tier="20" data-by-arch="1006"><img src="../assets/remotes/H350.webp?v=261deb6c" alt="" width="164" height="600"><span class="name"><small>Logitech Harmony</small>350</span><span class="meta"><b data-m="date">2013–2020</b><b data-m="tier">8 dispositivos</b><b data-m="arch">Arquitectura 16</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="7" data-tier="5" data-by-arch="7"><img src="../assets/remotes/HTouchPlus.webp?v=2c6d06fd" alt="" width="179" height="600"><span class="name"><small>Logitech Harmony</small>Touch Plus</span><span class="meta"><b data-m="date">–</b><b data-m="tier">–</b><b data-m="arch">Arquitectura 17</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="8" data-tier="6" data-by-arch="8"><img src="../assets/remotes/HTouch.webp?v=7f9d1914" alt="" width="182" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Touch</span><span class="meta"><b data-m="date">2010–2012</b><b data-m="tier">15 dispositivos</b><b data-m="arch">Arquitectura 17</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="9" data-tier="21" data-by-arch="1009"><img src="../assets/remotes/H300.webp?v=1c88ef70" alt="" width="161" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>300</span><span class="meta"><b data-m="date">2010–2012</b><b data-m="tier">4 dispositivos</b><b data-m="arch">Arquitectura 16</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="none" data-date="10" data-tier="22" data-by-arch="1010"><img src="../assets/remotes/H200.webp?v=ab4e1d7e" alt="" width="177" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>200</span><span class="meta"><b data-m="date">2010–2012</b><b data-m="tier">3 dispositivos</b><b data-m="arch">Arquitectura 16</b></span><span class="st"><span class="led none" aria-hidden="true"></span><span class="sr">Aún no compatible</span></span></li>
+      <li class="full" data-date="11" data-tier="10" data-by-arch="2011"><img src="../assets/remotes/H650.webp?v=d308213a" alt="" width="161" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>650</span><span class="meta"><b data-m="date">2010–2012</b><b data-m="tier">8 dispositivos</b><b data-m="arch">Arquitectura 14</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="12" data-tier="17" data-by-arch="2012"><img src="../assets/remotes/H600.webp?v=19c79157" alt="" width="161" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>600</span><span class="meta"><b data-m="date">2010–2012</b><b data-m="tier">5 dispositivos</b><b data-m="arch">Arquitectura 14</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="13" data-tier="9" data-by-arch="2013"><img src="../assets/remotes/H700.webp?v=4aa8a437" alt="" width="163" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>700</span><span class="meta"><b data-m="date">2009</b><b data-m="tier">8 dispositivos</b><b data-m="arch">Arquitectura 14</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="14" data-tier="7" data-by-arch="3014"><img src="../assets/remotes/HOne.webp?v=738a35ec" alt="" width="161" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>One / One+</span><span class="meta"><b data-m="date">2008</b><b data-m="tier">15 dispositivos</b><b data-m="arch">Arquitectura 12</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="15" data-tier="18" data-by-arch="4015"><img src="../assets/remotes/H515.webp?v=20454960" alt="" width="163" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>515</span><span class="meta"><b data-m="date">2008–2009</b><b data-m="tier">5 dispositivos</b><b data-m="arch">Arquitectura 9</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="16" data-tier="19" data-by-arch="4016"><img src="../assets/remotes/H510.webp?v=17726ac4" alt="" width="163" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>510</span><span class="meta"><b data-m="date">2008–2009</b><b data-m="tier">5 dispositivos</b><b data-m="arch">Arquitectura 9</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="17" data-tier="11" data-by-arch="4017"><img src="../assets/remotes/H555.webp?v=22da1aa0" alt="" width="163" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>555</span><span class="meta"><b data-m="date">2004–2006</b><b data-m="tier">15 dispositivos</b><b data-m="arch">Arquitectura 9</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="18" data-tier="12" data-by-arch="4018"><img src="../assets/remotes/H555.webp?v=22da1aa0" alt="" width="163" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>552</span><span class="meta"><b data-m="date">–</b><b data-m="tier">–</b><b data-m="arch">Arquitectura 9</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="19" data-tier="13" data-by-arch="4019"><img src="../assets/remotes/H555.webp?v=22da1aa0" alt="" width="163" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>550</span><span class="meta"><b data-m="date">2004–2006</b><b data-m="tier">15 dispositivos</b><b data-m="arch">Arquitectura 9</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="20" data-tier="14" data-by-arch="4020"><img src="../assets/remotes/H525.webp?v=8661e6a8" alt="" width="163" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>525</span><span class="meta"><b data-m="date">2004–2006</b><b data-m="tier">12 dispositivos</b><b data-m="arch">Arquitectura 9</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="21" data-tier="15" data-by-arch="4021"><img src="../assets/remotes/H525.webp?v=8661e6a8" alt="" width="163" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>522</span><span class="meta"><b data-m="date">–</b><b data-m="tier">–</b><b data-m="arch">Arquitectura 9</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="full" data-date="22" data-tier="16" data-by-arch="4022"><img src="../assets/remotes/H525.webp?v=8661e6a8" alt="" width="163" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>520</span><span class="meta"><b data-m="date">2004–2006</b><b data-m="tier">12 dispositivos</b><b data-m="arch">Arquitectura 9</b></span><span class="st"><span class="led full" aria-hidden="true"></span><span class="sr">Compatible</span></span></li>
+      <li class="view" data-date="23" data-tier="23" data-by-arch="5023"><img src="../assets/remotes/HHomeControl.webp?v=441395d8" alt="" width="188" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="meta"><b data-m="date">2013–2020</b><b data-m="tier">8 dispositivos</b><b data-m="arch">Hub</b></span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Solo lectura; estos modelos se sincronizan a través de su hub</span></span></li>
+      <li class="view" data-date="24" data-tier="24" data-by-arch="5024"><img src="../assets/remotes/HSmartControl.webp?v=86cce2d8" alt="" width="210" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="meta"><b data-m="date">2013</b><b data-m="tier">8 dispositivos</b><b data-m="arch">Hub</b></span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Solo lectura; estos modelos se sincronizan a través de su hub</span></span></li>
     </ul>
   </div>
   <div class="wrap">
     <p class="small">Logitech Harmony Touch with Hub y Ultimate One with Hub: se pueden abrir y editar, igual que los modelos sin hub.</p>
-    <p class="small">Los modelos en verde son totalmente compatibles. La familia Touch usa el mismo firmware y se sincroniza igual que el Logitech Harmony Touch; los Harmony One y One+ tienen su propia sincronización, que Freebeam crea en el ordenador y escribe por USB. Los modelos en amarillo están en desarrollo: Freebeam ya crea y escribe su configuración, y contarán como compatibles cuando la sincronización haya funcionado en un mando real. Los modelos en gris aún no son compatibles. ¿Tiene uno amarillo o gris? <a href="https://github.com/freebeamremote/freebeam/issues">Cuénteme en GitHub</a>, con el nombre del modelo.</p>
+    <p class="small">¿Algo no funciona con su mando? <a href="https://github.com/freebeamremote/freebeam/issues">Cuéntemelo en GitHub</a>, con el nombre del modelo, y lo corrijo.</p>
     <p class="small quiet">Dibujos: ilustraciones propias de Freebeam, sin imágenes de Logitech.</p>
   </div>
 </section>
@@ -175,7 +234,7 @@
 <section class="looks" id="looks">
   <div class="wrap">
     <h2>Nuevos looks para la pantalla</h2>
-    <p class="lead">Todo Harmony con pantalla a color puede cambiar de look. El Harmony One tiene 18 looks e imágenes de fondo; Touch, Touch Plus, Ultimate, Ultimate One, Ultimate Home, Elite y Elite Plus tienen 19 juegos de iconos de actividad. Se elige en la app, y la siguiente sincronización pasa el look al mando.</p>
+    <p class="lead">El Harmony One y la familia Touch pueden cambiar de look. El Harmony One tiene 18 looks e imágenes de fondo; Touch, Touch Plus, Ultimate, Ultimate One, Ultimate Home, Elite y 950 tienen 19 juegos de iconos de actividad. Se elige en la app, y la siguiente sincronización pasa el look al mando.</p>
     <div class="wearing">
       <figure><img src="../assets/looks/lineup-HOne.webp?v=d5d9c24f" width="520" height="704" alt="Harmony One con un look de Freebeam" loading="lazy"><figcaption><strong>Harmony One</strong></figcaption></figure>
       <figure><img src="../assets/looks/lineup-HTouch.webp?v=0997b15a" width="520" height="1049" alt="Harmony Touch con un look de Freebeam" loading="lazy"><figcaption><strong>Harmony Touch</strong></figcaption></figure>
@@ -267,6 +326,7 @@
           <li><b>Copias de seguridad</b> en un solo archivo ZIP, con una suma de comprobación para cada parte</li>
           <li><b>Los cambios hechos en el propio mando</b> se incorporan al conectarlo</li>
           <li><b>Configurar un mando borrado o nuevo</b> sin conexión, vacío o desde una copia de seguridad</li>
+          <li><b>Pasar una configuración a otro mando:</b> por ejemplo, cargar la copia de un Touch en un 555 o la de un One en un 650</li>
         </ul>
       </div>
       <div>
@@ -277,6 +337,7 @@
           <li><b>Arrastrar y soltar</b> en todas las listas</li>
           <li><b>Sin diálogos de confirmación</b> para lo que se puede recuperar con Deshacer</li>
           <li><b>Canales favoritos</b> con logotipos propios</li>
+          <li><b>Modo demo:</b> probar cada modelo compatible sin tener el mando</li>
         </ul>
       </div>
     </div>
@@ -347,22 +408,22 @@
       <div class="sys">
         <h3>macOS 12 o posterior</h3>
         <div class="pair">
-          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.1.0/Freebeam-0.1.0-macOS-arm64.dmg">
-            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 y posteriores</span><code>Freebeam-0.1.0-macOS-arm64.dmg</code><small class="size">76.7 MB</small></a>
-          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.1.0/Freebeam-0.1.0-macOS-x86_64.dmg">
-            <small class="you" hidden></small><b>Intel</b><span>Mac hasta 2020</span><code>Freebeam-0.1.0-macOS-x86_64.dmg</code><small class="size">81.9 MB</small></a>
+          <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.2.0/Freebeam-0.2.0-macOS-arm64.dmg">
+            <small class="you" hidden></small><b>Apple Silicon</b><span>M1 y posteriores</span><code>Freebeam-0.2.0-macOS-arm64.dmg</code><small class="size">80.1 MB</small></a>
+          <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.2.0/Freebeam-0.2.0-macOS-x86_64.dmg">
+            <small class="you" hidden></small><b>Intel</b><span>Mac hasta 2020</span><code>Freebeam-0.2.0-macOS-x86_64.dmg</code><small class="size">85.9 MB</small></a>
         </div>
         <p class="small quiet">¿Qué Mac tiene? Menú Apple > Acerca de este Mac: si aparece la línea &quot;Chip&quot;, es Apple Silicon; si aparece &quot;Procesador&quot;, es Intel.</p>
       </div>
       <div class="sys">
         <h3>Windows 10 y 11</h3>
         <div class="pair">
-          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/download/v0.1.0/Freebeam-0.1.0-Windows-x64.zip">
-            <small class="you" hidden></small><b>Windows</b><span>64 bits, ZIP</span><code>Freebeam-0.1.0-Windows-x64.zip</code><small class="size">78.1 MB</small></a>
+          <a class="dl" data-platform="Windows-x64" data-click="download-windows-x64" data-name="Windows" href="https://github.com/freebeamremote/freebeam/releases/download/v0.2.0/Freebeam-0.2.0-Windows-x64.zip">
+            <small class="you" hidden></small><b>Windows</b><span>64 bits, ZIP</span><code>Freebeam-0.2.0-Windows-x64.zip</code><small class="size">81.4 MB</small></a>
         </div>
       </div>
     </div>
-    <p class="relmeta" id="relMeta">Versión 0.1.0, publicada el 14 de diciembre de 2026.</p>
+    <p class="relmeta" id="relMeta">Versión 0.2.0, publicada el 23 de diciembre de 2026.</p>
     <p class="small quiet">También hace falta el cable USB del mando. Notas de la versión y versiones anteriores: <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">todas las versiones en GitHub</a>.</p>
   </div>
 </section>
@@ -386,7 +447,7 @@
         <p class="sub">O descárguelo e instálelo desde Terminal. Los archivos descargados con <code>curl</code> no llevan atributo de cuarentena. Cierre Freebeam antes, porque el comando sustituye la copia instalada:</p>
         <pre class="cmd"><code id="curlCmd">hdiutil detach -quiet /tmp/freebeam-dmg 2&gt;/dev/null
 curl -fL -o /tmp/Freebeam.dmg \
-  &quot;https://github.com/freebeamremote/freebeam/releases/download/v0.1.0/Freebeam-0.1.0-macOS-$(uname -m).dmg&quot; &amp;&amp;
+  &quot;https://github.com/freebeamremote/freebeam/releases/download/v0.2.0/Freebeam-0.2.0-macOS-$(uname -m).dmg&quot; &amp;&amp;
 hdiutil attach -nobrowse -quiet -mountpoint /tmp/freebeam-dmg /tmp/Freebeam.dmg &amp;&amp;
 rm -rf /Applications/Freebeam.app &amp;&amp;
 ditto /tmp/freebeam-dmg/Freebeam.app /Applications/Freebeam.app &amp;&amp;
@@ -414,10 +475,10 @@ open /Applications/Freebeam.app</code></pre>
     <div class="list">
       <details><summary>¿Hace falta una cuenta de Logitech?</summary><p>Para editar y sincronizar, no. Solo hace falta iniciar sesión en Logitech para una cosa: buscar un modelo de dispositivo que la aplicación aún no conoce, porque la base de datos de dispositivos está en los servidores de Logitech. Lo que descarga, la aplicación lo guarda en una base de datos local en el ordenador. Sin iniciar sesión, la aplicación puede seguir aprendiendo comandos del mando original.</p></details>
       <details><summary>¿Ha cerrado Logitech sus servidores?</summary><p>No, Logitech los sigue manteniendo. Freebeam no los necesita para editar ni para sincronizar.</p></details>
-      <details><summary>¿Puede Freebeam estropear un mando?</summary><p>La copia de seguridad y la sincronización se usan a diario con un Logitech Harmony Touch. La aplicación comprueba cada configuración antes de escribirla. Los modelos en verde son totalmente compatibles; los Harmony One y One+ en azul tienen una sincronización aún sin probar; Freebeam reconoce los amarillos, pero aún no puede sincronizarlos, y los grises aún no son compatibles. Aun así, el software puede tener errores, así que haga una copia de seguridad antes de sincronizar por primera vez. Úselo bajo su propia responsabilidad.</p></details>
+      <details><summary>¿Puede Freebeam estropear un mando?</summary><p>La aplicación comprueba cada configuración antes de escribirla y puede restaurar un mando desde una copia de seguridad. Aun así, el software puede tener errores, así que haga una copia de seguridad antes de sincronizar por primera vez. Úselo bajo su propia responsabilidad.</p></details>
       <details><summary>¿Se puede volver al software de Logitech?</summary><p>Sí. El software de Logitech guarda su propia copia de la configuración en la cuenta de Logitech y no ve los cambios hechos con Freebeam. Una sincronización posterior desde el software de Logitech puede sobrescribirlos.</p></details>
       <details><summary>¿La descarga incluye firmware, imágenes o datos de dispositivos de Logitech?</summary><p>No. Contiene código y dibujos propios de Freebeam. La base de datos de dispositivos se queda en el ordenador y solo guarda lo que la aplicación ha descargado con la cuenta del propio usuario.</p></details>
-      <details><summary>¿La aplicación envía datos a algún sitio?</summary><p>No hay telemetría. Una vez al día la aplicación pregunta a GitHub si hay una versión nueva y solo envía su propia versión; se puede desactivar en los ajustes. Solo contacta con Logitech después de iniciar sesión o cuando carga los logotipos de sus canales favoritos, y el botón Donar abre Ko-fi en el navegador.</p></details>
+      <details><summary>¿La aplicación envía datos a algún sitio?</summary><p>No hay telemetría. Una vez al día la aplicación pregunta a GitHub si hay una versión nueva y solo envía su propia versión; se puede desactivar en los ajustes. Contacta con Logitech después de iniciar sesión, cuando carga los logotipos de sus canales favoritos y cuando elige su proveedor de TV; en ese caso envía su país y su código postal. El botón Donar abre Ko-fi en el navegador.</p></details>
       <details><summary>¿Por qué el código fuente no es abierto?</summary><p>La licencia aún no está decidida. Hasta entonces, solo se publica la aplicación lista para usar.</p></details>
       <details><summary>¿Linux?</summary><p>Todavía no.</p></details>
     </div>
@@ -446,7 +507,7 @@ open /Applications/Freebeam.app</code></pre>
 <script>
 var FB = {"version": "Versión {v}", "pre": "versión preliminar", "released": "publicada el {date}", "none": "La primera versión aún no se ha publicado. Los enlaces funcionarán en cuanto esté disponible.", "forName": "Descargar para {name}", "yours": "Su sistema", "get": "Descargar", "locale": "es", "statsOn": "Estadísticas: este navegador vuelve a contarse.", "statsOff": "Estadísticas: este navegador ya no se cuenta."};
 </script>
-<script src="../assets/site.js?v=e58406ad"></script>
+<script src="../assets/site.js?v=5f6555b9"></script>
 <script src="../assets/stats.js?v=185cbbdc" defer></script>
 </body>
 </html>

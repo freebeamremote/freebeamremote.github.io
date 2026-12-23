@@ -222,3 +222,37 @@
       .catch(function () { /* rate limit or offline: the built-in release stays */ });
   }
 })();
+
+/* line-up: sort by release date, capability or architecture; the remotes glide to their new places */
+(function () {
+  var box = document.querySelector(".sort .seg");
+  var list = document.querySelector(".shelf ul");
+  if (!box || !list) return;
+  var items = Array.prototype.slice.call(list.children);
+  var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var POS = { date: "0", tier: "1", arch: "2" };
+  list.setAttribute("data-mode", "date");
+  function key(li, by) { return +(by === "arch" ? li.getAttribute("data-by-arch") : li.dataset[by]); }
+  box.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b || b.getAttribute("aria-pressed") === "true") return;
+    var by = b.getAttribute("data-by");
+    box.setAttribute("data-pos", POS[by]);
+    box.querySelectorAll("button").forEach(function (x) {
+      x.setAttribute("aria-pressed", x === b ? "true" : "false");
+    });
+    var shown = items;
+    var before = shown.map(function (li) { return li.getBoundingClientRect(); });
+    list.setAttribute("data-mode", by);
+    items.slice().sort(function (a, c) { return key(a, by) - key(c, by); })
+      .forEach(function (li) { list.appendChild(li); });
+    if (calm) return;
+    shown.forEach(function (li, i) {
+      var r = li.getBoundingClientRect();
+      var dx = before[i].left - r.left, dy = before[i].top - r.top;
+      if (!dx && !dy) return;
+      li.animate([{ transform: "translate(" + dx + "px," + dy + "px)" }, { transform: "none" }],
+        { duration: 650, easing: "cubic-bezier(.22, 1, .36, 1)", delay: Math.min(key(li, by) % 1000 * 12, 260) });
+    });
+  });
+})();
