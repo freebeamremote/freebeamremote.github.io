@@ -223,15 +223,36 @@
   }
 })();
 
-/* line-up: sort by release date, capability or architecture; the remotes glide to their new places */
+/* line-up: sort by release date, capability or architecture, or show the supported remotes only;
+   the remotes glide to their new places */
 (function () {
   var box = document.querySelector(".sort .seg");
+  var only = document.querySelector(".sort .only");
   var list = document.querySelector(".shelf ul");
-  if (!box || !list) return;
+  if (!box || !only || !list) return;
   var items = Array.prototype.slice.call(list.children);
   var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var POS = { date: "0", tier: "1", arch: "2" };
   list.setAttribute("data-mode", "date");
+  function rects() { return items.map(function (li) { return li.getBoundingClientRect(); }); }
+  function glide(change) {
+    var before = rects();
+    change();
+    if (calm) return;
+    var by = list.getAttribute("data-mode");
+    rects().forEach(function (r, i) {
+      if (!r.width) return;
+      var li = items[i], timing = { duration: 650, easing: "cubic-bezier(.22, 1, .36, 1)", delay: Math.min(key(li, by) % 1000 * 12, 260) };
+      if (!before[i].width) {
+        timing.fill = "backwards";
+        li.animate([{ opacity: 0, transform: "scale(.92)" }, { opacity: 1, transform: "none" }], timing);
+        return;
+      }
+      var dx = before[i].left - r.left, dy = before[i].top - r.top;
+      if (!dx && !dy) return;
+      li.animate([{ transform: "translate(" + dx + "px," + dy + "px)" }, { transform: "none" }], timing);
+    });
+  }
   function key(li, by) { return +(by === "arch" ? li.getAttribute("data-by-arch") : li.dataset[by]); }
   box.addEventListener("click", function (e) {
     var b = e.target.closest("button");
@@ -241,18 +262,18 @@
     box.querySelectorAll("button").forEach(function (x) {
       x.setAttribute("aria-pressed", x === b ? "true" : "false");
     });
-    var shown = items;
-    var before = shown.map(function (li) { return li.getBoundingClientRect(); });
-    list.setAttribute("data-mode", by);
-    items.slice().sort(function (a, c) { return key(a, by) - key(c, by); })
-      .forEach(function (li) { list.appendChild(li); });
-    if (calm) return;
-    shown.forEach(function (li, i) {
-      var r = li.getBoundingClientRect();
-      var dx = before[i].left - r.left, dy = before[i].top - r.top;
-      if (!dx && !dy) return;
-      li.animate([{ transform: "translate(" + dx + "px," + dy + "px)" }, { transform: "none" }],
-        { duration: 650, easing: "cubic-bezier(.22, 1, .36, 1)", delay: Math.min(key(li, by) % 1000 * 12, 260) });
+    glide(function () {
+      list.setAttribute("data-mode", by);
+      items.slice().sort(function (a, c) { return key(a, by) - key(c, by); })
+        .forEach(function (li) { list.appendChild(li); });
+    });
+  });
+  only.addEventListener("click", function () {
+    var on = only.getAttribute("aria-pressed") !== "true";
+    only.setAttribute("aria-pressed", on ? "true" : "false");
+    glide(function () {
+      list.classList.toggle("supported", on);
+      list.scrollLeft = 0;
     });
   });
 })();
