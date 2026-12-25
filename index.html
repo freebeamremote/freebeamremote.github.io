@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Freebeam: offline sync for Logitech Harmony remotes</title>
+<title>Freebeam: program Logitech Harmony remotes offline</title>
 <script>(function(){var L=["en", "de", "es", "fr", "it", "nl"];var p=null;if(document.referrer.indexOf(location.protocol+"//"+location.host+"/")===0)return;try{p=localStorage.getItem("lang")}catch(e){}if(!p){var a=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];for(var i=0;i<a.length;i++){var c=String(a[i]).toLowerCase().slice(0,2);if(L.indexOf(c)>=0){p=c;break}}}if(p&&p!=="en"&&L.indexOf(p)>=0)location.replace(p+"/"+location.search+location.hash)})();</script>
-<meta name="description" content="Freebeam edits and syncs Logitech Harmony remotes over USB, without a Logitech account or the cloud. For macOS and Windows.">
+<meta name="description" content="Freebeam is software for Logitech Harmony remotes. Edit activities, devices and buttons on a Mac or PC and sync over USB, with no Logitech account and no cloud.">
 <meta name="theme-color" content="#0b1424">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Freebeam">
-<meta property="og:title" content="Freebeam: offline sync for Logitech Harmony remotes">
+<meta property="og:title" content="Freebeam: program Logitech Harmony remotes offline">
 <meta property="og:url" content="https://freebeamremote.github.io/">
 <meta property="og:locale" content="en_US">
-<meta property="og:description" content="Native offline software for Logitech Harmony remotes. A full sync in about 20 seconds.">
+<meta property="og:description" content="Software for Logitech Harmony remotes on Mac and PC. Syncs over USB, no Logitech account needed.">
 <meta property="og:image" content="https://freebeamremote.github.io/assets/screens/activity.png?v=7e35a8ed">
 <meta property="og:image:width" content="1400">
 <meta property="og:image:height" content="875">
@@ -31,7 +31,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=b1085889">
+<link rel="stylesheet" href="style.css?v=f560ab11">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f-en" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></symbol><symbol id="f-de" viewBox="0 0 5 3"><rect width="5" height="1"/><rect y="1" width="5" height="1" fill="#D00"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="f-es" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="f-fr" viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="f-it" viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol><symbol id="f-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol></svg>
@@ -56,15 +56,15 @@
 <section class="hero" id="top">
   <div class="wrap">
     <div class="copy">
-      <h1><img class="lockup" src="assets/lockup-dark-tile.svg?v=26f2ea25" width="565" height="208" alt="Freebeam"> <span>Offline sync for Logitech Harmony® remotes</span></h1>
-      <p class="lead">Freebeam programs Logitech Harmony remotes on the computer and sends every change over the USB cable. No cloud, no Logitech account, and a full sync takes about 20 seconds.</p>
+      <h1><img class="lockup" src="assets/lockup-dark-tile.svg?v=26f2ea25" width="565" height="208" alt="Freebeam"> <span>Program your Logitech Harmony® offline</span></h1>
+      <p class="lead">Freebeam lets you edit activities, devices and buttons on a Mac or PC and sync them over USB. You don't need a Logitech account for that. A full sync takes about 20 seconds on a Harmony Touch.</p>
       <div class="actions" id="heroActions">
         <a class="btn write" id="heroGet" href="#download"><b>Download</b></a>
       </div>
-      <p class="meta"><span id="heroVer">Version 0.2.0. </span>macOS 12 or newer on Apple Silicon and Intel. Windows 10 and 11. <a href="#install">Installation</a></p>
+      <p class="meta"><span id="heroVer">Version 0.2.0. </span>For macOS 12 or later and Windows 10/11. <a href="#install">Installation</a></p>
     </div>
     <figure class="stage">
-      <div class="window rotate"><img src="assets/screens/activity.webp?v=632a26c1" width="2000" height="1250" alt="Freebeam with the keys of an activity: a drawing of the remote on the left, the receiver's commands on the right." fetchpriority="high"><img src="assets/screens/overview.webp?v=5462c521" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="assets/screens/touch.webp?v=63b28285" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="assets/screens/device.webp?v=e3c18596" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><button class="shot-pause" type="button" aria-pressed="false" aria-label="Pause the screenshots" data-pause="Pause the screenshots" data-play="Play the screenshots"><svg class="pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" rx="1" fill="currentColor"/></svg><svg class="play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg></button></div>
+      <div class="window rotate"><img src="assets/screens/activity.webp?v=632a26c1" width="2000" height="1250" alt="Button assignments for an activity in Freebeam: the remote on the left, the receiver's commands on the right." fetchpriority="high"><img src="assets/screens/overview.webp?v=5462c521" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="assets/screens/touch.webp?v=63b28285" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="assets/screens/device.webp?v=e3c18596" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><button class="shot-pause" type="button" aria-pressed="false" aria-label="Pause slideshow" data-pause="Pause slideshow" data-play="Resume slideshow"><svg class="pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" rx="1" fill="currentColor"/></svg><svg class="play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg></button></div>
       <div class="remote">
         <svg class="beam" viewBox="0 0 400 1000" preserveAspectRatio="none" aria-hidden="true">
           <defs>
@@ -82,46 +82,46 @@
       </div>
     </figure>
   </div>
-  <div class="wrap"><p class="beta">Public beta. Make a backup before the first sync, and report bugs on GitHub.</p></div>
+  <div class="wrap"><p class="beta">Freebeam is still in beta. Make a backup before your first sync and report bugs on GitHub.</p></div>
 </section>
 
 <section class="new" id="new">
   <div class="wrap">
     <h2>New in version 0.2.0</h2>
-    <p class="lead">Twelve more Harmony models sync with Freebeam. A setup now moves from one remote to another.</p>
+    <p class="lead">Freebeam now syncs twelve more Harmony models. You can also move your setup to a different remote.</p>
     <div class="move">
       <figure class="route" aria-hidden="true">
         <div class="end"><img src="assets/remotes/HTouch.webp?v=7f9d1914" alt="" height="600" loading="lazy"><span>Backup of a Touch</span></div>
         <ul>
-          <li>Activities</li><li>Devices</li><li>Keys</li><li>Sequences</li><li>Delays</li>
+          <li>Activities</li><li>Devices</li><li>Buttons</li><li>Sequences</li><li>Delays</li>
         </ul>
         <div class="end"><img src="assets/remotes/H555.webp?v=22da1aa0" alt="" height="600" loading="lazy"><span>Sync to a 555</span></div>
       </figure>
       <div class="say">
-        <h3>Take your setup with you</h3>
-        <p>Load the backup of your old remote, press Sync, and the new one takes over. If it lacks a gesture or a long press, Freebeam puts a button on its screen instead. It lists what the new remote cannot do.</p>
+        <h3>Moving to another remote</h3>
+        <p>Load the backup of your old remote and sync it to the new one. If the new model doesn't support a gesture or long press, Freebeam puts it on the screen as a button. The app lists anything it can't carry over.</p>
       </div>
     </div>
     <dl class="news">
       <div>
         <dt>Harmony 510 to 555</dt>
-        <dd>Backup, restore and Sync for eight models, with an editor for the pages on their screens.</dd>
+        <dd>Backup, restore and sync for eight models. You can also edit the pages on their screens.</dd>
       </div>
       <div>
         <dt>Harmony 600, 650, 665 and 700</dt>
-        <dd>Backup, restore and Sync, with the remote's own screen texts in 12 languages.</dd>
+        <dd>Backup, restore and sync. The texts on the screen come in 12 languages.</dd>
       </div>
       <div>
         <dt>Demo mode</dt>
-        <dd>Try each supported model without owning it. You edit and sync a pretend remote, and nothing goes over USB.</dd>
+        <dd>Try any supported model, even if you don't own it. Nothing is sent over USB.</dd>
       </div>
       <div>
         <dt>Harmony One on Windows</dt>
-        <dd>Sync works. In 0.1.0 it stopped with an error on Windows.</dd>
+        <dd>Syncing now works on Windows too. In 0.1.0 it stopped with an error.</dd>
       </div>
       <div>
-        <dt>Repair after a broken sync</dt>
-        <dd>If the cable came out while Freebeam was writing, it keeps what it can still read and writes a complete configuration.</dd>
+        <dt>Cable unplugged while writing</dt>
+        <dd>Freebeam saves what it can still read from the remote and then writes a complete configuration again.</dd>
       </div>
       <div class="more"><a href="https://github.com/freebeamremote/freebeam/blob/main/CHANGELOG.md">All changes in 0.2.0</a></div>
     </dl>
@@ -130,12 +130,12 @@
 
 <section class="lineup" id="remotes">
   <div class="wrap">
-    <h2>Made for Logitech Harmony remotes</h2>
-    <p class="lead">Freebeam works with Logitech Harmony remotes that plug into a computer over USB. The app draws each supported model, and keys are assigned on that drawing, so the picture matches the remote in hand. The list also shows the models still missing.</p>
+    <h2>Remotes</h2>
+    <p class="lead">Which Harmony models Freebeam supports, and which are still missing.</p>
     <ul class="legend">
       <li><span class="led full" aria-hidden="true"></span>Supported</li>
       <li><span class="led none" aria-hidden="true"></span>Not supported yet</li>
-      <li><span class="led view" aria-hidden="true"></span>View only; these sync through their hub</li>
+      <li><span class="led view" aria-hidden="true"></span>View only, syncing goes through the hub</li>
     </ul>
   </div>
   <div class="wrap">
@@ -203,70 +203,70 @@
       <li class="none" data-date="50" data-tier="36" data-by-arch="9050"><img src="assets/remotes/H768.webp?v=05421fab" alt="" width="176" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>768</span><span class="meta"><b data-m="date">2003</b><b data-m="tier">15 devices</b><b data-m="arch">Architecture 3</b></span><span class="st"><span class="led none" aria-hidden="true"></span><span class="sr">Not supported yet</span></span></li>
       <li class="none" data-date="51" data-tier="37" data-by-arch="9051"><img src="assets/remotes/H748.webp?v=c631d2b3" alt="" width="176" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>748</span><span class="meta"><b data-m="date">2003</b><b data-m="tier">15 devices</b><b data-m="arch">Architecture 3</b></span><span class="st"><span class="led none" aria-hidden="true"></span><span class="sr">Not supported yet</span></span></li>
       <li class="none" data-date="52" data-tier="38" data-by-arch="10052"><img src="assets/remotes/H745.webp?v=2c2860d8" alt="" width="171" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>745</span><span class="meta"><b data-m="date">2001</b><b data-m="tier">15 devices</b><b data-m="arch">Architecture 2</b></span><span class="st"><span class="led none" aria-hidden="true"></span><span class="sr">Not supported yet</span></span></li>
-      <li class="view" data-date="53" data-tier="53" data-by-arch="11053"><img src="assets/remotes/HHomeControl.webp?v=441395d8" alt="" width="188" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="meta"><b data-m="date">2014</b><b data-m="tier">8 devices</b><b data-m="arch">Hub</b></span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">View only; these sync through their hub</span></span></li>
-      <li class="view" data-date="54" data-tier="54" data-by-arch="11054"><img src="assets/remotes/HSmartControl.webp?v=86cce2d8" alt="" width="210" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="meta"><b data-m="date">2013</b><b data-m="tier">8 devices</b><b data-m="arch">Hub</b></span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">View only; these sync through their hub</span></span></li>
+      <li class="view" data-date="53" data-tier="53" data-by-arch="11053"><img src="assets/remotes/HHomeControl.webp?v=441395d8" alt="" width="188" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="meta"><b data-m="date">2014</b><b data-m="tier">8 devices</b><b data-m="arch">Hub</b></span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">View only, syncing goes through the hub</span></span></li>
+      <li class="view" data-date="54" data-tier="54" data-by-arch="11054"><img src="assets/remotes/HSmartControl.webp?v=86cce2d8" alt="" width="210" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="meta"><b data-m="date">2013</b><b data-m="tier">8 devices</b><b data-m="arch">Hub</b></span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">View only, syncing goes through the hub</span></span></li>
     </ul>
   </div>
   <div class="wrap">
-    <p class="small">Logitech Harmony Touch with Hub and Ultimate One with Hub: open and edit, like the models without hub.</p>
-    <p class="small">Something wrong on your remote? <a href="https://github.com/freebeamremote/freebeam/issues">Tell me on GitHub</a>, with the model name, and I fix it.</p>
-    <p class="small quiet">Drawings: Freebeam's own artwork, no Logitech pictures.</p>
+    <p class="small">You can also open and edit the Touch with Hub and the Ultimate One with Hub, just like the models without a hub.</p>
+    <p class="small">Something not working on your model? <a href="https://github.com/freebeamremote/freebeam/issues">Tell me on GitHub</a> which one you have and I'll look into it.</p>
+    <p class="small quiet">The drawings are part of Freebeam and don't come from Logitech.</p>
   </div>
 </section>
 
 <section class="shots" id="screens">
   <div class="wrap">
-    <h2>The whole remote in one app</h2>
+    <h2>Screenshots</h2>
     <div role="tablist" aria-label="Screenshots">
-      <button role="tab" id="t-keys" aria-selected="true" aria-controls="p-keys">Keys</button>
+      <button role="tab" id="t-keys" aria-selected="true" aria-controls="p-keys">Buttons</button>
       <button role="tab" id="t-overview" aria-selected="false" aria-controls="p-overview" tabindex="-1">Overview</button>
-      <button role="tab" id="t-touch" aria-selected="false" aria-controls="p-touch" tabindex="-1">Touch buttons</button>
+      <button role="tab" id="t-touch" aria-selected="false" aria-controls="p-touch" tabindex="-1">Screen buttons</button>
       <button role="tab" id="t-device" aria-selected="false" aria-controls="p-device" tabindex="-1">Devices</button>
       <button role="tab" id="t-backups" aria-selected="false" aria-controls="p-backups" tabindex="-1">Backups</button>
-      <button role="tab" id="t-setup" aria-selected="false" aria-controls="p-setup" tabindex="-1">Set-up</button>
+      <button role="tab" id="t-setup" aria-selected="false" aria-controls="p-setup" tabindex="-1">Setup</button>
       <button role="tab" id="t-looks" aria-selected="false" aria-controls="p-looks" tabindex="-1">Looks</button>
-      <button role="tab" id="t-icons" aria-selected="false" aria-controls="p-icons" tabindex="-1">Icon packs</button>
+      <button role="tab" id="t-icons" aria-selected="false" aria-controls="p-icons" tabindex="-1">Icons</button>
     </div>
     <figure role="tabpanel" id="p-keys" aria-labelledby="t-keys">
-      <div class="frame"><img src="assets/screens/activity.webp?v=632a26c1" width="2000" height="1250" alt="The Keys tab of an activity: the remote's keys on the left, the receiver's commands on the right." loading="lazy"></div>
-      <figcaption>Pick a key on the drawing, then a command, or drag a command onto a key.</figcaption>
+      <div class="frame"><img src="assets/screens/activity.webp?v=632a26c1" width="2000" height="1250" alt="The buttons of an activity: the remote on the left, the receiver's commands on the right." loading="lazy"></div>
+      <figcaption>Click a button on the drawing and choose a command, or drag the command onto the button.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-overview" aria-labelledby="t-overview" hidden>
-      <div class="frame"><img src="assets/screens/overview.webp?v=5462c521" width="2000" height="1250" alt="The overview page: connection, activities, devices and pending changes." loading="lazy"></div>
-      <figcaption>The overview shows what is on the remote and what the next sync will change.</figcaption>
+      <div class="frame"><img src="assets/screens/overview.webp?v=5462c521" width="2000" height="1250" alt="Overview with connection, activities, devices and pending changes." loading="lazy"></div>
+      <figcaption>What's on the remote and what the next sync will change.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-touch" aria-labelledby="t-touch" hidden>
-      <div class="frame"><img src="assets/screens/touch.webp?v=63b28285" width="2000" height="1250" alt="The Touch buttons tab: the buttons on the remote's screen and the commands to add." loading="lazy"></div>
-      <figcaption>The buttons on the remote's touch screen. Several commands go in at once.</figcaption>
+      <div class="frame"><img src="assets/screens/touch.webp?v=63b28285" width="2000" height="1250" alt="The screen buttons of an activity and the commands you can add." loading="lazy"></div>
+      <figcaption>The buttons on the touchscreen. You can add several commands at once.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-device" aria-labelledby="t-device" hidden>
-      <div class="frame"><img src="assets/screens/device.webp?v=e3c18596" width="2000" height="1250" alt="Device settings: power, inputs and delays of a device on one page." loading="lazy"></div>
-      <figcaption>Power, inputs, delays and repeats of a device on one page.</figcaption>
+      <div class="frame"><img src="assets/screens/device.webp?v=e3c18596" width="2000" height="1250" alt="Settings of a device: power, inputs and delays." loading="lazy"></div>
+      <figcaption>Power, inputs, delays and repeats for a device.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-backups" aria-labelledby="t-backups" hidden>
-      <div class="frame"><img src="assets/screens/backups.webp?v=8b057478" width="2000" height="1250" alt="The Backup and Restore page with the list of backups of one remote." loading="lazy"></div>
-      <figcaption>A backup reads the whole configuration from the remote and keeps it as one checked ZIP file.</figcaption>
+      <div class="frame"><img src="assets/screens/backups.webp?v=8b057478" width="2000" height="1250" alt="List of backups for a remote." loading="lazy"></div>
+      <figcaption>A backup holds the remote's complete configuration in one ZIP file.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-setup" aria-labelledby="t-setup" hidden>
-      <div class="frame"><img src="assets/screens/setup.webp?v=3f5c37b7" width="2000" height="1250" alt="An erased remote is connected: Freebeam offers to set it up and restore one of its backups, or to set it up empty." loading="lazy"></div>
-      <figcaption>An erased or new remote is set up offline, empty or from one of its backups.</figcaption>
+      <div class="frame"><img src="assets/screens/setup.webp?v=3f5c37b7" width="2000" height="1250" alt="An erased remote is plugged in. Freebeam offers to restore a backup or start from scratch." loading="lazy"></div>
+      <figcaption>Set up a new or erased remote, from scratch or from a backup.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-looks" aria-labelledby="t-looks" hidden>
-      <div class="frame"><img src="assets/screens/looks.webp?v=3af49730" width="2000" height="1250" alt="The look overview: every screen look of the Harmony One with a large preview." loading="lazy"></div>
-      <figcaption>All of the Harmony One's looks side by side, with a large preview and a brightness slider for background pictures.</figcaption>
+      <div class="frame"><img src="assets/screens/looks.webp?v=3af49730" width="2000" height="1250" alt="All looks for the Harmony One with a large preview." loading="lazy"></div>
+      <figcaption>The Harmony One's looks, with a preview and a brightness slider for background pictures.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-icons" aria-labelledby="t-icons" hidden>
-      <div class="frame"><img src="assets/screens/icons.webp?v=6a23f51f" width="2000" height="1250" alt="The icon picker of the Harmony Touch with an icon pack; the pack can go to every activity at once." loading="lazy"></div>
-      <figcaption>Give an activity an icon from one of 19 packs, or the whole remote at once.</figcaption>
+      <div class="frame"><img src="assets/screens/icons.webp?v=6a23f51f" width="2000" height="1250" alt="Choosing icons for the Harmony Touch from an icon pack." loading="lazy"></div>
+      <figcaption>19 icon packs, for a single activity or for all of them at once.</figcaption>
     </figure>
-    <p class="quiet small">The screenshots show a demo setup. The app has a dark theme only.</p>
+    <p class="quiet small">The screenshots show demo data.</p>
   </div>
 </section>
 
 <section class="looks" id="looks">
   <div class="wrap">
-    <h2>New looks for the screen</h2>
-    <p class="lead">The Harmony One and the Touch family can take a new look. The Harmony One gets 18 looks and background pictures; the Touch, Ultimate, Ultimate One, Ultimate Home, Elite and 950 get 19 sets of activity icons. You pick one in the app, and the next sync puts it on the remote.</p>
+    <h2>Looks, icons and background pictures</h2>
+    <p class="lead">The Harmony One has 18 looks and 20 background pictures. The Touch, Ultimate, Ultimate One, Ultimate Home, Elite and 950 have 19 icon packs. Freebeam transfers them with the next sync.</p>
     <div class="wearing">
       <figure><img src="assets/looks/lineup-HOne.webp?v=d5d9c24f" width="520" height="704" alt="Harmony One with one of Freebeam&#x27;s looks" loading="lazy"><figcaption><strong>Harmony One</strong></figcaption></figure>
       <figure><img src="assets/looks/lineup-HTouch.webp?v=0997b15a" width="520" height="1049" alt="Harmony Touch with one of Freebeam&#x27;s looks" loading="lazy"><figcaption><strong>Harmony Touch</strong></figcaption></figure>
@@ -276,45 +276,45 @@
     <div class="fans">
       <figure class="fan fan-one">
         <button type="button" class="fan-open" data-dialog="fan-one-big" aria-haspopup="dialog" aria-label="Show the Harmony One looks larger"><ul>
-          <li style="--i:0"><img src="assets/looks/hifi-alu.webp?v=ee15242c" width="176" height="220" alt="The activity menu in the look Hi-Fi Aluminium" loading="lazy"></li>
-          <li style="--i:1"><img src="assets/looks/vfd.webp?v=411d264f" width="176" height="220" alt="The activity menu in the look VFD" loading="lazy"></li>
-          <li style="--i:2"><img src="assets/looks/chrome.webp?v=cff2f779" width="176" height="220" alt="The activity menu in the look Chrome" loading="lazy"></li>
-          <li style="--i:3"><img src="assets/looks/freebeam.webp?v=623c56a9" width="176" height="220" alt="The activity menu in the look Freebeam Glossy" loading="lazy"></li>
+          <li style="--i:0"><img src="assets/looks/hifi-alu.webp?v=ee15242c" width="176" height="220" alt="The activity menu in the Hi-Fi Aluminium look" loading="lazy"></li>
+          <li style="--i:1"><img src="assets/looks/vfd.webp?v=411d264f" width="176" height="220" alt="The activity menu in the VFD look" loading="lazy"></li>
+          <li style="--i:2"><img src="assets/looks/chrome.webp?v=cff2f779" width="176" height="220" alt="The activity menu in the Chrome look" loading="lazy"></li>
+          <li style="--i:3"><img src="assets/looks/freebeam.webp?v=623c56a9" width="176" height="220" alt="The activity menu in the Freebeam Glossy look" loading="lazy"></li>
         </ul></button>
         <figcaption><strong>Harmony One</strong><span>18 looks, 20 background pictures, your own photos</span></figcaption>
       </figure>
       <figure class="fan fan-touch">
         <button type="button" class="fan-open" data-dialog="fan-touch-big" aria-haspopup="dialog" aria-label="Show the Touch, Ultimate, Elite looks larger"><ul>
-          <li style="--i:0"><img src="assets/looks/touch-hifi-alu.webp?v=9f03f5d7" width="240" height="320" alt="Activity icons from the pack Hi-Fi Aluminium" loading="lazy"></li>
-          <li style="--i:1"><img src="assets/looks/touch-vfd.webp?v=160784b1" width="240" height="320" alt="Activity icons from the pack VFD" loading="lazy"></li>
-          <li style="--i:2"><img src="assets/looks/touch-pearl.webp?v=204356e3" width="240" height="320" alt="Activity icons from the pack Pearl" loading="lazy"></li>
-          <li style="--i:3"><img src="assets/looks/touch-freebeam.webp?v=f5750d9d" width="240" height="320" alt="Activity icons from the pack Freebeam Glossy" loading="lazy"></li>
+          <li style="--i:0"><img src="assets/looks/touch-hifi-alu.webp?v=9f03f5d7" width="240" height="320" alt="Activity icons from the Hi-Fi Aluminium pack" loading="lazy"></li>
+          <li style="--i:1"><img src="assets/looks/touch-vfd.webp?v=160784b1" width="240" height="320" alt="Activity icons from the VFD pack" loading="lazy"></li>
+          <li style="--i:2"><img src="assets/looks/touch-pearl.webp?v=204356e3" width="240" height="320" alt="Activity icons from the Pearl pack" loading="lazy"></li>
+          <li style="--i:3"><img src="assets/looks/touch-freebeam.webp?v=f5750d9d" width="240" height="320" alt="Activity icons from the Freebeam Glossy pack" loading="lazy"></li>
         </ul></button>
-        <figcaption><strong>Touch, Ultimate, Elite</strong><span>19 icon sets</span></figcaption>
+        <figcaption><strong>Touch, Ultimate, Elite</strong><span>19 icon packs</span></figcaption>
       </figure>
     </div>
     <dialog class="fan-big fan-big-one" id="fan-one-big" aria-label="Harmony One">
       <form method="dialog"><button class="fan-close" aria-label="Close">&times;</button></form>
       <div class="fan-big-row">
-          <img src="assets/looks/hifi-alu.webp?v=ee15242c" width="176" height="220" alt="The activity menu in the look Hi-Fi Aluminium" loading="lazy">
-          <img src="assets/looks/vfd.webp?v=411d264f" width="176" height="220" alt="The activity menu in the look VFD" loading="lazy">
-          <img src="assets/looks/chrome.webp?v=cff2f779" width="176" height="220" alt="The activity menu in the look Chrome" loading="lazy">
-          <img src="assets/looks/freebeam.webp?v=623c56a9" width="176" height="220" alt="The activity menu in the look Freebeam Glossy" loading="lazy">
+          <img src="assets/looks/hifi-alu.webp?v=ee15242c" width="176" height="220" alt="The activity menu in the Hi-Fi Aluminium look" loading="lazy">
+          <img src="assets/looks/vfd.webp?v=411d264f" width="176" height="220" alt="The activity menu in the VFD look" loading="lazy">
+          <img src="assets/looks/chrome.webp?v=cff2f779" width="176" height="220" alt="The activity menu in the Chrome look" loading="lazy">
+          <img src="assets/looks/freebeam.webp?v=623c56a9" width="176" height="220" alt="The activity menu in the Freebeam Glossy look" loading="lazy">
       </div>
       <p>18 looks, 20 background pictures, your own photos</p>
     </dialog>
     <dialog class="fan-big fan-big-touch" id="fan-touch-big" aria-label="Touch, Ultimate, Elite">
       <form method="dialog"><button class="fan-close" aria-label="Close">&times;</button></form>
       <div class="fan-big-row">
-          <img src="assets/looks/touch-hifi-alu.webp?v=9f03f5d7" width="240" height="320" alt="Activity icons from the pack Hi-Fi Aluminium" loading="lazy">
-          <img src="assets/looks/touch-vfd.webp?v=160784b1" width="240" height="320" alt="Activity icons from the pack VFD" loading="lazy">
-          <img src="assets/looks/touch-pearl.webp?v=204356e3" width="240" height="320" alt="Activity icons from the pack Pearl" loading="lazy">
-          <img src="assets/looks/touch-freebeam.webp?v=f5750d9d" width="240" height="320" alt="Activity icons from the pack Freebeam Glossy" loading="lazy">
+          <img src="assets/looks/touch-hifi-alu.webp?v=9f03f5d7" width="240" height="320" alt="Activity icons from the Hi-Fi Aluminium pack" loading="lazy">
+          <img src="assets/looks/touch-vfd.webp?v=160784b1" width="240" height="320" alt="Activity icons from the VFD pack" loading="lazy">
+          <img src="assets/looks/touch-pearl.webp?v=204356e3" width="240" height="320" alt="Activity icons from the Pearl pack" loading="lazy">
+          <img src="assets/looks/touch-freebeam.webp?v=f5750d9d" width="240" height="320" alt="Activity icons from the Freebeam Glossy pack" loading="lazy">
       </div>
-      <p>19 icon sets</p>
+      <p>19 icon packs</p>
     </dialog>
     <div class="walls">
-      <div class="walls-text"><h3>Background pictures for the Harmony One</h3><p>The One shows its activities and devices as glowing icons over a picture that fills the whole screen. There are 20 pictures to choose from, and the brightness is adjustable.</p></div>
+      <div class="walls-text"><h3>Background pictures for the Harmony One</h3><p>The activity and device icons sit on top of the picture. You set the brightness in the app.</p></div>
       <ul class="walls-row">
         <li style="--d:2"><img src="assets/looks/wall-show-moon-lake.webp?v=dbad5127" width="352" height="440" alt="The Harmony One&#x27;s screen with icons over a background picture" loading="lazy"></li>
         <li style="--d:1"><img src="assets/looks/wall-show-dusk-mountains.webp?v=e7a8bbe5" width="352" height="440" alt="The Harmony One&#x27;s screen with icons over a background picture" loading="lazy"></li>
@@ -324,52 +324,51 @@
       </ul>
     </div>
     <div class="own">
-      <div class="own-text"><h3>Your own photo on the Harmony One</h3><p>Until now the Harmony One had no background pictures at all. With Freebeam you choose any photo: the app crops it to the screen, puts the icons on top, and the next sync writes it to the remote.</p></div>
+      <div class="own-text"><h3>Your own photo on the Harmony One</h3><p>Out of the box, the Harmony One can't show background pictures. With Freebeam you can use your own photo, and the app crops it to fit the screen.</p></div>
       <div class="own-show">
         <figure class="own-photo"><img src="assets/looks/own-photo.webp?v=e192963a" width="480" height="600" alt="A sample photo: a mountain lake at dusk" loading="lazy"><figcaption>Your photo</figcaption></figure>
         <svg class="own-arrow" viewBox="0 0 120 40" aria-hidden="true"><path d="M4 20h100" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M92 8l16 12-16 12" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-        <figure class="own-remote"><img src="assets/looks/own-HOne.webp?v=6664c9a7" width="520" height="704" alt="The Harmony One showing the sample photo behind its activity icons" loading="lazy"><figcaption>On the Harmony One</figcaption></figure>
+        <figure class="own-remote"><img src="assets/looks/own-HOne.webp?v=6664c9a7" width="520" height="704" alt="The Harmony One with the sample photo behind its activity icons" loading="lazy"><figcaption>On the Harmony One</figcaption></figure>
       </div>
     </div>
-    <p class="quiet small">Shown are Freebeam's own drawings of the remotes with a demo setup. The Touch screens are modelled on its activity list.</p>
+    <p class="quiet small">These are drawings with demo data, not photos.</p>
   </div>
 </section>
 
 <section class="features" id="features">
   <div class="wrap">
-    <h2>What Freebeam edits</h2>
+    <h2>Features</h2>
     <div class="cols">
       <div>
         <h3>Activities and devices</h3>
         <ul>
-          <li><b>Activities:</b> start and power-off order, inputs, roles, screen order, duplicate</li>
-          <li><b>Keys</b> on a drawing of the remote, and the buttons on its touch screen</li>
-          <li><b>Sequences:</b> up to 25 commands and delays on one key</li>
+          <li><b>Activities:</b> power-on and power-off order, inputs, roles, order on the screen, duplicating</li>
+          <li><b>Buttons:</b> assign them on a drawing of the remote, including the ones on the touchscreen</li>
+          <li><b>Sequences</b> of up to 25 commands and delays on one button</li>
           <li><b>Devices:</b> power, inputs, delays, command repeats, channel numbers</li>
-          <li><b>Learn commands</b> from the original remote (experimental)</li>
+          <li><b>Missing commands:</b> learn them from the original remote (experimental)</li>
         </ul>
       </div>
       <div>
-        <h3>Sync with a safety net</h3>
+        <h3>Syncing and backups</h3>
         <ul>
-          <li><b>About 20 seconds</b> for a full sync, measured on a Logitech Harmony Touch</li>
-          <li><b>Undo and redo</b> for every step, and a list of what the next sync writes</li>
-          <li><b>A check before every sync</b> refuses a configuration with broken links</li>
-          <li><b>Backups</b> as one ZIP file with a checksum for every part</li>
-          <li><b>Changes made on the remote</b> itself carry over on connect</li>
-          <li><b>Set up an erased or new remote</b> offline, empty or from a backup</li>
-          <li><b>Move a setup to another remote:</b> load the backup of a Touch into a 555, or that of a One into a 650</li>
+          <li><b>About 20 seconds</b> for a full sync, measured on a Harmony Touch</li>
+          <li><b>Undo and redo</b> for every change, plus a list of pending changes</li>
+          <li><b>Check before writing:</b> a configuration with broken references isn't synced</li>
+          <li><b>Backups</b> as a ZIP file with checksums</li>
+          <li><b>Changes made on the remote itself</b> are picked up when you connect it</li>
+          <li><b>Set up a new or erased remote</b>, from scratch or from a backup, even offline</li>
+          <li><b>Move to another model:</b> for example, put a Touch backup on a 555 or a One backup on a 650</li>
         </ul>
       </div>
       <div>
-        <h3>Made for daily use</h3>
+        <h3>Also</h3>
         <ul>
-          <li><b>13 languages,</b> from Danish to Russian</li>
-          <li><b>Plug in and go:</b> the app connects when the cable goes in</li>
-          <li><b>Drag and drop</b> in every list</li>
-          <li><b>No confirmation dialogs</b> for anything Undo can bring back</li>
-          <li><b>Favorite channels</b> with custom logos</li>
-          <li><b>Demo mode:</b> try each supported model without a remote</li>
+          <li><b>13 languages</b></li>
+          <li><b>Connects by itself</b> when you plug in the USB cable</li>
+          <li><b>Drag and drop</b> in all lists</li>
+          <li><b>Favorite channels</b> with your own logos</li>
+          <li><b>Demo mode</b> for every supported model, no remote needed</li>
         </ul>
       </div>
     </div>
@@ -378,29 +377,24 @@
 
 <section class="offline" id="offline">
   <div class="wrap">
-    <h2>What works offline</h2>
-    <p class="lead">A remote that is already set up needs no internet at all. Logitech's device database matters only for a device the computer does not know yet.</p>
+    <h2>What works without internet?</h2>
     <div class="cases">
       <div class="case here">
-        <h3>A remote that is already set up</h3>
-        <p>Reading the remote brings in its whole configuration, including the IR codes and protocol timing of every device. So all of this works without a download or a sign-in:</p>
+        <h3>Your remote is already set up</h3>
+        <p>Freebeam reads the complete configuration from the remote, including all IR codes. After that, you can do all this offline:</p>
         <ul>
-          <li>Keys and touch buttons</li>
-          <li>Activities, with their start and power-off order</li>
-          <li>Inputs and delays</li>
-          <li>The remote's settings, such as its language</li>
-          <li>Learning commands from the original remote (experimental)</li>
-          <li>Backup and restore</li>
+          <li>Assign buttons and screen buttons</li>
+          <li>Edit activities, including power-on and power-off order</li>
+          <li>Change inputs and delays</li>
+          <li>Change the remote's settings, such as its language</li>
+          <li>Learn commands from the original remote (experimental)</li>
+          <li>Make and restore backups</li>
         </ul>
       </div>
       <div class="side">
         <div class="case once">
-          <h3>A new device</h3>
-          <p>For a device that is not on the computer yet, there are three ways. Freebeam can download it once from Logitech's device database; it asks before it goes online, and any MyHarmony account works for the sign-in. Its commands can also come from a Flipper Zero or IRDB .ir file, or be learned from the original remote (experimental). The device then stays on the computer and works offline.</p>
-        </div>
-        <div class="case later">
-          <h3>Later</h3>
-          <p>A complete device database to download may follow. There is no date for it.</p>
+          <h3>Adding a new device</h3>
+          <p>If the device isn't stored on your computer yet, Freebeam can download it once from Logitech's device database. The app asks first, and you need a MyHarmony account for it. Without an account, you can use an .ir file (Flipper Zero, IRDB) or learn the commands from the original remote (experimental).</p>
         </div>
       </div>
     </div>
@@ -410,24 +404,24 @@
 <section class="why" id="why">
   <div class="wrap">
     <div>
-      <h2>Logitech still runs the servers. The software around them got old.</h2>
+      <h2>Why not use Logitech's software?</h2>
     </div>
     <div>
       <dl>
         <div>
           <dt>On a Mac</dt>
-          <dd>The official app is an Intel build from January 2022. Apple Silicon Macs run it through Rosetta 2, and Apple has named macOS 27 the last release with full Rosetta support.</dd>
+          <dd>Logitech's app is an Intel build from January 2022. On Apple Silicon Macs it needs Rosetta 2, and Apple says macOS 27 is the last version with full Rosetta support.</dd>
         </div>
         <div>
           <dt>On Windows</dt>
-          <dd>The official app wraps Microsoft Silverlight. Microsoft ended all Silverlight support on 12 October 2021.</dd>
+          <dd>Logitech's app runs on Microsoft Silverlight, which has been out of support since 12 October 2021.</dd>
         </div>
         <div>
-          <dt>Everywhere</dt>
-          <dd>Both apps load their screens from Logitech's servers and need an online account. Every change takes a trip through the cloud, and during server outages no remote could sync.</dd>
+          <dt>On both</dt>
+          <dd>Nothing works without an online account. The app loads its interface from Logitech's servers, and every change goes through the cloud. The servers are still running, but when they have an outage you can't sync.</dd>
         </div>
       </dl>
-      <p class="after">Freebeam skips that round trip. It builds the configuration on the computer and sends it straight down the USB cable, using its own implementation of the USB protocol and the configuration format.</p>
+      <p class="after">Freebeam writes the configuration to the remote over USB.</p>
     </div>
   </div>
 </section>
@@ -435,17 +429,17 @@
 <section class="download" id="download">
   <div class="wrap">
     <h2>Download</h2>
-    <p>No sign-up. The download starts straight from GitHub. Every release lists a SHA-256 checksum for each file.</p>
+    <p>Straight from GitHub, no sign-up. There's a SHA-256 checksum for every file.</p>
     <div class="get">
       <div class="sys">
-        <h3>macOS 12 or newer</h3>
+        <h3>macOS 12 or later</h3>
         <div class="pair">
           <a class="dl" data-platform="macOS-arm64" data-click="download-macos-arm64" data-name="macOS (Apple Silicon)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.2.0/Freebeam-0.2.0-macOS-arm64.dmg">
             <small class="you" hidden></small><b>Apple Silicon</b><span>M1 and newer</span><code>Freebeam-0.2.0-macOS-arm64.dmg</code><small class="size">80.1 MB</small></a>
           <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.2.0/Freebeam-0.2.0-macOS-x86_64.dmg">
             <small class="you" hidden></small><b>Intel</b><span>Macs up to 2020</span><code>Freebeam-0.2.0-macOS-x86_64.dmg</code><small class="size">85.9 MB</small></a>
         </div>
-        <p class="small quiet">Which Mac? Apple menu > About This Mac: a line &quot;Chip&quot; means Apple Silicon, a line &quot;Processor&quot; means Intel.</p>
+        <p class="small quiet">Which Mac do I have? Click &quot;About This Mac&quot; in the Apple menu. If it says &quot;Chip&quot;, it's Apple Silicon. If it says &quot;Processor&quot;, it's Intel.</p>
       </div>
       <div class="sys">
         <h3>Windows 10 and 11</h3>
@@ -456,27 +450,27 @@
       </div>
     </div>
     <p class="relmeta" id="relMeta">Version 0.2.0, released December 23, 2026.</p>
-    <p class="small quiet">Also needed: the USB cable of the remote. Release notes and older versions: <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">all releases on GitHub</a>.</p>
+    <p class="small quiet">You also need a USB cable for the remote. Older versions and release notes are <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">on GitHub</a>.</p>
   </div>
 </section>
 
 <section class="install" id="install">
   <div class="wrap">
-    <h2>Opening it the first time</h2>
-    <p>Freebeam is not signed by Apple or Microsoft. To open it the first time:</p>
+    <h2>Installation</h2>
+    <p>Freebeam isn't signed with Apple or Microsoft, so your system will warn you the first time you open it.</p>
     <div class="two">
       <div>
         <h3>macOS</h3>
-        <p>Open the <code>.dmg</code> and double-click <b>Install Freebeam.command</b>. It copies Freebeam into Applications, clears the quarantine flag on that copy and starts the app. If macOS blocks this script as well, click <b>Open Anyway</b> under System Settings > Privacy & Security, or use the <code>xattr</code> line below.</p>
-        <p class="sub">By hand:</p>
+        <p>Open the <code>.dmg</code> and double-click <b>Install Freebeam.command</b>. The script copies Freebeam to the Applications folder, removes the quarantine flag and starts the app. If macOS blocks the script, click <b>Open Anyway</b> under System Settings > Privacy & Security, or use the <code>xattr</code> command below.</p>
+        <p class="sub">To do it by hand:</p>
         <ol>
-          <li>Open the <code>.dmg</code> and drag Freebeam into Applications.</li>
-          <li>Open Freebeam. macOS reports that it cannot check the app.</li>
-          <li>Open System Settings > Privacy & Security, scroll down and click <b>Open Anyway</b>. On macOS 12 to 14, a right-click on the app and Open works as well.</li>
+          <li>Open the <code>.dmg</code> and drag Freebeam to the Applications folder.</li>
+          <li>Open Freebeam. macOS says it can't verify the app.</li>
+          <li>Go to System Settings > Privacy & Security, scroll down and click <b>Open Anyway</b>. Up to macOS 14 you can also right-click the app and choose Open.</li>
         </ol>
-        <p class="sub">Or clear the quarantine flag in Terminal:</p>
+        <p class="sub">Or remove the quarantine flag in Terminal:</p>
         <pre><code>xattr -dr com.apple.quarantine "/Applications/Freebeam.app"</code></pre>
-        <p class="sub">Or download and install in Terminal. A file that <code>curl</code> downloads carries no quarantine flag. Quit Freebeam first; the command replaces the installed copy:</p>
+        <p class="sub">Or download and install everything in Terminal. Files downloaded with <code>curl</code> don't get a quarantine flag. Quit Freebeam first, because the command replaces the installed version:</p>
         <pre class="cmd"><code id="curlCmd">hdiutil detach -quiet /tmp/freebeam-dmg 2&gt;/dev/null
 curl -fL -o /tmp/Freebeam.dmg \
   &quot;https://github.com/freebeamremote/freebeam/releases/download/v0.2.0/Freebeam-0.2.0-macOS-$(uname -m).dmg&quot; &amp;&amp;
@@ -489,30 +483,29 @@ open /Applications/Freebeam.app</code></pre>
       <div>
         <h3>Windows</h3>
         <ol>
-          <li>Unzip the download into a folder.</li>
+          <li>Unzip the file.</li>
           <li>Start <code>Freebeam.exe</code>.</li>
-          <li>SmartScreen shows "Windows protected your PC". Click <b>More info</b>, then <b>Run anyway</b>.</li>
+          <li>If SmartScreen says "Windows protected your PC", click <b>More info</b> and then <b>Run anyway</b>.</li>
         </ol>
       </div>
     </div>
     <div class="first">
-      <p><b>Before the first sync:</b> plug in the remote, open Backup &amp; Restore and click Create backup. It takes about a minute and keeps a way back.</p>
+      <p><b>Make a backup first:</b> plug in the remote, open "Backup &amp; Restore" and click "Create backup". It takes about a minute.</p>
     </div>
   </div>
 </section>
 
 <section class="faq" id="faq">
   <div class="wrap">
-    <h2>Questions</h2>
+    <h2>FAQ</h2>
     <div class="list">
-      <details><summary>Is a Logitech account needed?</summary><p>Not for editing and syncing. A Logitech sign-in is needed for one thing: looking up a device model the app has not seen yet, because the device database lives on Logitech's servers. The app keeps what it fetched in a local database on the computer. Without a sign-in, commands can still be learned from the original remote.</p></details>
-      <details><summary>Did Logitech shut down the servers?</summary><p>No. Logitech still runs them. Freebeam does not need them for editing and syncing.</p></details>
-      <details><summary>Can this break a remote?</summary><p>The app checks every configuration before it writes, and it can restore a remote from a backup. Software can still have bugs, so make a backup before the first sync. Use at your own risk.</p></details>
-      <details><summary>Can the remote go back to Logitech's software?</summary><p>Yes. Logitech's software keeps its own copy of the setup in the Logitech account and does not see changes made in Freebeam. A later sync from Logitech's software can overwrite them.</p></details>
-      <details><summary>Does the download contain Logitech firmware, pictures or device data?</summary><p>No. It contains Freebeam's own code and drawings. The device database stays on the computer and holds only what the app fetched with the user's own sign-in.</p></details>
-      <details><summary>Does the app send data anywhere?</summary><p>No telemetry. Once a day the app asks GitHub whether a newer version is out, sending only its own version; you can switch that off in the settings. It contacts Logitech after a sign-in, when you load channel logos for your favorites, and when you pick your TV provider, which sends your country and postal code; the Donate button opens Ko-fi in the browser.</p></details>
-      <details><summary>Why is the source code closed?</summary><p>The license is not decided yet. Until then, only the finished app is published.</p></details>
-      <details><summary>Linux?</summary><p>Not yet.</p></details>
+      <details><summary>Do I need a Logitech account?</summary><p>Not for editing and syncing. You only need one if you want Freebeam to download a new device from Logitech's database. After that, the device is stored on your computer.</p></details>
+      <details><summary>Can this break my remote?</summary><p>Freebeam checks every configuration before writing it, and it can restore a backup. I still can't rule out bugs, so make a backup before your first sync. Use it at your own risk.</p></details>
+      <details><summary>Can I go back to Logitech's software later?</summary><p>Yes. But Logitech's software doesn't know about the changes you made in Freebeam. If you sync with it, it can overwrite them.</p></details>
+      <details><summary>Are any Logitech files included?</summary><p>No, the download contains no Logitech firmware, images or device data. The app only downloads device data after you sign in to Logitech, and stores it on your computer.</p></details>
+      <details><summary>What data does the app send?</summary><p>Once a day the app asks GitHub for a new version and sends only its own version number. You can turn that off in the settings. It only connects to Logitech when you sign in there, load channel logos or choose a TV provider. For the TV provider it sends your country and postal code. There is no telemetry.</p></details>
+      <details><summary>Is Freebeam open source?</summary><p>Not so far. I haven't decided on a license yet.</p></details>
+      <details><summary>Is there a Linux version?</summary><p>No, not yet.</p></details>
     </div>
   </div>
 </section>
@@ -520,13 +513,13 @@ open /Applications/Freebeam.app</code></pre>
 <section class="about" id="support">
   <div class="wrap">
     <div class="note">
-      <h2>Who builds Freebeam</h2>
-      <p class="lead">I have a Harmony Touch in my own living room, and I didn't want to put it in a drawer just because the official software can't keep up. So I recorded what the old app sends over the USB cable and rebuilt it piece by piece. I develop Freebeam on my own, in my spare time. Every version runs on my own remote first, before it goes up here for download.</p>
+      <h2>About the project</h2>
+      <p class="lead">I develop Freebeam on my own in my spare time. I have a Harmony Touch myself and wanted to keep using it even though Logitech's software is out of date. So I recorded what the old app sends over USB and rebuilt it. Every version runs on my own remote first.</p>
       <p class="sign">Knutwurst</p>
     </div>
     <div class="give">
-      <h3>Support the project</h3>
-      <p class="quiet">A donation unlocks nothing: everyone gets the same app. Donations buy further Logitech Harmony models for testing, so more of them are confirmed on hardware.</p>
+      <h3>Donate</h3>
+      <p class="quiet">Everyone gets the same app, whether they donate or not. I use the money to buy more Harmony models for testing.</p>
       <a class="btn write" href="https://ko-fi.com/knutwurst">Donate on Ko-fi</a>
     </div>
   </div>

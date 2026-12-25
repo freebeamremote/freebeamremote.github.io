@@ -356,7 +356,6 @@ h2 + p, h2 + .lead { margin-top: 22px; }
 .offline .here { border-color: rgba(60, 242, 192, .28); background: linear-gradient(160deg, rgba(60, 242, 192, .08), rgba(20, 33, 58, .55) 55%); }
 .offline .here h3::before { background: var(--teal); box-shadow: 0 0 0 3px rgba(60, 242, 192, .2), 0 0 12px rgba(60, 242, 192, .6); }
 .offline .once h3::before { border: 2px solid var(--amber); }
-.offline .later h3::before { border: 1.5px dashed var(--muted); }
 .offline ul { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; }
 .offline li { padding: 10px 0 10px 22px; border-top: 1px solid var(--line); position: relative; font-size: 1rem; }
 .offline li::before { content: ""; position: absolute; left: 2px; top: 1.05em; width: 8px; height: 4px; border: solid var(--teal); border-width: 0 0 1.5px 1.5px; transform: rotate(-45deg); }

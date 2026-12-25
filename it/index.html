@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Freebeam: sincronizzazione offline per telecomandi Logitech Harmony</title>
-<meta name="description" content="Freebeam modifica e sincronizza i telecomandi Logitech Harmony via USB, senza account Logitech e senza cloud. Per macOS e Windows.">
+<title>Freebeam: programmare un Logitech Harmony offline</title>
+<meta name="description" content="Freebeam è un programma per i telecomandi Logitech Harmony. Modifichi attività, dispositivi e tasti su Mac o PC e sincronizzi via USB, senza account Logitech e senza cloud.">
 <meta name="theme-color" content="#0b1424">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Freebeam">
-<meta property="og:title" content="Freebeam: sincronizzazione offline per telecomandi Logitech Harmony">
+<meta property="og:title" content="Freebeam: programmare un Logitech Harmony offline">
 <meta property="og:url" content="https://freebeamremote.github.io/it/">
 <meta property="og:locale" content="it_IT">
-<meta property="og:description" content="Software nativo offline per telecomandi Logitech Harmony. Una sincronizzazione completa in circa 20 secondi.">
+<meta property="og:description" content="Programma per telecomandi Logitech Harmony, per Mac e PC. Sincronizza via USB, senza account Logitech.">
 <meta property="og:image" content="https://freebeamremote.github.io/assets/screens/activity.png?v=7e35a8ed">
 <meta property="og:image:width" content="1400">
 <meta property="og:image:height" content="875">
@@ -30,7 +30,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
 <link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../style.css?v=b1085889">
+<link rel="stylesheet" href="../style.css?v=f560ab11">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="f-en" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></symbol><symbol id="f-de" viewBox="0 0 5 3"><rect width="5" height="1"/><rect y="1" width="5" height="1" fill="#D00"/><rect y="2" width="5" height="1" fill="#FFCE00"/></symbol><symbol id="f-es" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></symbol><symbol id="f-fr" viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#EF4135"/></symbol><symbol id="f-it" viewBox="0 0 3 2"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></symbol><symbol id="f-nl" viewBox="0 0 9 6"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></symbol></svg>
@@ -55,15 +55,15 @@
 <section class="hero" id="top">
   <div class="wrap">
     <div class="copy">
-      <h1><img class="lockup" src="../assets/lockup-dark-tile.svg?v=26f2ea25" width="565" height="208" alt="Freebeam"> <span>Sincronizzazione offline per telecomandi Logitech Harmony®</span></h1>
-      <p class="lead">Freebeam permette di configurare i telecomandi Logitech Harmony direttamente dal computer. Le modifiche passano al telecomando tramite il cavo USB, senza cloud e senza account Logitech. Una sincronizzazione completa richiede circa 20 secondi.</p>
+      <h1><img class="lockup" src="../assets/lockup-dark-tile.svg?v=26f2ea25" width="565" height="208" alt="Freebeam"> <span>Programma il tuo Logitech Harmony® offline</span></h1>
+      <p class="lead">Con Freebeam modifichi attività, dispositivi e tasti sul Mac o sul PC e poi sincronizzi via USB. Per farlo non serve un account Logitech. Su un Harmony Touch una sincronizzazione completa richiede circa 20 secondi.</p>
       <div class="actions" id="heroActions">
         <a class="btn write" id="heroGet" href="#download"><b>Scarica</b></a>
       </div>
-      <p class="meta"><span id="heroVer">Versione 0.2.0. </span>macOS 12 o successivo su Apple Silicon e Intel. Windows 10 e 11. <a href="#install">Installazione</a></p>
+      <p class="meta"><span id="heroVer">Versione 0.2.0. </span>Per macOS 12 o successivo e Windows 10/11. <a href="#install">Installazione</a></p>
     </div>
     <figure class="stage">
-      <div class="window rotate"><img src="../assets/screens/activity.webp?v=632a26c1" width="2000" height="1250" alt="Freebeam con i tasti di un'attività: a sinistra il disegno del telecomando, a destra i comandi del ricevitore." fetchpriority="high"><img src="../assets/screens/overview.webp?v=5462c521" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="../assets/screens/touch.webp?v=63b28285" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="../assets/screens/device.webp?v=e3c18596" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><button class="shot-pause" type="button" aria-pressed="false" aria-label="Metti in pausa il cambio di immagini" data-pause="Metti in pausa il cambio di immagini" data-play="Riprendi il cambio di immagini"><svg class="pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" rx="1" fill="currentColor"/></svg><svg class="play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg></button></div>
+      <div class="window rotate"><img src="../assets/screens/activity.webp?v=632a26c1" width="2000" height="1250" alt="I tasti di un'attività in Freebeam: a sinistra il telecomando, a destra i comandi del ricevitore." fetchpriority="high"><img src="../assets/screens/overview.webp?v=5462c521" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="../assets/screens/touch.webp?v=63b28285" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><img src="../assets/screens/device.webp?v=e3c18596" width="2000" height="1250" alt="" aria-hidden="true" decoding="async"><button class="shot-pause" type="button" aria-pressed="false" aria-label="Metti in pausa le immagini" data-pause="Metti in pausa le immagini" data-play="Riprendi le immagini"><svg class="pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="8.5" y="1" width="3.5" height="12" rx="1" fill="currentColor"/></svg><svg class="play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg></button></div>
       <div class="remote">
         <svg class="beam" viewBox="0 0 400 1000" preserveAspectRatio="none" aria-hidden="true">
           <defs>
@@ -81,46 +81,46 @@
       </div>
     </figure>
   </div>
-  <div class="wrap"><p class="beta">Beta pubblica. Fai un backup prima di sincronizzare la prima volta e segnala i bug su GitHub.</p></div>
+  <div class="wrap"><p class="beta">Freebeam è ancora in beta. Fai un backup prima della prima sincronizzazione e segnala i bug su GitHub.</p></div>
 </section>
 
 <section class="new" id="new">
   <div class="wrap">
     <h2>Novità della versione 0.2.0</h2>
-    <p class="lead">Altri dodici modelli Harmony si sincronizzano con Freebeam. E una configurazione passa ora da un telecomando all'altro.</p>
+    <p class="lead">Freebeam ora sincronizza altri dodici modelli Harmony. In più puoi trasferire la tua configurazione su un altro telecomando.</p>
     <div class="move">
       <figure class="route" aria-hidden="true">
         <div class="end"><img src="../assets/remotes/HTouch.webp?v=7f9d1914" alt="" height="600" loading="lazy"><span>Backup di un Touch</span></div>
         <ul>
           <li>Attività</li><li>Dispositivi</li><li>Tasti</li><li>Sequenze</li><li>Ritardi</li>
         </ul>
-        <div class="end"><img src="../assets/remotes/H555.webp?v=22da1aa0" alt="" height="600" loading="lazy"><span>Sincronizzazione su un 555</span></div>
+        <div class="end"><img src="../assets/remotes/H555.webp?v=22da1aa0" alt="" height="600" loading="lazy"><span>Su un 555</span></div>
       </figure>
       <div class="say">
-        <h3>La configurazione viene con te</h3>
-        <p>Carica il backup del vecchio telecomando, sincronizza, e il nuovo prende il suo posto. Se gli manca un gesto o una pressione lunga, Freebeam mette un pulsante sul suo schermo. Elenca anche ciò che il nuovo telecomando non sa fare.</p>
+        <h3>Passare a un altro telecomando</h3>
+        <p>Carica il backup del vecchio telecomando e sincronizzalo su quello nuovo. Se il nuovo modello non ha un gesto o una pressione lunga, Freebeam lo mette come pulsante sullo schermo. Quello che non si può trasferire compare in un elenco.</p>
       </div>
     </div>
     <dl class="news">
       <div>
         <dt>Harmony da 510 a 555</dt>
-        <dd>Backup, ripristino e sincronizzazione per otto modelli, con un editor per le pagine dello schermo.</dd>
+        <dd>Backup, ripristino e sincronizzazione per otto modelli. Puoi modificare anche le pagine sullo schermo.</dd>
       </div>
       <div>
         <dt>Harmony 600, 650, 665 e 700</dt>
-        <dd>Backup, ripristino e sincronizzazione, con i testi dello schermo in 12 lingue.</dd>
+        <dd>Backup, ripristino e sincronizzazione. I testi sullo schermo sono in 12 lingue.</dd>
       </div>
       <div>
         <dt>Modalità demo</dt>
-        <dd>Prova ogni modello supportato senza possederlo. Modifichi e sincronizzi un telecomando simulato, e nulla passa via USB.</dd>
+        <dd>Prova qualsiasi modello supportato, anche se non ce l'hai. Via USB non passa niente.</dd>
       </div>
       <div>
         <dt>Harmony One su Windows</dt>
-        <dd>La sincronizzazione funziona. Nella 0.1.0 si fermava con un errore su Windows.</dd>
+        <dd>Ora la sincronizzazione funziona anche su Windows. Nella 0.1.0 si interrompeva con un errore.</dd>
       </div>
       <div>
-        <dt>Riparazione dopo una sincronizzazione interrotta</dt>
-        <dd>Se il cavo si è staccato durante la scrittura, Freebeam conserva ciò che riesce ancora a leggere e scrive una configurazione completa.</dd>
+        <dt>Cavo staccato durante la scrittura</dt>
+        <dd>Freebeam recupera quello che si riesce ancora a leggere dal telecomando e poi riscrive una configurazione completa.</dd>
       </div>
       <div class="more"><a href="https://github.com/freebeamremote/freebeam/blob/main/CHANGELOG.md">Tutte le modifiche della 0.2.0</a></div>
     </dl>
@@ -129,12 +129,12 @@
 
 <section class="lineup" id="remotes">
   <div class="wrap">
-    <h2>Pensato per i telecomandi Logitech Harmony</h2>
-    <p class="lead">Freebeam funziona con i telecomandi Logitech Harmony che si collegano al computer via USB. Ogni modello supportato ha il suo disegno nell'app e i tasti si assegnano proprio lì, così l'immagine corrisponde al telecomando che si ha in mano. La lista mostra anche i modelli che mancano ancora.</p>
+    <h2>Telecomandi</h2>
+    <p class="lead">I modelli Harmony che funzionano con Freebeam e quelli che mancano ancora.</p>
     <ul class="legend">
       <li><span class="led full" aria-hidden="true"></span>Supportato</li>
       <li><span class="led none" aria-hidden="true"></span>Non ancora supportato</li>
-      <li><span class="led view" aria-hidden="true"></span>Solo visualizzazione; questi modelli si sincronizzano tramite il loro hub</li>
+      <li><span class="led view" aria-hidden="true"></span>Solo visualizzazione, la sincronizzazione passa dall'hub</li>
     </ul>
   </div>
   <div class="wrap">
@@ -202,70 +202,70 @@
       <li class="none" data-date="50" data-tier="36" data-by-arch="9050"><img src="../assets/remotes/H768.webp?v=05421fab" alt="" width="176" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>768</span><span class="meta"><b data-m="date">2003</b><b data-m="tier">15 dispositivi</b><b data-m="arch">Architettura 3</b></span><span class="st"><span class="led none" aria-hidden="true"></span><span class="sr">Non ancora supportato</span></span></li>
       <li class="none" data-date="51" data-tier="37" data-by-arch="9051"><img src="../assets/remotes/H748.webp?v=c631d2b3" alt="" width="176" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>748</span><span class="meta"><b data-m="date">2003</b><b data-m="tier">15 dispositivi</b><b data-m="arch">Architettura 3</b></span><span class="st"><span class="led none" aria-hidden="true"></span><span class="sr">Non ancora supportato</span></span></li>
       <li class="none" data-date="52" data-tier="38" data-by-arch="10052"><img src="../assets/remotes/H745.webp?v=2c2860d8" alt="" width="171" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>745</span><span class="meta"><b data-m="date">2001</b><b data-m="tier">15 dispositivi</b><b data-m="arch">Architettura 2</b></span><span class="st"><span class="led none" aria-hidden="true"></span><span class="sr">Non ancora supportato</span></span></li>
-      <li class="view" data-date="53" data-tier="53" data-by-arch="11053"><img src="../assets/remotes/HHomeControl.webp?v=441395d8" alt="" width="188" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="meta"><b data-m="date">2014</b><b data-m="tier">8 dispositivi</b><b data-m="arch">Hub</b></span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Solo visualizzazione; questi modelli si sincronizzano tramite il loro hub</span></span></li>
-      <li class="view" data-date="54" data-tier="54" data-by-arch="11054"><img src="../assets/remotes/HSmartControl.webp?v=86cce2d8" alt="" width="210" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="meta"><b data-m="date">2013</b><b data-m="tier">8 dispositivi</b><b data-m="arch">Hub</b></span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Solo visualizzazione; questi modelli si sincronizzano tramite il loro hub</span></span></li>
+      <li class="view" data-date="53" data-tier="53" data-by-arch="11053"><img src="../assets/remotes/HHomeControl.webp?v=441395d8" alt="" width="188" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Home Control</span><span class="meta"><b data-m="date">2014</b><b data-m="tier">8 dispositivi</b><b data-m="arch">Hub</b></span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Solo visualizzazione, la sincronizzazione passa dall'hub</span></span></li>
+      <li class="view" data-date="54" data-tier="54" data-by-arch="11054"><img src="../assets/remotes/HSmartControl.webp?v=86cce2d8" alt="" width="210" height="600" loading="lazy"><span class="name"><small>Logitech Harmony</small>Smart Control</span><span class="meta"><b data-m="date">2013</b><b data-m="tier">8 dispositivi</b><b data-m="arch">Hub</b></span><span class="st"><span class="led view" aria-hidden="true"></span><span class="sr">Solo visualizzazione, la sincronizzazione passa dall'hub</span></span></li>
     </ul>
   </div>
   <div class="wrap">
-    <p class="small">Logitech Harmony Touch with Hub e Ultimate One with Hub: apertura e modifica, come i modelli senza hub.</p>
-    <p class="small">Qualcosa non va con il tuo telecomando? <a href="https://github.com/freebeamremote/freebeam/issues">Scrivimi su GitHub</a>, indicando il modello, e lo correggo.</p>
-    <p class="small quiet">Disegni: illustrazioni originali di Freebeam, nessuna immagine Logitech.</p>
+    <p class="small">Puoi aprire e modificare anche il Touch con hub e l'Ultimate One con hub, come i modelli senza hub.</p>
+    <p class="small">Qualcosa non va con il tuo modello? <a href="https://github.com/freebeamremote/freebeam/issues">Scrivimi su GitHub</a> che modello hai e ci guardo.</p>
+    <p class="small quiet">I disegni fanno parte di Freebeam e non vengono da Logitech.</p>
   </div>
 </section>
 
 <section class="shots" id="screens">
   <div class="wrap">
-    <h2>Tutto il telecomando in un'unica app</h2>
+    <h2>Screenshot</h2>
     <div role="tablist" aria-label="Screenshot">
       <button role="tab" id="t-keys" aria-selected="true" aria-controls="p-keys">Tasti</button>
       <button role="tab" id="t-overview" aria-selected="false" aria-controls="p-overview" tabindex="-1">Panoramica</button>
-      <button role="tab" id="t-touch" aria-selected="false" aria-controls="p-touch" tabindex="-1">Pulsanti touch</button>
+      <button role="tab" id="t-touch" aria-selected="false" aria-controls="p-touch" tabindex="-1">Pulsanti sullo schermo</button>
       <button role="tab" id="t-device" aria-selected="false" aria-controls="p-device" tabindex="-1">Dispositivi</button>
       <button role="tab" id="t-backups" aria-selected="false" aria-controls="p-backups" tabindex="-1">Backup</button>
-      <button role="tab" id="t-setup" aria-selected="false" aria-controls="p-setup" tabindex="-1">Configura</button>
+      <button role="tab" id="t-setup" aria-selected="false" aria-controls="p-setup" tabindex="-1">Configurazione</button>
       <button role="tab" id="t-looks" aria-selected="false" aria-controls="p-looks" tabindex="-1">Look</button>
-      <button role="tab" id="t-icons" aria-selected="false" aria-controls="p-icons" tabindex="-1">Pacchetti di icone</button>
+      <button role="tab" id="t-icons" aria-selected="false" aria-controls="p-icons" tabindex="-1">Icone</button>
     </div>
     <figure role="tabpanel" id="p-keys" aria-labelledby="t-keys">
-      <div class="frame"><img src="../assets/screens/activity.webp?v=632a26c1" width="2000" height="1250" alt="La scheda Tasti di un'attività: a sinistra i tasti del telecomando, a destra i comandi del ricevitore." loading="lazy"></div>
-      <figcaption>Scegli un tasto sul disegno e poi un comando, oppure trascina un comando su un tasto.</figcaption>
+      <div class="frame"><img src="../assets/screens/activity.webp?v=632a26c1" width="2000" height="1250" alt="I tasti di un'attività: a sinistra il telecomando, a destra i comandi del ricevitore." loading="lazy"></div>
+      <figcaption>Clicca su un tasto del disegno e scegli un comando, oppure trascina il comando sul tasto.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-overview" aria-labelledby="t-overview" hidden>
-      <div class="frame"><img src="../assets/screens/overview.webp?v=5462c521" width="2000" height="1250" alt="La pagina Panoramica: connessione, attività, dispositivi e modifiche in sospeso." loading="lazy"></div>
-      <figcaption>La panoramica mostra cosa c'è sul telecomando e cosa verrà inviato alla prossima sincronizzazione.</figcaption>
+      <div class="frame"><img src="../assets/screens/overview.webp?v=5462c521" width="2000" height="1250" alt="Panoramica con connessione, attività, dispositivi e modifiche in sospeso." loading="lazy"></div>
+      <figcaption>Cosa c'è sul telecomando e cosa cambierà con la prossima sincronizzazione.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-touch" aria-labelledby="t-touch" hidden>
-      <div class="frame"><img src="../assets/screens/touch.webp?v=63b28285" width="2000" height="1250" alt="La scheda Pulsanti touch: i pulsanti sullo schermo del telecomando e i comandi da aggiungere." loading="lazy"></div>
-      <figcaption>I pulsanti sul touch screen del telecomando. Si possono aggiungere più comandi in una volta sola.</figcaption>
+      <div class="frame"><img src="../assets/screens/touch.webp?v=63b28285" width="2000" height="1250" alt="I pulsanti sullo schermo di un'attività e i comandi che si possono aggiungere." loading="lazy"></div>
+      <figcaption>I pulsanti del touchscreen. Puoi aggiungere più comandi in una volta.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-device" aria-labelledby="t-device" hidden>
-      <div class="frame"><img src="../assets/screens/device.webp?v=e3c18596" width="2000" height="1250" alt="Impostazioni di un dispositivo: accensione, ingressi e ritardi in una sola pagina." loading="lazy"></div>
-      <figcaption>Accensione, ingressi, ritardi e ripetizioni di un dispositivo in una sola pagina.</figcaption>
+      <div class="frame"><img src="../assets/screens/device.webp?v=e3c18596" width="2000" height="1250" alt="Le impostazioni di un dispositivo: accensione e spegnimento, ingressi e ritardi." loading="lazy"></div>
+      <figcaption>Accensione e spegnimento, ingressi, ritardi e ripetizioni di un dispositivo.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-backups" aria-labelledby="t-backups" hidden>
-      <div class="frame"><img src="../assets/screens/backups.webp?v=8b057478" width="2000" height="1250" alt="La pagina Backup e ripristino con l'elenco dei backup di un telecomando." loading="lazy"></div>
-      <figcaption>Un backup legge l'intera configurazione dal telecomando e la salva in un unico file ZIP verificato.</figcaption>
+      <div class="frame"><img src="../assets/screens/backups.webp?v=8b057478" width="2000" height="1250" alt="L'elenco dei backup di un telecomando." loading="lazy"></div>
+      <figcaption>Un backup contiene tutta la configurazione del telecomando in un file ZIP.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-setup" aria-labelledby="t-setup" hidden>
-      <div class="frame"><img src="../assets/screens/setup.webp?v=3f5c37b7" width="2000" height="1250" alt="È collegato un telecomando cancellato: Freebeam propone di configurarlo e ripristinare uno dei suoi backup, oppure di configurarlo vuoto." loading="lazy"></div>
-      <figcaption>Un telecomando cancellato o nuovo si configura offline, vuoto o da uno dei suoi backup.</figcaption>
+      <div class="frame"><img src="../assets/screens/setup.webp?v=3f5c37b7" width="2000" height="1250" alt="È collegato un telecomando cancellato. Freebeam propone di ripristinare un backup o di partire da zero." loading="lazy"></div>
+      <figcaption>Configura un telecomando nuovo o cancellato, da zero o da un backup.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-looks" aria-labelledby="t-looks" hidden>
-      <div class="frame"><img src="../assets/screens/looks.webp?v=3af49730" width="2000" height="1250" alt="La panoramica dei look: tutti i look dello schermo dell'Harmony One con un'anteprima grande." loading="lazy"></div>
-      <figcaption>Tutti i look dell'Harmony One affiancati, con un'anteprima grande e un regolatore di luminosità per le immagini di sfondo.</figcaption>
+      <div class="frame"><img src="../assets/screens/looks.webp?v=3af49730" width="2000" height="1250" alt="Tutti i look dell'Harmony One con un'anteprima grande." loading="lazy"></div>
+      <figcaption>I look dell'Harmony One, con anteprima e regolazione della luminosità per gli sfondi.</figcaption>
     </figure>
     <figure role="tabpanel" id="p-icons" aria-labelledby="t-icons" hidden>
-      <div class="frame"><img src="../assets/screens/icons.webp?v=6a23f51f" width="2000" height="1250" alt="La scelta dell'icona dell'Harmony Touch con un pacchetto di icone; il pacchetto può andare a tutte le attività in una volta." loading="lazy"></div>
-      <figcaption>Un'attività riceve un'icona da uno dei 19 pacchetti, o tutto il telecomando in una volta.</figcaption>
+      <div class="frame"><img src="../assets/screens/icons.webp?v=6a23f51f" width="2000" height="1250" alt="La scelta delle icone dell'Harmony Touch da un pacchetto." loading="lazy"></div>
+      <figcaption>19 pacchetti di icone, per una sola attività o per tutte insieme.</figcaption>
     </figure>
-    <p class="quiet small">Gli screenshot mostrano una configurazione di esempio. L'app ha solo il tema scuro.</p>
+    <p class="quiet small">Gli screenshot mostrano dati di esempio.</p>
   </div>
 </section>
 
 <section class="looks" id="looks">
   <div class="wrap">
-    <h2>Nuovi look per lo schermo</h2>
-    <p class="lead">L'Harmony One e la famiglia Touch possono cambiare look. L'Harmony One ha 18 look e immagini di sfondo; Touch, Ultimate, Ultimate One, Ultimate Home, Elite e 950 hanno 19 set di icone delle attività. Si sceglie nell'app, e la sincronizzazione successiva trasferisce il look sul telecomando.</p>
+    <h2>Look, icone e sfondi</h2>
+    <p class="lead">Per l'Harmony One ci sono 18 look e 20 sfondi. Per Touch, Ultimate, Ultimate One, Ultimate Home, Elite e 950 ci sono 19 pacchetti di icone. Freebeam li trasferisce alla sincronizzazione successiva.</p>
     <div class="wearing">
       <figure><img src="../assets/looks/lineup-HOne.webp?v=d5d9c24f" width="520" height="704" alt="Harmony One con un look di Freebeam" loading="lazy"><figcaption><strong>Harmony One</strong></figcaption></figure>
       <figure><img src="../assets/looks/lineup-HTouch.webp?v=0997b15a" width="520" height="1049" alt="Harmony Touch con un look di Freebeam" loading="lazy"><figcaption><strong>Harmony Touch</strong></figcaption></figure>
@@ -275,100 +275,99 @@
     <div class="fans">
       <figure class="fan fan-one">
         <button type="button" class="fan-open" data-dialog="fan-one-big" aria-haspopup="dialog" aria-label="Mostra in grande i look per Harmony One"><ul>
-          <li style="--i:0"><img src="../assets/looks/hifi-alu.webp?v=ee15242c" width="176" height="220" alt="Il menu delle attività nello stile Alluminio hi-fi" loading="lazy"></li>
-          <li style="--i:1"><img src="../assets/looks/vfd.webp?v=411d264f" width="176" height="220" alt="Il menu delle attività nello stile VFD" loading="lazy"></li>
-          <li style="--i:2"><img src="../assets/looks/chrome.webp?v=cff2f779" width="176" height="220" alt="Il menu delle attività nello stile Cromo" loading="lazy"></li>
-          <li style="--i:3"><img src="../assets/looks/freebeam.webp?v=623c56a9" width="176" height="220" alt="Il menu delle attività nello stile Freebeam Glossy" loading="lazy"></li>
+          <li style="--i:0"><img src="../assets/looks/hifi-alu.webp?v=ee15242c" width="176" height="220" alt="Il menu delle attività con il look Alluminio hi-fi" loading="lazy"></li>
+          <li style="--i:1"><img src="../assets/looks/vfd.webp?v=411d264f" width="176" height="220" alt="Il menu delle attività con il look VFD" loading="lazy"></li>
+          <li style="--i:2"><img src="../assets/looks/chrome.webp?v=cff2f779" width="176" height="220" alt="Il menu delle attività con il look Cromo" loading="lazy"></li>
+          <li style="--i:3"><img src="../assets/looks/freebeam.webp?v=623c56a9" width="176" height="220" alt="Il menu delle attività con il look Freebeam Glossy" loading="lazy"></li>
         </ul></button>
-        <figcaption><strong>Harmony One</strong><span>18 look, 20 immagini di sfondo, foto proprie</span></figcaption>
+        <figcaption><strong>Harmony One</strong><span>18 look, 20 sfondi, le tue foto</span></figcaption>
       </figure>
       <figure class="fan fan-touch">
         <button type="button" class="fan-open" data-dialog="fan-touch-big" aria-haspopup="dialog" aria-label="Mostra in grande i look per Touch, Ultimate, Elite"><ul>
-          <li style="--i:0"><img src="../assets/looks/touch-hifi-alu.webp?v=9f03f5d7" width="240" height="320" alt="Icone delle attività dal pacchetto Alluminio hi-fi" loading="lazy"></li>
-          <li style="--i:1"><img src="../assets/looks/touch-vfd.webp?v=160784b1" width="240" height="320" alt="Icone delle attività dal pacchetto VFD" loading="lazy"></li>
-          <li style="--i:2"><img src="../assets/looks/touch-pearl.webp?v=204356e3" width="240" height="320" alt="Icone delle attività dal pacchetto Perla" loading="lazy"></li>
-          <li style="--i:3"><img src="../assets/looks/touch-freebeam.webp?v=f5750d9d" width="240" height="320" alt="Icone delle attività dal pacchetto Freebeam Glossy" loading="lazy"></li>
+          <li style="--i:0"><img src="../assets/looks/touch-hifi-alu.webp?v=9f03f5d7" width="240" height="320" alt="Icone delle attività del pacchetto Alluminio hi-fi" loading="lazy"></li>
+          <li style="--i:1"><img src="../assets/looks/touch-vfd.webp?v=160784b1" width="240" height="320" alt="Icone delle attività del pacchetto VFD" loading="lazy"></li>
+          <li style="--i:2"><img src="../assets/looks/touch-pearl.webp?v=204356e3" width="240" height="320" alt="Icone delle attività del pacchetto Perla" loading="lazy"></li>
+          <li style="--i:3"><img src="../assets/looks/touch-freebeam.webp?v=f5750d9d" width="240" height="320" alt="Icone delle attività del pacchetto Freebeam Glossy" loading="lazy"></li>
         </ul></button>
-        <figcaption><strong>Touch, Ultimate, Elite</strong><span>19 set di icone</span></figcaption>
+        <figcaption><strong>Touch, Ultimate, Elite</strong><span>19 pacchetti di icone</span></figcaption>
       </figure>
     </div>
     <dialog class="fan-big fan-big-one" id="fan-one-big" aria-label="Harmony One">
       <form method="dialog"><button class="fan-close" aria-label="Chiudi">&times;</button></form>
       <div class="fan-big-row">
-          <img src="../assets/looks/hifi-alu.webp?v=ee15242c" width="176" height="220" alt="Il menu delle attività nello stile Alluminio hi-fi" loading="lazy">
-          <img src="../assets/looks/vfd.webp?v=411d264f" width="176" height="220" alt="Il menu delle attività nello stile VFD" loading="lazy">
-          <img src="../assets/looks/chrome.webp?v=cff2f779" width="176" height="220" alt="Il menu delle attività nello stile Cromo" loading="lazy">
-          <img src="../assets/looks/freebeam.webp?v=623c56a9" width="176" height="220" alt="Il menu delle attività nello stile Freebeam Glossy" loading="lazy">
+          <img src="../assets/looks/hifi-alu.webp?v=ee15242c" width="176" height="220" alt="Il menu delle attività con il look Alluminio hi-fi" loading="lazy">
+          <img src="../assets/looks/vfd.webp?v=411d264f" width="176" height="220" alt="Il menu delle attività con il look VFD" loading="lazy">
+          <img src="../assets/looks/chrome.webp?v=cff2f779" width="176" height="220" alt="Il menu delle attività con il look Cromo" loading="lazy">
+          <img src="../assets/looks/freebeam.webp?v=623c56a9" width="176" height="220" alt="Il menu delle attività con il look Freebeam Glossy" loading="lazy">
       </div>
-      <p>18 look, 20 immagini di sfondo, foto proprie</p>
+      <p>18 look, 20 sfondi, le tue foto</p>
     </dialog>
     <dialog class="fan-big fan-big-touch" id="fan-touch-big" aria-label="Touch, Ultimate, Elite">
       <form method="dialog"><button class="fan-close" aria-label="Chiudi">&times;</button></form>
       <div class="fan-big-row">
-          <img src="../assets/looks/touch-hifi-alu.webp?v=9f03f5d7" width="240" height="320" alt="Icone delle attività dal pacchetto Alluminio hi-fi" loading="lazy">
-          <img src="../assets/looks/touch-vfd.webp?v=160784b1" width="240" height="320" alt="Icone delle attività dal pacchetto VFD" loading="lazy">
-          <img src="../assets/looks/touch-pearl.webp?v=204356e3" width="240" height="320" alt="Icone delle attività dal pacchetto Perla" loading="lazy">
-          <img src="../assets/looks/touch-freebeam.webp?v=f5750d9d" width="240" height="320" alt="Icone delle attività dal pacchetto Freebeam Glossy" loading="lazy">
+          <img src="../assets/looks/touch-hifi-alu.webp?v=9f03f5d7" width="240" height="320" alt="Icone delle attività del pacchetto Alluminio hi-fi" loading="lazy">
+          <img src="../assets/looks/touch-vfd.webp?v=160784b1" width="240" height="320" alt="Icone delle attività del pacchetto VFD" loading="lazy">
+          <img src="../assets/looks/touch-pearl.webp?v=204356e3" width="240" height="320" alt="Icone delle attività del pacchetto Perla" loading="lazy">
+          <img src="../assets/looks/touch-freebeam.webp?v=f5750d9d" width="240" height="320" alt="Icone delle attività del pacchetto Freebeam Glossy" loading="lazy">
       </div>
-      <p>19 set di icone</p>
+      <p>19 pacchetti di icone</p>
     </dialog>
     <div class="walls">
-      <div class="walls-text"><h3>Immagini di sfondo per l'Harmony One</h3><p>L'One mostra attività e dispositivi come icone luminose davanti a un'immagine che riempie tutto lo schermo. Le immagini tra cui scegliere sono 20, e la luminosità è regolabile.</p></div>
+      <div class="walls-text"><h3>Sfondi per l'Harmony One</h3><p>Le icone di attività e dispositivi stanno sopra l'immagine. La luminosità si regola nell'app.</p></div>
       <ul class="walls-row">
-        <li style="--d:2"><img src="../assets/looks/wall-show-moon-lake.webp?v=dbad5127" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con icone davanti a un&#x27;immagine di sfondo" loading="lazy"></li>
-        <li style="--d:1"><img src="../assets/looks/wall-show-dusk-mountains.webp?v=e7a8bbe5" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con icone davanti a un&#x27;immagine di sfondo" loading="lazy"></li>
-        <li style="--d:0"><img src="../assets/looks/wall-show-slate.webp?v=723ea61a" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con icone davanti a un&#x27;immagine di sfondo" loading="lazy"></li>
-        <li style="--d:1"><img src="../assets/looks/wall-show-deep-sea.webp?v=66a4a67a" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con icone davanti a un&#x27;immagine di sfondo" loading="lazy"></li>
-        <li style="--d:2"><img src="../assets/looks/wall-show-milky-way.webp?v=27c67a67" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con icone davanti a un&#x27;immagine di sfondo" loading="lazy"></li>
+        <li style="--d:2"><img src="../assets/looks/wall-show-moon-lake.webp?v=dbad5127" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con le icone su uno sfondo" loading="lazy"></li>
+        <li style="--d:1"><img src="../assets/looks/wall-show-dusk-mountains.webp?v=e7a8bbe5" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con le icone su uno sfondo" loading="lazy"></li>
+        <li style="--d:0"><img src="../assets/looks/wall-show-slate.webp?v=723ea61a" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con le icone su uno sfondo" loading="lazy"></li>
+        <li style="--d:1"><img src="../assets/looks/wall-show-deep-sea.webp?v=66a4a67a" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con le icone su uno sfondo" loading="lazy"></li>
+        <li style="--d:2"><img src="../assets/looks/wall-show-milky-way.webp?v=27c67a67" width="352" height="440" alt="Lo schermo dell&#x27;Harmony One con le icone su uno sfondo" loading="lazy"></li>
       </ul>
     </div>
     <div class="own">
-      <div class="own-text"><h3>Una foto propria sull'Harmony One</h3><p>Finora l'Harmony One non aveva alcuna immagine di sfondo. Con Freebeam va bene qualsiasi foto: l'app la ritaglia sulla misura dello schermo, ci mette sopra le icone e la sincronizzazione successiva la scrive sul telecomando.</p></div>
+      <div class="own-text"><h3>Una tua foto sull'Harmony One</h3><p>Di serie l'Harmony One non ha sfondi. Con Freebeam scegli una tua foto e l'app la ritaglia a misura dello schermo.</p></div>
       <div class="own-show">
         <figure class="own-photo"><img src="../assets/looks/own-photo.webp?v=e192963a" width="480" height="600" alt="Una foto di esempio: un lago di montagna al tramonto" loading="lazy"><figcaption>La tua foto</figcaption></figure>
         <svg class="own-arrow" viewBox="0 0 120 40" aria-hidden="true"><path d="M4 20h100" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M92 8l16 12-16 12" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-        <figure class="own-remote"><img src="../assets/looks/own-HOne.webp?v=6664c9a7" width="520" height="704" alt="L&#x27;Harmony One mostra la foto di esempio dietro le icone delle attività" loading="lazy"><figcaption>Sull'Harmony One</figcaption></figure>
+        <figure class="own-remote"><img src="../assets/looks/own-HOne.webp?v=6664c9a7" width="520" height="704" alt="L&#x27;Harmony One con la foto di esempio dietro le icone delle attività" loading="lazy"><figcaption>Sull'Harmony One</figcaption></figure>
       </div>
     </div>
-    <p class="quiet small">Le immagini mostrano i disegni dei telecomandi realizzati da Freebeam, con una configurazione dimostrativa. Gli schermi del Touch riprendono il suo elenco delle attività.</p>
+    <p class="quiet small">Sono disegni con dati di esempio, non foto.</p>
   </div>
 </section>
 
 <section class="features" id="features">
   <div class="wrap">
-    <h2>Cosa modifica Freebeam</h2>
+    <h2>Funzioni</h2>
     <div class="cols">
       <div>
         <h3>Attività e dispositivi</h3>
         <ul>
           <li><b>Attività:</b> ordine di accensione e spegnimento, ingressi, ruoli, ordine sullo schermo, duplicazione</li>
-          <li><b>Tasti</b> su un disegno del telecomando, e i pulsanti del suo touch screen</li>
-          <li><b>Sequenze:</b> fino a 25 comandi e ritardi su un solo tasto</li>
-          <li><b>Dispositivi:</b> accensione, ingressi, ritardi, ripetizioni dei comandi, numeri dei canali</li>
-          <li><b>Acquisizione di comandi</b> dal telecomando originale (sperimentale)</li>
+          <li><b>Tasti</b> da assegnare sul disegno del telecomando, compresi quelli del touchscreen</li>
+          <li><b>Sequenze</b> fino a 25 comandi e ritardi su un tasto</li>
+          <li><b>Dispositivi:</b> accensione e spegnimento, ingressi, ritardi, ripetizioni dei comandi, numeri dei canali</li>
+          <li><b>Comandi mancanti:</b> si acquisiscono dal telecomando originale (sperimentale)</li>
         </ul>
       </div>
       <div>
-        <h3>Sincronizzazione con rete di sicurezza</h3>
+        <h3>Sincronizzazione e backup</h3>
         <ul>
-          <li><b>Circa 20 secondi</b> per una sincronizzazione completa, misurati su un Logitech Harmony Touch</li>
-          <li><b>Annulla e Ripeti</b> per ogni passaggio, e l'elenco di ciò che verrà inviato alla prossima sincronizzazione</li>
-          <li><b>Un controllo prima di ogni sincronizzazione</b> blocca le configurazioni con collegamenti interrotti</li>
-          <li><b>Backup</b> in un unico file ZIP con un checksum per ogni parte</li>
-          <li><b>Le modifiche fatte sul telecomando</b> stesso vengono importate alla connessione</li>
-          <li><b>Configurare un telecomando cancellato o nuovo</b> offline, vuoto o da un backup</li>
-          <li><b>Passare una configurazione a un altro telecomando:</b> per esempio caricare il backup di un Touch in un 555 o quello di un One in un 650</li>
+          <li><b>Circa 20 secondi</b> per una sincronizzazione completa, misurati con un Harmony Touch</li>
+          <li><b>Annulla e ripeti</b> per ogni modifica, con l'elenco delle modifiche in sospeso</li>
+          <li><b>Controllo prima della scrittura:</b> se ci sono riferimenti non validi non si sincronizza</li>
+          <li><b>Backup</b> in un file ZIP con checksum</li>
+          <li><b>Le modifiche fatte sul telecomando</b> vengono riprese quando lo colleghi</li>
+          <li><b>Configurare un telecomando nuovo o cancellato</b>, da zero o da un backup, anche offline</li>
+          <li><b>Passare a un altro modello:</b> per esempio il backup di un Touch su un 555 o quello di un One su un 650</li>
         </ul>
       </div>
       <div>
-        <h3>Per l'uso di tutti i giorni</h3>
+        <h3>Inoltre</h3>
         <ul>
-          <li><b>13 lingue,</b> dal danese al russo</li>
-          <li><b>Basta collegarlo:</b> l'app si connette appena si inserisce il cavo</li>
-          <li><b>Trascina e rilascia</b> in ogni elenco</li>
-          <li><b>Nessuna finestra di conferma</b> per ciò che si può ripristinare con Annulla</li>
-          <li><b>Canali preferiti</b> con loghi personalizzati</li>
-          <li><b>Modalità demo:</b> provare ogni modello supportato senza telecomando</li>
+          <li><b>13 lingue</b></li>
+          <li><b>Si collega da solo</b> appena attacchi il cavo USB</li>
+          <li><b>Trascinamento</b> in tutti gli elenchi</li>
+          <li><b>Canali preferiti</b> con i tuoi loghi</li>
+          <li><b>Modalità demo</b> per ogni modello supportato, anche senza telecomando</li>
         </ul>
       </div>
     </div>
@@ -377,29 +376,24 @@
 
 <section class="offline" id="offline">
   <div class="wrap">
-    <h2>Cosa funziona offline</h2>
-    <p class="lead">Un telecomando già configurato non ha bisogno di internet. Il database dei dispositivi di Logitech serve solo per un dispositivo che il computer non conosce ancora.</p>
+    <h2>Cosa funziona senza internet?</h2>
     <div class="cases">
       <div class="case here">
-        <h3>Un telecomando già configurato</h3>
-        <p>Quando legge il telecomando, Freebeam ne riceve l'intera configurazione, compresi i codici IR e la temporizzazione del protocollo di ogni dispositivo. Tutto questo funziona senza download né accesso:</p>
+        <h3>Il telecomando è già configurato</h3>
+        <p>Freebeam legge dal telecomando tutta la configurazione, codici IR compresi. Da quel momento puoi fare offline:</p>
         <ul>
-          <li>Tasti e pulsanti touch</li>
-          <li>Attività, con il loro ordine di accensione e spegnimento</li>
-          <li>Ingressi e ritardi</li>
-          <li>Le impostazioni del telecomando, come la lingua</li>
-          <li>Acquisizione di comandi dal telecomando originale (sperimentale)</li>
-          <li>Backup e ripristino</li>
+          <li>Assegnare i tasti e i pulsanti sullo schermo</li>
+          <li>Modificare le attività, compreso l'ordine di accensione e spegnimento</li>
+          <li>Cambiare ingressi e ritardi</li>
+          <li>Cambiare le impostazioni del telecomando, per esempio la lingua</li>
+          <li>Acquisire comandi dal telecomando originale (sperimentale)</li>
+          <li>Fare e ripristinare backup</li>
         </ul>
       </div>
       <div class="side">
         <div class="case once">
-          <h3>Un nuovo dispositivo</h3>
-          <p>Per un dispositivo che non è ancora sul computer ci sono tre strade. Freebeam può scaricarlo una volta sola dal database dei dispositivi di Logitech; chiede conferma prima di collegarsi a internet, e per l'accesso va bene qualsiasi account MyHarmony. I suoi comandi possono anche arrivare da un file .ir di Flipper Zero o IRDB, oppure essere acquisiti dal telecomando originale (sperimentale). Dopo, il dispositivo resta sul computer e funziona offline.</p>
-        </div>
-        <div class="case later">
-          <h3>In futuro</h3>
-          <p>In futuro potrebbe arrivare un database completo dei dispositivi da scaricare. Non c'è ancora una data.</p>
+          <h3>Aggiungere un nuovo dispositivo</h3>
+          <p>Se il dispositivo non è ancora salvato sul tuo computer, Freebeam può scaricarlo una volta sola dal database di Logitech. L'app prima te lo chiede e serve un account MyHarmony. Senza account puoi usare un file .ir (Flipper Zero, IRDB) o acquisire i comandi dal telecomando originale (sperimentale).</p>
         </div>
       </div>
     </div>
@@ -409,24 +403,24 @@
 <section class="why" id="why">
   <div class="wrap">
     <div>
-      <h2>Logitech tiene ancora accesi i server. Il software, invece, è invecchiato.</h2>
+      <h2>Perché non usare il programma di Logitech?</h2>
     </div>
     <div>
       <dl>
         <div>
           <dt>Su Mac</dt>
-          <dd>L'app ufficiale è una build Intel del gennaio 2022. Sui Mac con Apple Silicon gira tramite Rosetta 2, e Apple ha annunciato che macOS 27 sarà l'ultima versione con pieno supporto a Rosetta.</dd>
+          <dd>L'app di Logitech è un programma per Intel di gennaio 2022. Sui Mac con Apple Silicon ha bisogno di Rosetta 2 e, secondo Apple, macOS 27 è l'ultima versione con il supporto completo a Rosetta.</dd>
         </div>
         <div>
           <dt>Su Windows</dt>
-          <dd>L'app ufficiale si basa su Microsoft Silverlight, che Microsoft ha smesso del tutto di supportare il 12 ottobre 2021.</dd>
+          <dd>L'app di Logitech si basa su Microsoft Silverlight, che non è più supportato dal 12 ottobre 2021.</dd>
         </div>
         <div>
-          <dt>Ovunque</dt>
-          <dd>Entrambe le app caricano le schermate dai server di Logitech e richiedono un account online. Ogni modifica passa dal cloud, e quando i server erano fuori uso nessun telecomando poteva sincronizzarsi.</dd>
+          <dt>Su entrambi</dt>
+          <dd>Senza un account online non funziona niente. L'app carica l'interfaccia dai server di Logitech e ogni modifica passa dal cloud. I server sono ancora attivi, ma se hanno un guasto non puoi sincronizzare.</dd>
         </div>
       </dl>
-      <p class="after">Freebeam salta questo passaggio: crea la configurazione del telecomando sul computer e la invia direttamente tramite il cavo USB, con una propria implementazione del protocollo USB e del formato di configurazione.</p>
+      <p class="after">Freebeam scrive la configurazione direttamente sul telecomando via USB.</p>
     </div>
   </div>
 </section>
@@ -434,7 +428,7 @@
 <section class="download" id="download">
   <div class="wrap">
     <h2>Download</h2>
-    <p>Nessuna registrazione. Il download parte direttamente da GitHub. Ogni release riporta il checksum SHA-256 di ciascun file.</p>
+    <p>Direttamente da GitHub, senza registrazione. Per ogni file c'è un checksum SHA-256.</p>
     <div class="get">
       <div class="sys">
         <h3>macOS 12 o successivo</h3>
@@ -444,7 +438,7 @@
           <a class="dl" data-platform="macOS-x86_64" data-click="download-macos-x86_64" data-name="macOS (Intel)" href="https://github.com/freebeamremote/freebeam/releases/download/v0.2.0/Freebeam-0.2.0-macOS-x86_64.dmg">
             <small class="you" hidden></small><b>Intel</b><span>Mac fino al 2020</span><code>Freebeam-0.2.0-macOS-x86_64.dmg</code><small class="size">85.9 MB</small></a>
         </div>
-        <p class="small quiet">Quale Mac hai? Menu Apple > Informazioni su questo Mac: se c'è la riga &quot;Chip&quot; è un Mac Apple Silicon, se c'è la riga &quot;Processore&quot; è un Mac Intel.</p>
+        <p class="small quiet">Che Mac ho? Nel menu Apple clicca su &quot;Informazioni su questo Mac&quot;. Se c'è scritto &quot;Chip&quot; è Apple Silicon, se c'è scritto &quot;Processore&quot; è Intel.</p>
       </div>
       <div class="sys">
         <h3>Windows 10 e 11</h3>
@@ -455,27 +449,27 @@
       </div>
     </div>
     <p class="relmeta" id="relMeta">Versione 0.2.0, rilasciata il 23 dicembre 2026.</p>
-    <p class="small quiet">Serve anche il cavo USB del telecomando. Note di rilascio e versioni precedenti: <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">tutte le release su GitHub</a>.</p>
+    <p class="small quiet">Ti serve anche un cavo USB per il telecomando. Le versioni precedenti e le note di rilascio sono <a id="relNotes" href="https://github.com/freebeamremote/freebeam/releases">su GitHub</a>.</p>
   </div>
 </section>
 
 <section class="install" id="install">
   <div class="wrap">
-    <h2>Prima apertura</h2>
-    <p>Freebeam non è firmato da Apple né da Microsoft. Per aprirlo la prima volta:</p>
+    <h2>Installazione</h2>
+    <p>Freebeam non è firmato con Apple o Microsoft. Per questo al primo avvio il sistema mostra un avviso.</p>
     <div class="two">
       <div>
         <h3>macOS</h3>
-        <p>Apri il <code>.dmg</code> e fai doppio clic su <b>Install Freebeam.command</b>. Lo script copia Freebeam in Applicazioni, rimuove l'attributo di quarantena da quella copia e avvia l'app. Se macOS blocca anche questo script, fai clic su <b>Apri comunque</b> in Impostazioni di Sistema > Privacy e sicurezza, oppure usa la riga <code>xattr</code> qui sotto.</p>
-        <p class="sub">Manualmente:</p>
+        <p>Apri il <code>.dmg</code> e fai doppio clic su <b>Install Freebeam.command</b>. Lo script copia Freebeam nella cartella Applicazioni, toglie l'attributo di quarantena e avvia l'app. Se macOS blocca lo script, clicca su <b>Apri comunque</b> in Impostazioni di Sistema > Privacy e sicurezza, oppure usa il comando <code>xattr</code> più sotto.</p>
+        <p class="sub">A mano:</p>
         <ol>
-          <li>Apri il <code>.dmg</code> e trascina Freebeam in Applicazioni.</li>
-          <li>Apri Freebeam. macOS avvisa che non può verificare l'app.</li>
-          <li>Apri Impostazioni di Sistema > Privacy e sicurezza, scorri verso il basso e fai clic su <b>Apri comunque</b>. Su macOS da 12 a 14 puoi anche fare clic destro sull'app e scegliere Apri.</li>
+          <li>Apri il <code>.dmg</code> e trascina Freebeam nella cartella Applicazioni.</li>
+          <li>Avvia Freebeam. macOS avvisa che non può verificare l'app.</li>
+          <li>In Impostazioni di Sistema > Privacy e sicurezza scorri in basso e clicca su <b>Apri comunque</b>. Fino a macOS 14 va bene anche un clic destro sull'app e poi Apri.</li>
         </ol>
-        <p class="sub">Oppure rimuovi l'attributo di quarantena dal Terminale:</p>
+        <p class="sub">Oppure togli l'attributo di quarantena dal Terminale:</p>
         <pre><code>xattr -dr com.apple.quarantine "/Applications/Freebeam.app"</code></pre>
-        <p class="sub">Oppure scarica e installa dal Terminale. Un file scaricato con <code>curl</code> non ha l'attributo di quarantena. Chiudi prima Freebeam, perché il comando sostituisce la copia installata:</p>
+        <p class="sub">Oppure scarica e installa tutto dal Terminale. I file scaricati con <code>curl</code> non hanno l'attributo di quarantena. Prima chiudi Freebeam, perché il comando sostituisce la versione installata:</p>
         <pre class="cmd"><code id="curlCmd">hdiutil detach -quiet /tmp/freebeam-dmg 2&gt;/dev/null
 curl -fL -o /tmp/Freebeam.dmg \
   &quot;https://github.com/freebeamremote/freebeam/releases/download/v0.2.0/Freebeam-0.2.0-macOS-$(uname -m).dmg&quot; &amp;&amp;
@@ -488,30 +482,29 @@ open /Applications/Freebeam.app</code></pre>
       <div>
         <h3>Windows</h3>
         <ol>
-          <li>Estrai il file scaricato in una cartella.</li>
+          <li>Estrai il file ZIP.</li>
           <li>Avvia <code>Freebeam.exe</code>.</li>
-          <li>SmartScreen mostra "PC protetto da Windows". Fai clic su <b>Ulteriori informazioni</b>, poi su <b>Esegui comunque</b>.</li>
+          <li>Se SmartScreen mostra "PC protetto da Windows", clicca su <b>Ulteriori informazioni</b> e poi su <b>Esegui comunque</b>.</li>
         </ol>
       </div>
     </div>
     <div class="first">
-      <p><b>Prima di sincronizzare la prima volta:</b> collega il telecomando, apri Backup e ripristino e fai clic su Crea backup. Ci vuole circa un minuto, e così potrai sempre tornare indietro.</p>
+      <p><b>Prima di tutto fai un backup:</b> collega il telecomando, apri "Backup e ripristino" e clicca su "Crea backup". Ci vuole circa un minuto.</p>
     </div>
   </div>
 </section>
 
 <section class="faq" id="faq">
   <div class="wrap">
-    <h2>Domande</h2>
+    <h2>Domande frequenti</h2>
     <div class="list">
-      <details><summary>Serve un account Logitech?</summary><p>Non per modificare e sincronizzare. L'accesso a Logitech serve solo per una cosa: cercare un modello di dispositivo che l'app non conosce ancora, perché il database dei dispositivi si trova sui server di Logitech. L'app salva ciò che ha scaricato in un database locale sul computer. Anche senza accesso, l'app può acquisire i comandi dal telecomando originale.</p></details>
-      <details><summary>Logitech ha spento i server?</summary><p>No, Logitech li tiene ancora attivi. Freebeam però non ne ha bisogno per modificare e sincronizzare.</p></details>
-      <details><summary>Freebeam può danneggiare un telecomando?</summary><p>L'app verifica ogni configurazione prima di scriverla e può ripristinare un telecomando da un backup. Il software può comunque avere dei bug, quindi fai un backup prima di sincronizzare la prima volta. L'uso è a tuo rischio.</p></details>
-      <details><summary>Si può tornare al software di Logitech?</summary><p>Sì. Il software di Logitech conserva una propria copia della configurazione nell'account Logitech e non vede le modifiche fatte con Freebeam. Una successiva sincronizzazione dal software di Logitech può sovrascriverle.</p></details>
-      <details><summary>Il download contiene firmware, immagini o dati dei dispositivi di Logitech?</summary><p>No. Contiene codice e disegni originali di Freebeam. Il database dei dispositivi resta sul computer e contiene solo ciò che l'app ha scaricato con l'account dell'utente.</p></details>
-      <details><summary>L'app invia dati da qualche parte?</summary><p>Nessuna telemetria. Una volta al giorno l'app chiede a GitHub se è uscita una versione più recente, inviando solo la propria versione; si può disattivare nelle impostazioni. Contatta Logitech dopo l'accesso, quando carichi i loghi dei canali preferiti e quando scegli il tuo operatore TV; in quel caso invia il tuo Paese e il tuo codice postale. Il pulsante Dona apre Ko-fi nel browser.</p></details>
-      <details><summary>Perché il codice sorgente è chiuso?</summary><p>La licenza non è ancora stata decisa. Fino ad allora viene pubblicata solo l'app pronta all'uso.</p></details>
-      <details><summary>Linux?</summary><p>Non ancora.</p></details>
+      <details><summary>Mi serve un account Logitech?</summary><p>Per modificare e sincronizzare no. Ti serve solo se vuoi che Freebeam scarichi un nuovo dispositivo dal database di Logitech. Dopo, il dispositivo resta salvato sul tuo computer.</p></details>
+      <details><summary>Il telecomando può rompersi?</summary><p>Freebeam controlla ogni configurazione prima di scriverla e può ripristinare un backup. Non posso comunque escludere errori, quindi fai un backup prima della prima sincronizzazione. L'uso è a tuo rischio.</p></details>
+      <details><summary>Posso tornare al programma di Logitech?</summary><p>Sì. Il programma di Logitech però non conosce le modifiche fatte in Freebeam. Se sincronizzi da lì, può sovrascriverle.</p></details>
+      <details><summary>Ci sono file di Logitech nel download?</summary><p>No, non ci sono firmware, immagini o dati dei dispositivi di Logitech. L'app scarica i dati dei dispositivi solo dopo che hai fatto l'accesso a Logitech e li salva sul tuo computer.</p></details>
+      <details><summary>Quali dati invia l'app?</summary><p>Una volta al giorno l'app chiede a GitHub se c'è una nuova versione e invia solo il proprio numero di versione. Puoi disattivarlo nelle impostazioni. A Logitech si collega solo se fai l'accesso, carichi i loghi dei canali o scegli un operatore TV. Per l'operatore TV invia il paese e il codice postale. Non c'è telemetria.</p></details>
+      <details><summary>Freebeam è open source?</summary><p>Per ora no. Non ho ancora deciso la licenza.</p></details>
+      <details><summary>C'è una versione per Linux?</summary><p>No, non ancora.</p></details>
     </div>
   </div>
 </section>
@@ -519,13 +512,13 @@ open /Applications/Freebeam.app</code></pre>
 <section class="about" id="support">
   <div class="wrap">
     <div class="note">
-      <h2>Chi fa Freebeam</h2>
-      <p class="lead">Ho un Harmony Touch nel mio soggiorno e non volevo chiuderlo in un cassetto solo perché il software ufficiale non è più al passo. Così ho registrato quello che la vecchia app invia tramite il cavo USB e l'ho ricostruito pezzo per pezzo. Sviluppo Freebeam da solo, nel tempo libero. Ogni versione gira prima sul mio telecomando, poi arriva qui da scaricare.</p>
+      <h2>Il progetto</h2>
+      <p class="lead">Sviluppo Freebeam da solo, nel tempo libero. Ho anch'io un Harmony Touch e volevo continuare a usarlo anche se il programma di Logitech è ormai vecchio. Così ho registrato quello che la vecchia app invia via USB e l'ho ricostruito. Ogni versione gira prima sul mio telecomando.</p>
       <p class="sign">Knutwurst</p>
     </div>
     <div class="give">
-      <h3>Sostieni il progetto</h3>
-      <p class="quiet">Una donazione non sblocca nulla: l'app è la stessa per tutti. Con le donazioni si comprano altri modelli Logitech Harmony da testare, così più modelli vengono confermati su hardware reale.</p>
+      <h3>Donazioni</h3>
+      <p class="quiet">L'app è uguale per tutti, con o senza donazione. Con i soldi compro altri modelli Harmony per i test.</p>
       <a class="btn write" href="https://ko-fi.com/knutwurst">Dona su Ko-fi</a>
     </div>
   </div>
